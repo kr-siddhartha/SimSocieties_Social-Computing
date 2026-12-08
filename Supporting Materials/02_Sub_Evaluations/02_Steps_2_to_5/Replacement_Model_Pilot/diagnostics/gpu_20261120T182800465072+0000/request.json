@@ -1,0 +1,46 @@
+{
+  "endpoint": "/api/chat",
+  "payload": {
+    "model": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "choice": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B"
+          ]
+        }
+      },
+      "required": [
+        "choice"
+      ],
+      "additionalProperties": false
+    },
+    "truncate": false,
+    "shift": false,
+    "think": false,
+    "keep_alive": "10m",
+    "options": {
+      "num_ctx": 16384,
+      "num_predict": 64,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "repeat_penalty": 1,
+      "seed": 314159
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "/no_think\nTechnical format and GPU probe only. Return exactly the requested JSON."
+      },
+      {
+        "role": "user",
+        "content": "Return {\"choice\":\"A\"}."
+      }
+    ]
+  }
+}

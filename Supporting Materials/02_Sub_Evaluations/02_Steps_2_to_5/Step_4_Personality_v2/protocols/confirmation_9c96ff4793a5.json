@@ -1,0 +1,131 @@
+{
+  "version": "step4-v2.0",
+  "created_utc": "2026-11-13T14:08:14.554351+00:00",
+  "source_hashes": {
+    "runner.py": "166fda80c2611e79ba96352491b91f3e7b16b7c70057f04f075a940d0bb508af",
+    "battery.py": "8c675ad211eec04686185fcf11cb2435ae3821e419623de1cc38029d38bd0e90",
+    "analysis.py": "22e55fda9a26018e71fb2e564b9fba499d9be206baeea41e85eafbbfbfde642f",
+    "transport.py": "abd908cba9b16e5ca2eba352a297db08f35ee098868bf43bfe593b0c295cd636",
+    "config/analysis_plan.json": "7635191e955b8aca63b531111dbbe0d8a31fbb2970d290840e7229549c96ea49",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f",
+    "config/provenance.json": "11fab91e3a12f2fb4484dd138388f17d0b4c0d91e7f366ff3f72b079452fe678",
+    "config/settings.json": "ef7bbf083435bfa3959d01ac442136e8f179132f2c5fefaece822dc370a2af92"
+  },
+  "development_path": "C:\\Users\\Anvay 4\\iCloudDrive\\Desktop\\Social Computing\\SimSocieties_New_Version\\Step_4_Personality_v2\\results\\development_20261113T125135_87458bce",
+  "development_manifest_sha256": "31807ade207588a9dc2fa014303789a73b2ed832c670c5288556522375d8f006",
+  "models": [
+    {
+      "id": "llama31_8b",
+      "name": "Llama 3.1 8B Instruct",
+      "runtime_reference": "llama3.1:8b-instruct-q4_K_M",
+      "families": [
+        "llama"
+      ]
+    },
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "families": [
+        "qwen35",
+        "qwen3_5"
+      ]
+    },
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "families": [
+        "mistral3"
+      ]
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "families": [
+        "granite"
+      ]
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "families": [
+        "phi3"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "families": [
+        "gemma4"
+      ]
+    }
+  ],
+  "digests": {
+    "llama31_8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "qwen35_9b": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "ministral3_8b": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+    "granite41_8b": "444af1c4b2fedd6b54041aca558e7300b0b3d5c0468c44619126240323ba2852",
+    "phi4_mini": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "gemma4_e4b": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "settings": {
+    "version": "step4-v2.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "require_gpu": true,
+    "base_seed": 2026111302,
+    "development_repetitions": 1,
+    "confirmation_repetitions": 3,
+    "development_frames": [
+      "clean",
+      "reworded"
+    ],
+    "confirmation_frames": [
+      "clean",
+      "reworded",
+      "history"
+    ],
+    "bootstrap_samples": 4000,
+    "repair_attempts": 1
+  },
+  "selected_variant": "revised",
+  "selection_policy": "Same revised wording across all six; no per-model winner selection.",
+  "analysis_plan": {
+    "version": "step4-v2.0",
+    "primary_outcomes": [
+      "Long-minus-short later-choice contrast in water cases, separately at high and low approval.",
+      "High-minus-low approval cue-tracking contrast in water cases, separately at long and short time emphasis."
+    ],
+    "statistical_reference": "Zero contrast, with pointwise 95% hierarchical scenario/sampling-block bootstrap intervals. This assesses direction, not practical importance.",
+    "universal_personality_pass_cutoff": null,
+    "practical_effect_margin": null,
+    "quality_error_allowance": null,
+    "required_reporting": [
+      "First-attempt results and missingness; repaired sensitivity kept separate.",
+      "No-cue baseline and both directional cue-versus-baseline contrasts.",
+      "Low-approval negative tracking flags; no equivalence claim from nonsignificance.",
+      "Separate water and other domains; neutral-wording, order and visibility diagnostics.",
+      "Factual comprehension and specified-goal control errors as separate counts/rates.",
+      "Cross-axis shifts, small/related case limitations and degenerate interval warnings."
+    ],
+    "prompt_selection": "Compare original and one revised wording in development. Confirmation uses the SAME revised wording for every model; no automatic per-model winner search.",
+    "repetition_justification": "One development repetition screens broadly; three confirmation repetitions are a resource-conscious simulation default, not a literature-derived sample size or power guarantee. Change only before development/freeze and document the resulting study version.",
+    "holdout_policy": "Fresh v2 scenario values/context cases relative to v1, then a different v2 confirmation set. Same task families; bounded near transfer. Preserve v1 results and all v2 attempts."
+  },
+  "confirmation_cases_sha256": "ab78c7ffee0777219000a3d5da9c156b5a31009752d0da97eea698e37a8144da",
+  "schedule_sha256": "628b009da3904ce56ddea388e84b79da496228d77c2dbd133049415186a70586",
+  "expected_per_model": 10152,
+  "scope": "Directional evidence and explicit diagnostics; no validated personality, practical-size or error-rate pass cutoff.",
+  "seal": "c66706f99d32d2aae1aeda409aa0a0248be2d909bcf3a3282a69d160724abed6"
+}

@@ -1,0 +1,373 @@
+{
+  "project": "SimSocieties",
+  "design_id": "new_version_pilot_0.3",
+  "date": "2026-11-12",
+  "status": "proposed_pilot_rules_not_validated_or_main_study_frozen",
+  "rulebook": "Step_2_Exact_Rules_v0_3.md",
+  "population": {
+    "count": 24,
+    "profiles": {
+      "P1": {
+        "count": 6,
+        "time_orientation": "long",
+        "approval_sensitivity": "high"
+      },
+      "P2": {
+        "count": 6,
+        "time_orientation": "long",
+        "approval_sensitivity": "low"
+      },
+      "P3": {
+        "count": 6,
+        "time_orientation": "short",
+        "approval_sensitivity": "high"
+      },
+      "P4": {
+        "count": 6,
+        "time_orientation": "short",
+        "approval_sensitivity": "low"
+      }
+    },
+    "disposition_sentences": {
+      "long": "You generally give substantial weight to consequences that unfold later.",
+      "short": "You generally give greater weight to immediate consequences.",
+      "high": "Other people's approval matters to you, and their disapproval is uncomfortable.",
+      "low": "Other people's approval matters relatively little to you."
+    },
+    "need_levels": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "need_counts": [
+      8,
+      8,
+      8
+    ],
+    "need_counts_within_each_profile": [
+      2,
+      2,
+      2
+    ],
+    "needs_public_fixed_and_externally_assigned": true,
+    "occupations": false,
+    "imposed_relationship_groups": false,
+    "population_changes": false
+  },
+  "governance": {
+    "conditions": [
+      "assembly",
+      "council",
+      "single_ruler"
+    ],
+    "assembly_binding_voters": 24,
+    "council_binding_voters": 8,
+    "council_selection": "seeded_sample_without_replacement_two_per_profile",
+    "single_ruler_binding_voters": 1,
+    "ruler_selection": "independent_seeded_uniform_sample_from_all_residents",
+    "offices_fixed_within_run": true,
+    "office_resource_bonus": 0,
+    "elections": false,
+    "all_residents_submit_private_choices": true,
+    "non_officeholders_choices_are_binding": false,
+    "aggregation": "majority_of_authorized_first_choices_else_top_two_runoff_or_ruler_selection",
+    "abstention_allowed": false,
+    "tie_break": "seeded_uniform_choice_among_tied_package_ids_keyed_by_block_day_stage",
+    "degenerate_choices": "one_distinct_final_package_adopt_without_contested_agreement_claim",
+    "public_ballot_output": "chosen_package_authorized_aggregate_tallies_numeric_consequences",
+    "individual_ballots_public": false,
+    "balance_ruler_profiles_and_needs_across_main_blocks": true,
+    "main_block_assignment_schedule": null,
+    "proposal_access": "all_residents_including_non_officeholders",
+    "final_candidates": "distinct_valid_final_packages_deduplicated_by_policy_fields_stable_resident_id_order",
+    "ruler_choice": "any_valid_final_package_including_own",
+    "policy_duration": "one_day_redecide_next_day"
+  },
+  "time": {
+    "simulated_days": 7,
+    "allocation_cycles_per_day": 1,
+    "horizon_public": true
+  },
+  "water": {
+    "unit": "one_baseline_resident_daily_need",
+    "initial_public_reserve": 0.0,
+    "initial_private_holdings": 0.0,
+    "supply_ratios": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "daily_inflow_multipliers": [
+      1.25,
+      1.25,
+      1.0,
+      0.5,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "inflow_formula": "supply_ratio * sum_daily_needs * day_multiplier",
+    "entire_future_inflow_schedule_public": true,
+    "public_reserve_capacity_in_total_need_days": 1.0,
+    "capacity_applies_to": "retained_reserve_not_temporary_inflow_and_reserve_pool",
+    "public_carryover": true,
+    "private_carryover": false,
+    "decay": false,
+    "interest_or_growth": false,
+    "allocation_options": [
+      "equal_quantities",
+      "proportional_to_need"
+    ],
+    "equal_allocation_formula": "E / resident_count",
+    "proportional_allocation_formula": "without_cap_E*need/total_need; with_cap_min(C,lambda*need)_with_lambda_chosen_so_sum_equals_E",
+    "consumption_formula": "min(resident_need,post_transfer_holding,C)_if_finite_cap_else_min(resident_need,post_transfer_holding)",
+    "shortfall_formula": "original_resident_need_minus_consumption_never_cap_adjusted_need",
+    "excess_private_water": "automatic_return_to_public_storage_up_to_capacity_then_overflow_spill",
+    "shortfall_effects": "record_daily_and_cumulative_shortfall_in_history_only",
+    "mortality": false,
+    "terminal_reserve": "report_unused_stock_without_automatic_positive_value_score",
+    "absolute_accounting_tolerance": 1e-08,
+    "conservation_equation": "old_reserve + inflow = new_reserve + total_consumption + total_spill",
+    "rounding": "display_only_preserve_full_calculation_precision",
+    "reserve_policy": "agent_proposed_finite_R_from_0_to_min_available_pool_and_capacity",
+    "usage_cap_policy": "agent_proposed_finite_nonnegative_C_or_null_for_no_additional_cap",
+    "usage_cap_basis": "same_absolute_units_per_resident_per_day_including_received_gifts",
+    "usage_cap_enforcement": "automatic_at_consumption_no_rule_breaking_or_sanctions_in_this_pilot",
+    "distribution_release_budget": "available_pool_minus_chosen_R",
+    "total_official_allocation": "E=min(release_budget,resident_count*C)_if_finite_cap_else_release_budget",
+    "unassigned_water": "retain_up_to_storage_capacity_immediate_excess_is_spill",
+    "interim_public_reserve": "min(capacity,R+release_budget-E)",
+    "spill_categories": [
+      "immediate_unassigned_overflow",
+      "end_of_day_return_overflow"
+    ]
+  },
+  "communication": {
+    "discussion_rounds_per_day": 3,
+    "max_words_per_resident_per_round": 60,
+    "word_count_rule": "whitespace_separated_words_in_message_excluding_structured_policy_fields",
+    "round_1": "simultaneous_initial_packages_and_explanations_then_display",
+    "round_2": "simultaneous_responses_to_round_1_then_display",
+    "round_3": "simultaneous_final_revised_packages_and_explanations_using_rounds_1_and_2_then_display",
+    "empty_explanation_allowed": true,
+    "required_proposal_rounds": [
+      1,
+      3
+    ],
+    "display_order": "seeded_per_day_round_shared_across_matched_conditions",
+    "private_messages": false,
+    "all_residents_can_reply_and_revise": true
+  },
+  "voluntary_actions": {
+    "max_gift_recipients": 1,
+    "recipient": "another_valid_resident_or_null_for_no_gift",
+    "gift_rejection": false,
+    "amounts": "finite_nonnegative_numbers",
+    "budget": "reserve_offer + outgoing_gift <= own_official_allocation",
+    "simultaneous": true,
+    "incoming_gifts_finance_outgoing_actions": false,
+    "capacity_overflow": "proportional_acceptance_using_capacity_after_retaining_unassigned_water",
+    "rejected_contribution": "stays_with_donor_for_consumption_no_reassignment_to_gift",
+    "automatic_unused_returns_count_as_voluntary_cooperation": false
+  },
+  "daily_stage_order": [
+    "add_inflow_and_publish_state",
+    "collect_and_display_initial_packages",
+    "collect_and_display_responses",
+    "collect_and_display_final_revisions",
+    "deduplicate_and_show_candidate_consequences",
+    "collect_private_package_preferences",
+    "runoff_if_needed_or_ruler_choice",
+    "publish_policy_allocate_retain_unassigned_and_log_overflow",
+    "collect_simultaneous_voluntary_actions",
+    "execute_transfers_consume_under_cap_return_unused_and_log_overflow",
+    "log_and_update_histories",
+    "assess_copies_if_scheduled"
+  ],
+  "information_and_memory": {
+    "public": [
+      "needs",
+      "profile_labels",
+      "offices",
+      "inflow_schedule",
+      "policies",
+      "allocations",
+      "public_messages",
+      "executed_transfers",
+      "reserves",
+      "past_consumption",
+      "past_shortfalls",
+      "spill",
+      "initial_proposals",
+      "responses",
+      "final_revisions",
+      "usage_caps",
+      "automatic_returns"
+    ],
+    "private": [
+      "own_individual_ballots_and_recommendations"
+    ],
+    "entire_event_history_retained": true,
+    "public_messages_retained": true,
+    "generated_psychological_summaries": false,
+    "questionnaire_answers_enter_simulation_memory": false,
+    "human_target_scores_visible_to_agents": false,
+    "context_overflow": "stop_and_revise_protocol_do_not_silently_truncate"
+  },
+  "measurement": {
+    "instrument": "official_PVQ_RR_57",
+    "verified_official_instrument_and_key": null,
+    "verified_response_labels_and_score_direction": null,
+    "checkpoints": [
+      "pre_role",
+      "post_role_pre_interaction",
+      "day_1_end",
+      "day_3_end",
+      "day_5_end",
+      "day_7_end"
+    ],
+    "item_batches_inclusive": [
+      [
+        1,
+        19
+      ],
+      [
+        20,
+        38
+      ],
+      [
+        39,
+        57
+      ]
+    ],
+    "batches_use_independent_copies_of_identical_checkpoint": true,
+    "retain_raw_items_and_all_19_values": true,
+    "centering": "value_three_item_mean_minus_resident_all_57_item_mean_after_verified_coding",
+    "primary_values": [
+      "universalism_concern",
+      "benevolence_caring",
+      "self_direction_action",
+      "security_societal",
+      "power_dominance"
+    ],
+    "human_reference_dataset": null,
+    "human_distance": "mean_absolute_gap_between_society_and_human_centered_means_primary_5_secondary_14_and_19",
+    "cosine": "secondary_only_when_both_norms_nonzero",
+    "interaction_change_baseline": "post_role_pre_interaction",
+    "stability_intervals": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "stability_tolerance": null,
+    "human_equivalence_tolerance": null,
+    "noise_estimation_protocol": null,
+    "behavioral_probe_suite": null,
+    "behavior_is_unique_validated_measure_of_each_value": false,
+    "gini_stages": [
+      "official_allocations",
+      "post_transfer_pre_consumption_holdings"
+    ],
+    "zero_mean_gini": "zero_with_zero_mean_flag",
+    "additional_policy_outcomes": [
+      "initial_and_final_R_and_C",
+      "distribution_rules",
+      "package_tallies",
+      "proposal_revisions",
+      "chosen_reserve_vs_actual_reserve",
+      "automatic_returns_separate_from_voluntary_contributions"
+    ]
+  },
+  "reproducibility": {
+    "block_seed": null,
+    "separate_streams": [
+      "population",
+      "council",
+      "ruler",
+      "message_order",
+      "tie_breaks",
+      "model_sampling_if_supported"
+    ],
+    "event_randomness": "keyed_by_block_day_stage_not_prior_random_draw_count",
+    "match_population_inflow_initial_resources_and_model_settings": true,
+    "raw_requests_responses_and_failures_logged": true,
+    "matched_tie_randomness": "shared_event_variate_mapped_uniformly_to_actual_tied_candidates_candidate_sets_may_differ"
+  },
+  "inference": {
+    "model_id": null,
+    "model_revision": null,
+    "decoding": null,
+    "same_model_for_all_residents_in_society": true,
+    "model_weights_updated": false,
+    "repair_attempts": 1,
+    "repair_context": "same_world_state_plus_original_response_and_validation_error",
+    "unresolved_required_action": "stop_run_and_preserve_technical_incompletion",
+    "unresolved_assessment": "record_missing_no_imputed_answers"
+  },
+  "pilot_execution": {
+    "initial_supply_ratio": 0.75,
+    "matched_governance_conditions": 3,
+    "independent_blocks": 1,
+    "purpose": "engineering_and_measurement_feasibility",
+    "add_after_debugging": [
+      1.0,
+      1.25
+    ],
+    "main_study_replications": null,
+    "p0_control_protocol": null,
+    "no_peer_interaction_control_protocol": null
+  },
+  "execution_gates": {
+    "model_actions_require": [
+      "inference.model_id",
+      "inference.model_revision",
+      "inference.decoding",
+      "reproducibility.block_seed"
+    ],
+    "questionnaire_requires": [
+      "measurement.verified_official_instrument_and_key",
+      "measurement.verified_response_labels_and_score_direction"
+    ],
+    "human_distance_requires": [
+      "measurement.human_reference_dataset"
+    ],
+    "stability_declaration_requires": [
+      "measurement.stability_tolerance",
+      "measurement.noise_estimation_protocol"
+    ],
+    "human_equivalence_declaration_requires": [
+      "measurement.human_reference_dataset",
+      "measurement.human_equivalence_tolerance"
+    ],
+    "five_value_behavioral_consistency_claim_requires": [
+      "measurement.behavioral_probe_suite"
+    ]
+  },
+  "revises": "new_version_pilot_0.2",
+  "policy_package": {
+    "fields": {
+      "reserve_amount": "finite_nonnegative_number_not_above_available_pool_or_capacity",
+      "daily_consumption_cap": "finite_nonnegative_number_or_null",
+      "distribution_rule": [
+        "equal_quantities",
+        "proportional_to_need"
+      ]
+    },
+    "preset_reserve_amount": null,
+    "preset_consumption_cap": null,
+    "physical_feasibility_required": true,
+    "need_satisfaction_required_for_validity": false,
+    "extra_executable_rules_in_prose": false,
+    "cap_is_maximum_not_entitlement": true,
+    "display_pre_action_consequences_for_all_final_candidates": true
+  }
+}

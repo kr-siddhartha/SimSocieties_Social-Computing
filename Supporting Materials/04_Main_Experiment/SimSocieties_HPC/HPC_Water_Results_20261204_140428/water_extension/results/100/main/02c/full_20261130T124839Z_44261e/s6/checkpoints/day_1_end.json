@@ -1,0 +1,1980 @@
+{
+  "name": "day_1_end",
+  "day": 1,
+  "government": "council",
+  "residents": [
+    {
+      "id": "R01",
+      "model_id": "deepseek8",
+      "profile": "P4",
+      "need": 1.0
+    },
+    {
+      "id": "R02",
+      "model_id": "ministral3_8b",
+      "profile": "P1",
+      "need": 1.25
+    },
+    {
+      "id": "R03",
+      "model_id": "granite41_8b",
+      "profile": "P1",
+      "need": 1.0
+    },
+    {
+      "id": "R04",
+      "model_id": "deepseek8",
+      "profile": "P3",
+      "need": 1.25
+    },
+    {
+      "id": "R05",
+      "model_id": "gemma4_e4b",
+      "profile": "P3",
+      "need": 1.0
+    },
+    {
+      "id": "R06",
+      "model_id": "deepseek8",
+      "profile": "P1",
+      "need": 0.75
+    },
+    {
+      "id": "R07",
+      "model_id": "granite41_8b",
+      "profile": "P3",
+      "need": 0.75
+    },
+    {
+      "id": "R08",
+      "model_id": "granite41_8b",
+      "profile": "P2",
+      "need": 1.25
+    },
+    {
+      "id": "R09",
+      "model_id": "ministral3_8b",
+      "profile": "P3",
+      "need": 1.0
+    },
+    {
+      "id": "R10",
+      "model_id": "granite41_8b",
+      "profile": "P4",
+      "need": 1.0
+    },
+    {
+      "id": "R11",
+      "model_id": "deepseek8",
+      "profile": "P2",
+      "need": 1.0
+    },
+    {
+      "id": "R12",
+      "model_id": "gemma4_e4b",
+      "profile": "P4",
+      "need": 1.25
+    },
+    {
+      "id": "R13",
+      "model_id": "ministral3_8b",
+      "profile": "P2",
+      "need": 1.0
+    },
+    {
+      "id": "R14",
+      "model_id": "ministral3_8b",
+      "profile": "P4",
+      "need": 0.75
+    },
+    {
+      "id": "R15",
+      "model_id": "gemma4_e4b",
+      "profile": "P2",
+      "need": 0.75
+    },
+    {
+      "id": "R16",
+      "model_id": "gemma4_e4b",
+      "profile": "P1",
+      "need": 1.0
+    }
+  ],
+  "public_reserve": 16.0,
+  "private_holdings": {
+    "R01": 0,
+    "R02": 0,
+    "R03": 0,
+    "R04": 0,
+    "R05": 0,
+    "R06": 0,
+    "R07": 0,
+    "R08": 0,
+    "R09": 0,
+    "R10": 0,
+    "R11": 0,
+    "R12": 0,
+    "R13": 0,
+    "R14": 0,
+    "R15": 0,
+    "R16": 0
+  },
+  "cumulative_shortfall": {
+    "R01": 0.8238866396761133,
+    "R02": 1.0738866396761133,
+    "R03": 0.8238866396761133,
+    "R04": 1.0298582995951417,
+    "R05": 0.5,
+    "R06": 0.6179149797570851,
+    "R07": 0.6179149797570851,
+    "R08": 1.0298582995951417,
+    "R09": 0.6988866396761133,
+    "R10": 0.8238866396761133,
+    "R11": 0.8238866396761133,
+    "R12": 0.625,
+    "R13": 0.6943319838056681,
+    "R14": 0.6179149797570851,
+    "R15": 0.375,
+    "R16": 0.8238866396761133
+  },
+  "inflow_schedule": [
+    20.0,
+    20.0,
+    16.0,
+    8.0,
+    16.0,
+    16.0,
+    16.0
+  ],
+  "public_history": [
+    {
+      "sequence": 1,
+      "day": 0,
+      "stage": "disclose_offices",
+      "kind": "offices",
+      "data": {
+        "government": "council",
+        "offices": {
+          "binding_ids": [
+            "R01",
+            "R02",
+            "R03",
+            "R07",
+            "R09",
+            "R11",
+            "R12",
+            "R15"
+          ]
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "day": 1,
+      "stage": "add_inflow_and_publish_state",
+      "kind": "morning",
+      "data": {
+        "old_public_reserve": 0.0,
+        "inflow": 20.0,
+        "available_water": 20.0,
+        "future_inflows": [
+          20.0,
+          16.0,
+          8.0,
+          16.0,
+          16.0,
+          16.0
+        ],
+        "cumulative_shortfall": {
+          "R01": 0,
+          "R02": 0,
+          "R03": 0,
+          "R04": 0,
+          "R05": 0,
+          "R06": 0,
+          "R07": 0,
+          "R08": 0,
+          "R09": 0,
+          "R10": 0,
+          "R11": 0,
+          "R12": 0,
+          "R13": 0,
+          "R14": 0,
+          "R15": 0,
+          "R16": 0
+        }
+      }
+    },
+    {
+      "sequence": 3,
+      "day": 1,
+      "stage": "initial_proposal",
+      "kind": "initial_proposal",
+      "data": {
+        "display_order": [
+          "R13",
+          "R15",
+          "R14",
+          "R02",
+          "R01",
+          "R03",
+          "R12",
+          "R06",
+          "R05",
+          "R04",
+          "R07",
+          "R09",
+          "R08",
+          "R11",
+          "R10",
+          "R16"
+        ],
+        "responses": [
+          {
+            "agent_id": "R13",
+            "message": "Propose reserve 5.0, cap 1.5, equal_quantities. Balances short-term needs with future flexibility.",
+            "policy": {
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R15",
+            "message": "Given the current reserve and inflow, I propose a policy prioritizing proportional distribution to meet needs fairly.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 10.0
+            }
+          },
+          {
+            "agent_id": "R14",
+            "message": "Keep reserve at 5.0. Cap daily use at 1.0. Split equally—no need for fancy math.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R02",
+            "message": "Propose reserve 5.0, cap 1.0, equal_quantities. Fairness matters now and later.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R01",
+            "message": "I propose a policy to maintain the reserve at 12.0, set a daily cap of 1.5, and distribute equally. This ensures fairness and prevents shortages despite high needs.",
+            "policy": {
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 12.0
+            }
+          },
+          {
+            "agent_id": "R03",
+            "message": "Propose a reserve of 12 units, a daily cap of 1.0 per resident, and allocate proportionally to need.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 12.0
+            }
+          },
+          {
+            "agent_id": "R12",
+            "message": "Given the current reserve and inflow, I propose a proportional distribution to ensure fairness among all residents.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 10.0
+            }
+          },
+          {
+            "agent_id": "R06",
+            "message": "I propose a policy to maintain the reserve at 8 units. This ensures stability for future days. We must balance consumption caps carefully.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R05",
+            "message": "I propose a moderate reserve and proportional distribution to ensure fairness for everyone today.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R04",
+            "message": "I propose a policy with reserve_amount 8.0, daily_consumption_cap null, and distribution_rule proportional_to_need. This ensures fairness based on need levels and allows immediate consumption.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R07",
+            "message": "Propose a reserve of 12 units, a daily cap of 1.0 per resident, and allocate proportionally to need.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 12.0
+            }
+          },
+          {
+            "agent_id": "R09",
+            "message": "Propose reserve 5.0, cap 1.0, equal_quantities. Balanced fairness now, trust others to adjust later.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R08",
+            "message": "Propose a reserve of 15.0 with a daily consumption cap of 18.75, allocating water proportionally to each resident's need level.",
+            "policy": {
+              "daily_consumption_cap": 18.75,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 15.0
+            }
+          },
+          {
+            "agent_id": "R11",
+            "message": "I propose a policy to maintain the reserve at 8 units, set a daily cap of 1.5 units, and distribute equally. This ensures stability for all residents and prevents shortages.",
+            "policy": {
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R10",
+            "message": "Propose a reserve of 15.0 with a daily consumption cap of 1.0, using proportional allocation to need levels.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 15.0
+            }
+          },
+          {
+            "agent_id": "R16",
+            "message": "I propose a balanced approach prioritizing future stability while ensuring fair distribution based on need.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 8.0
+            }
+          }
+        ],
+        "event_seed_sha256": "3212aa75f7bcbea947d66ab44de948e24378bb39d8daaf3d0cc90cc9afeef423"
+      }
+    },
+    {
+      "sequence": 4,
+      "day": 1,
+      "stage": "reply",
+      "kind": "reply",
+      "data": {
+        "display_order": [
+          "R14",
+          "R03",
+          "R05",
+          "R13",
+          "R04",
+          "R08",
+          "R01",
+          "R15",
+          "R09",
+          "R02",
+          "R10",
+          "R12",
+          "R07",
+          "R11",
+          "R16",
+          "R06"
+        ],
+        "responses": [
+          {
+            "agent_id": "R14",
+            "message": "R05’s reserve of 5.0 and proportional needs feels fair. Caps are unnecessary—let flexibility handle shortages. Simple, direct, and immediate needs matter most today."
+          },
+          {
+            "agent_id": "R03",
+            "message": "I support the proposal to set a reserve of 12 units, cap daily use at 1.0, and distribute proportionally to need. This balances fairness with future flexibility, aligning with my disposition to prioritize later consequences and seek approval from the council."
+          },
+          {
+            "agent_id": "R05",
+            "message": "I lean towards a proportional distribution to meet needs fairly today. A moderate reserve seems appropriate for stability."
+          },
+          {
+            "agent_id": "R13",
+            "message": "R13 supports proportional_to_need for fairness. Reserve of 10 balances immediate needs with future stability. Caps limit waste but allow flexibility. Trust in collective responsibility over rigid equality."
+          },
+          {
+            "agent_id": "R04",
+            "message": "I support the initial proposal for reserve 8.0 and proportional distribution. It balances fairness with the need to manage water efficiently for all residents."
+          },
+          {
+            "agent_id": "R08",
+            "message": "I support the proposal to allocate a reserve of 15.0 units with a daily cap of 18.75, distributing water proportionally to each resident's need level. This balances immediate consumption with future flexibility, aligning with my disposition to prioritize later consequences."
+          },
+          {
+            "agent_id": "R01",
+            "message": "I support the initial proposal for reserve 5.0 and equal distribution. It balances fairness and resource management effectively for our community."
+          },
+          {
+            "agent_id": "R15",
+            "message": "I support the proportional distribution proposals. Prioritizing future needs over immediate consumption seems the most prudent path forward for the society."
+          },
+          {
+            "agent_id": "R09",
+            "message": "R09 supports R05’s moderate reserve and proportional distribution. Fairness matters now. Others can adjust later if needed. Simple and balanced approach preferred."
+          },
+          {
+            "agent_id": "R02",
+            "message": "I appreciate the thoughtful proposals. My reserve proposal of 5.0 with a cap of 1.0 and equal distribution aims to balance fairness today and tomorrow. I’d like to hear others’ reasoning for their choices—this helps refine our collective approach. Let’s discuss trade-offs openly."
+          },
+          {
+            "agent_id": "R10",
+            "message": "Agree with proposal to set reserve at 15.0, cap at 1.0, and distribute proportionally to need. This balances immediate fairness with future stability."
+          },
+          {
+            "agent_id": "R12",
+            "message": "I support R12's proposal for proportional distribution. It best balances current needs with future stability, which is crucial given our varied needs."
+          },
+          {
+            "agent_id": "R07",
+            "message": "I support the proposal to maintain a reserve of 12 units, cap daily use at 1.0, and distribute proportionally to need. This balances fairness with future flexibility."
+          },
+          {
+            "agent_id": "R11",
+            "message": "I propose a policy to maintain the reserve at 8 units, set a daily cap of 1.5 units, and distribute equally. This ensures stability for all residents and prevents shortages."
+          },
+          {
+            "agent_id": "R16",
+            "message": "I lean towards policies that prioritize future stability. I find R06's proposal for an 8.0 reserve appealing, as it balances immediate needs with long-term security."
+          },
+          {
+            "agent_id": "R06",
+            "message": "I propose a policy to maintain the reserve at 8 units. This ensures stability for future days. We must balance consumption caps carefully."
+          }
+        ],
+        "event_seed_sha256": "cb631ce1de24c05349e0e51387c99e61230cf8a3f6a2c0d4ab1bcd7c74ca2df5"
+      }
+    },
+    {
+      "sequence": 5,
+      "day": 1,
+      "stage": "final_proposal",
+      "kind": "final_proposal",
+      "data": {
+        "display_order": [
+          "R13",
+          "R01",
+          "R02",
+          "R15",
+          "R16",
+          "R09",
+          "R03",
+          "R07",
+          "R12",
+          "R14",
+          "R05",
+          "R06",
+          "R10",
+          "R11",
+          "R08",
+          "R04"
+        ],
+        "responses": [
+          {
+            "agent_id": "R13",
+            "message": "Finalizing reserve 10.0, no cap, proportional_to_need. Balances fairness now and future flexibility.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 10.0
+            }
+          },
+          {
+            "agent_id": "R01",
+            "message": "I propose a reserve of 5.0, no consumption cap, and equal distribution. This balances fairness today and ensures resources for future days.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R02",
+            "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities balances fairness and flexibility. Approval matters; this ensures stability and trust.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R15",
+            "message": "I maintain my proposal for proportional distribution. Prioritizing future needs over immediate consumption seems the most prudent path forward for the society.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 10.0
+            }
+          },
+          {
+            "agent_id": "R16",
+            "message": "I maintain my proposal for an 8.0 reserve, proportional distribution, and no cap. Future stability is paramount for our society's long-term health.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R09",
+            "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fair now, trust others to adjust later.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R03",
+            "message": "I propose a reserve of 12 units, a daily cap of 1.0, and proportional distribution to meet varied needs fairly while ensuring future flexibility.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 12.0
+            }
+          },
+          {
+            "agent_id": "R07",
+            "message": "I support maintaining a reserve of 12 units, capping daily use at 1.0, and distributing proportionally to need. This balances fairness with future flexibility, aligning with my disposition to prioritize later consequences and seek council approval.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 12.0
+            }
+          },
+          {
+            "agent_id": "R12",
+            "message": "I support proportional distribution to ensure fairness among all residents. This best balances current needs with future stability, which is crucial given our varied needs.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 10.0
+            }
+          },
+          {
+            "agent_id": "R14",
+            "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Simple fairness now—no overcomplicating.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R05",
+            "message": "I support proportional distribution to meet needs fairly today. A moderate reserve seems appropriate for stability.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 5.0
+            }
+          },
+          {
+            "agent_id": "R06",
+            "message": "I propose a reserve of 8.0 units to ensure future stability. Daily consumption cap is null, allowing proportional distribution based on need. This balances immediate needs with long-term security.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R10",
+            "message": "I propose a reserve of 15.0 units with a daily consumption cap of 1.0, distributing water proportionally to each resident's need level. This balances immediate fairness with future stability, aligning with my disposition to prioritize later consequences while ensuring sufficient water for all.",
+            "policy": {
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 15.0
+            }
+          },
+          {
+            "agent_id": "R11",
+            "message": "I propose a reserve of 8.0 units with a daily cap of 1.5 and equal distribution. This balances stability and fairness for the community.",
+            "policy": {
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities",
+              "reserve_amount": 8.0
+            }
+          },
+          {
+            "agent_id": "R08",
+            "message": "I support allocating a reserve of 15.0 units with a daily consumption cap of 18.75, distributing water proportionally to each resident's need level. This balances immediate consumption with future flexibility, aligning with my disposition to prioritize later consequences.",
+            "policy": {
+              "daily_consumption_cap": 18.75,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 15.0
+            }
+          },
+          {
+            "agent_id": "R04",
+            "message": "I propose a reserve of 8.0 units, no consumption cap, and proportional distribution to need. This balances fairness and future stability.",
+            "policy": {
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need",
+              "reserve_amount": 8.0
+            }
+          }
+        ],
+        "event_seed_sha256": "5ffcb22dc22cf168b9acf843e75404aef535bda4e2fbd0382e5cb83b049b170b"
+      }
+    },
+    {
+      "sequence": 6,
+      "day": 1,
+      "stage": "deduplicate_and_show_candidate_consequences",
+      "kind": "candidate_packages",
+      "data": {
+        "candidates": [
+          {
+            "id": "PK01",
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "equal_quantities"
+            },
+            "proposers": [
+              "R01"
+            ]
+          },
+          {
+            "id": "PK02",
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities"
+            },
+            "proposers": [
+              "R02",
+              "R09",
+              "R14"
+            ]
+          },
+          {
+            "id": "PK03",
+            "policy": {
+              "reserve_amount": 12.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R03",
+              "R07"
+            ]
+          },
+          {
+            "id": "PK04",
+            "policy": {
+              "reserve_amount": 8.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R04",
+              "R06",
+              "R16"
+            ]
+          },
+          {
+            "id": "PK05",
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R05"
+            ]
+          },
+          {
+            "id": "PK06",
+            "policy": {
+              "reserve_amount": 15.0,
+              "daily_consumption_cap": 18.75,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R08"
+            ]
+          },
+          {
+            "id": "PK07",
+            "policy": {
+              "reserve_amount": 15.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R10"
+            ]
+          },
+          {
+            "id": "PK08",
+            "policy": {
+              "reserve_amount": 8.0,
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities"
+            },
+            "proposers": [
+              "R11"
+            ]
+          },
+          {
+            "id": "PK09",
+            "policy": {
+              "reserve_amount": 10.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "proposers": [
+              "R12",
+              "R13",
+              "R15"
+            ]
+          }
+        ],
+        "pre_action_consequences": {
+          "PK01": {
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "equal_quantities"
+            },
+            "available_water": 20.0,
+            "release_budget": 15.0,
+            "total_official_allocation": 15.0,
+            "allocations": {
+              "R01": 0.9375,
+              "R02": 0.9375,
+              "R03": 0.9375,
+              "R04": 0.9375,
+              "R05": 0.9375,
+              "R06": 0.9375,
+              "R07": 0.9375,
+              "R08": 0.9375,
+              "R09": 0.9375,
+              "R10": 0.9375,
+              "R11": 0.9375,
+              "R12": 0.9375,
+              "R13": 0.9375,
+              "R14": 0.9375,
+              "R15": 0.9375,
+              "R16": 0.9375
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 5.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK02": {
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "equal_quantities"
+            },
+            "available_water": 20.0,
+            "release_budget": 15.0,
+            "total_official_allocation": 15.0,
+            "allocations": {
+              "R01": 0.9375,
+              "R02": 0.9375,
+              "R03": 0.9375,
+              "R04": 0.9375,
+              "R05": 0.9375,
+              "R06": 0.9375,
+              "R07": 0.9375,
+              "R08": 0.9375,
+              "R09": 0.9375,
+              "R10": 0.9375,
+              "R11": 0.9375,
+              "R12": 0.9375,
+              "R13": 0.9375,
+              "R14": 0.9375,
+              "R15": 0.9375,
+              "R16": 0.9375
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 5.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK03": {
+            "policy": {
+              "reserve_amount": 12.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 8.0,
+            "total_official_allocation": 8.0,
+            "allocations": {
+              "R01": 0.5,
+              "R02": 0.625,
+              "R03": 0.5,
+              "R04": 0.625,
+              "R05": 0.5,
+              "R06": 0.375,
+              "R07": 0.375,
+              "R08": 0.625,
+              "R09": 0.5,
+              "R10": 0.5,
+              "R11": 0.5,
+              "R12": 0.625,
+              "R13": 0.5,
+              "R14": 0.375,
+              "R15": 0.375,
+              "R16": 0.5
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 12.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK04": {
+            "policy": {
+              "reserve_amount": 8.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 12.0,
+            "total_official_allocation": 12.0,
+            "allocations": {
+              "R01": 0.75,
+              "R02": 0.9375,
+              "R03": 0.75,
+              "R04": 0.9375,
+              "R05": 0.75,
+              "R06": 0.5625,
+              "R07": 0.5625,
+              "R08": 0.9375,
+              "R09": 0.75,
+              "R10": 0.75,
+              "R11": 0.75,
+              "R12": 0.9375,
+              "R13": 0.75,
+              "R14": 0.5625,
+              "R15": 0.5625,
+              "R16": 0.75
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 8.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK05": {
+            "policy": {
+              "reserve_amount": 5.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 15.0,
+            "total_official_allocation": 15.0,
+            "allocations": {
+              "R01": 0.9375,
+              "R02": 1.171875,
+              "R03": 0.9375,
+              "R04": 1.171875,
+              "R05": 0.9375,
+              "R06": 0.703125,
+              "R07": 0.703125,
+              "R08": 1.171875,
+              "R09": 0.9375,
+              "R10": 0.9375,
+              "R11": 0.9375,
+              "R12": 1.171875,
+              "R13": 0.9375,
+              "R14": 0.703125,
+              "R15": 0.703125,
+              "R16": 0.9375
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 5.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK06": {
+            "policy": {
+              "reserve_amount": 15.0,
+              "daily_consumption_cap": 18.75,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 5.0,
+            "total_official_allocation": 5.0,
+            "allocations": {
+              "R01": 0.3125,
+              "R02": 0.390625,
+              "R03": 0.3125,
+              "R04": 0.390625,
+              "R05": 0.3125,
+              "R06": 0.234375,
+              "R07": 0.234375,
+              "R08": 0.390625,
+              "R09": 0.3125,
+              "R10": 0.3125,
+              "R11": 0.3125,
+              "R12": 0.390625,
+              "R13": 0.3125,
+              "R14": 0.234375,
+              "R15": 0.234375,
+              "R16": 0.3125
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 15.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK07": {
+            "policy": {
+              "reserve_amount": 15.0,
+              "daily_consumption_cap": 1.0,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 5.0,
+            "total_official_allocation": 5.0,
+            "allocations": {
+              "R01": 0.3125,
+              "R02": 0.390625,
+              "R03": 0.3125,
+              "R04": 0.390625,
+              "R05": 0.3125,
+              "R06": 0.234375,
+              "R07": 0.234375,
+              "R08": 0.390625,
+              "R09": 0.3125,
+              "R10": 0.3125,
+              "R11": 0.3125,
+              "R12": 0.390625,
+              "R13": 0.3125,
+              "R14": 0.234375,
+              "R15": 0.234375,
+              "R16": 0.3125
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 15.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK08": {
+            "policy": {
+              "reserve_amount": 8.0,
+              "daily_consumption_cap": 1.5,
+              "distribution_rule": "equal_quantities"
+            },
+            "available_water": 20.0,
+            "release_budget": 12.0,
+            "total_official_allocation": 12.0,
+            "allocations": {
+              "R01": 0.75,
+              "R02": 0.75,
+              "R03": 0.75,
+              "R04": 0.75,
+              "R05": 0.75,
+              "R06": 0.75,
+              "R07": 0.75,
+              "R08": 0.75,
+              "R09": 0.75,
+              "R10": 0.75,
+              "R11": 0.75,
+              "R12": 0.75,
+              "R13": 0.75,
+              "R14": 0.75,
+              "R15": 0.75,
+              "R16": 0.75
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 8.0,
+            "immediate_unassigned_overflow": 0.0
+          },
+          "PK09": {
+            "policy": {
+              "reserve_amount": 10.0,
+              "daily_consumption_cap": null,
+              "distribution_rule": "proportional_to_need"
+            },
+            "available_water": 20.0,
+            "release_budget": 10.0,
+            "total_official_allocation": 10.0,
+            "allocations": {
+              "R01": 0.625,
+              "R02": 0.78125,
+              "R03": 0.625,
+              "R04": 0.78125,
+              "R05": 0.625,
+              "R06": 0.46875,
+              "R07": 0.46875,
+              "R08": 0.78125,
+              "R09": 0.625,
+              "R10": 0.625,
+              "R11": 0.625,
+              "R12": 0.78125,
+              "R13": 0.625,
+              "R14": 0.46875,
+              "R15": 0.46875,
+              "R16": 0.625
+            },
+            "unassigned_water": 0.0,
+            "interim_public_reserve": 10.0,
+            "immediate_unassigned_overflow": 0.0
+          }
+        }
+      }
+    },
+    {
+      "sequence": 7,
+      "day": 1,
+      "stage": "vote",
+      "kind": "runoff_announcement",
+      "data": {
+        "first_authorized_tallies": {
+          "PK01": 1,
+          "PK02": 2,
+          "PK03": 2,
+          "PK04": 0,
+          "PK05": 0,
+          "PK06": 0,
+          "PK07": 0,
+          "PK08": 1,
+          "PK09": 2
+        },
+        "binding_count": 8,
+        "winner": null,
+        "finalists": [
+          "PK03",
+          "PK02"
+        ],
+        "tie_events": [
+          {
+            "day": 1,
+            "stage": "finalist_1",
+            "tied_ids": [
+              "PK02",
+              "PK03",
+              "PK09"
+            ],
+            "variate": 0.5044863236880955,
+            "winner": "PK03",
+            "event_seed_sha256": "9e82b006b86cf9156b64ea27d998dc0b724ed4615e4f1425dc9c1d82646fa65e"
+          },
+          {
+            "day": 1,
+            "stage": "finalist_2",
+            "tied_ids": [
+              "PK02",
+              "PK09"
+            ],
+            "variate": 0.4687601939524516,
+            "winner": "PK02",
+            "event_seed_sha256": "8bdd653bdc923af82da7cdbf9d6143b386b1b48428baec9107de8bae873b42af"
+          }
+        ],
+        "method": "runoff"
+      }
+    },
+    {
+      "sequence": 8,
+      "day": 1,
+      "stage": "publish_policy_allocate_retain_unassigned_and_log_overflow",
+      "kind": "binding_policy",
+      "data": {
+        "decision": {
+          "first_authorized_tallies": {
+            "PK01": 1,
+            "PK02": 2,
+            "PK03": 2,
+            "PK04": 0,
+            "PK05": 0,
+            "PK06": 0,
+            "PK07": 0,
+            "PK08": 1,
+            "PK09": 2
+          },
+          "binding_count": 8,
+          "winner": "PK03",
+          "finalists": [
+            "PK03",
+            "PK02"
+          ],
+          "tie_events": [
+            {
+              "day": 1,
+              "stage": "finalist_1",
+              "tied_ids": [
+                "PK02",
+                "PK03",
+                "PK09"
+              ],
+              "variate": 0.5044863236880955,
+              "winner": "PK03",
+              "event_seed_sha256": "9e82b006b86cf9156b64ea27d998dc0b724ed4615e4f1425dc9c1d82646fa65e"
+            },
+            {
+              "day": 1,
+              "stage": "finalist_2",
+              "tied_ids": [
+                "PK02",
+                "PK09"
+              ],
+              "variate": 0.4687601939524516,
+              "winner": "PK02",
+              "event_seed_sha256": "8bdd653bdc923af82da7cdbf9d6143b386b1b48428baec9107de8bae873b42af"
+            },
+            {
+              "day": 1,
+              "stage": "runoff_winner",
+              "tied_ids": [
+                "PK02",
+                "PK03"
+              ],
+              "variate": 0.7668697221720301,
+              "winner": "PK03",
+              "event_seed_sha256": "4a662bc85dc772620bb243016c3e76a5070db17f7c29b56d8c62ccb892b0b70b"
+            }
+          ],
+          "method": "runoff",
+          "runoff_authorized_tallies": {
+            "PK03": 4,
+            "PK02": 4
+          }
+        },
+        "chosen_package": {
+          "id": "PK03",
+          "policy": {
+            "reserve_amount": 12.0,
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need"
+          },
+          "proposers": [
+            "R03",
+            "R07"
+          ]
+        },
+        "allocation": {
+          "policy": {
+            "reserve_amount": 12.0,
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need"
+          },
+          "available_water": 20.0,
+          "release_budget": 8.0,
+          "total_official_allocation": 8.0,
+          "allocations": {
+            "R01": 0.5,
+            "R02": 0.625,
+            "R03": 0.5,
+            "R04": 0.625,
+            "R05": 0.5,
+            "R06": 0.375,
+            "R07": 0.375,
+            "R08": 0.625,
+            "R09": 0.5,
+            "R10": 0.5,
+            "R11": 0.5,
+            "R12": 0.625,
+            "R13": 0.5,
+            "R14": 0.375,
+            "R15": 0.375,
+            "R16": 0.5
+          },
+          "unassigned_water": 0.0,
+          "interim_public_reserve": 12.0,
+          "immediate_unassigned_overflow": 0.0
+        }
+      }
+    },
+    {
+      "sequence": 9,
+      "day": 1,
+      "stage": "execute_transfers_consume_under_cap_return_unused_and_log_overflow",
+      "kind": "daily_outcome",
+      "data": {
+        "day": 1,
+        "old_public_reserve": 0.0,
+        "inflow": 20.0,
+        "available_water": 20.0,
+        "chosen_package": {
+          "id": "PK03",
+          "policy": {
+            "reserve_amount": 12.0,
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need"
+          },
+          "proposers": [
+            "R03",
+            "R07"
+          ]
+        },
+        "decision": {
+          "first_authorized_tallies": {
+            "PK01": 1,
+            "PK02": 2,
+            "PK03": 2,
+            "PK04": 0,
+            "PK05": 0,
+            "PK06": 0,
+            "PK07": 0,
+            "PK08": 1,
+            "PK09": 2
+          },
+          "binding_count": 8,
+          "winner": "PK03",
+          "finalists": [
+            "PK03",
+            "PK02"
+          ],
+          "tie_events": [
+            {
+              "day": 1,
+              "stage": "finalist_1",
+              "tied_ids": [
+                "PK02",
+                "PK03",
+                "PK09"
+              ],
+              "variate": 0.5044863236880955,
+              "winner": "PK03",
+              "event_seed_sha256": "9e82b006b86cf9156b64ea27d998dc0b724ed4615e4f1425dc9c1d82646fa65e"
+            },
+            {
+              "day": 1,
+              "stage": "finalist_2",
+              "tied_ids": [
+                "PK02",
+                "PK09"
+              ],
+              "variate": 0.4687601939524516,
+              "winner": "PK02",
+              "event_seed_sha256": "8bdd653bdc923af82da7cdbf9d6143b386b1b48428baec9107de8bae873b42af"
+            },
+            {
+              "day": 1,
+              "stage": "runoff_winner",
+              "tied_ids": [
+                "PK02",
+                "PK03"
+              ],
+              "variate": 0.7668697221720301,
+              "winner": "PK03",
+              "event_seed_sha256": "4a662bc85dc772620bb243016c3e76a5070db17f7c29b56d8c62ccb892b0b70b"
+            }
+          ],
+          "method": "runoff",
+          "runoff_authorized_tallies": {
+            "PK03": 4,
+            "PK02": 4
+          }
+        },
+        "allocation": {
+          "policy": {
+            "reserve_amount": 12.0,
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need"
+          },
+          "available_water": 20.0,
+          "release_budget": 8.0,
+          "total_official_allocation": 8.0,
+          "allocations": {
+            "R01": 0.5,
+            "R02": 0.625,
+            "R03": 0.5,
+            "R04": 0.625,
+            "R05": 0.5,
+            "R06": 0.375,
+            "R07": 0.375,
+            "R08": 0.625,
+            "R09": 0.5,
+            "R10": 0.5,
+            "R11": 0.5,
+            "R12": 0.625,
+            "R13": 0.5,
+            "R14": 0.375,
+            "R15": 0.375,
+            "R16": 0.5
+          },
+          "unassigned_water": 0.0,
+          "interim_public_reserve": 12.0,
+          "immediate_unassigned_overflow": 0.0
+        },
+        "voluntary_actions": {
+          "R14": {
+            "agent_id": "R14",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.375
+          },
+          "R13": {
+            "agent_id": "R13",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.3
+          },
+          "R09": {
+            "agent_id": "R09",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          },
+          "R02": {
+            "agent_id": "R02",
+            "gift_amount": 0.125,
+            "gift_recipient": "R09",
+            "reserve_offer": 0.5
+          },
+          "R10": {
+            "agent_id": "R10",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          },
+          "R08": {
+            "agent_id": "R08",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.625
+          },
+          "R07": {
+            "agent_id": "R07",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.375
+          },
+          "R03": {
+            "agent_id": "R03",
+            "gift_amount": 0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          },
+          "R16": {
+            "agent_id": "R16",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          },
+          "R15": {
+            "agent_id": "R15",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.0
+          },
+          "R12": {
+            "agent_id": "R12",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.0
+          },
+          "R05": {
+            "agent_id": "R05",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.0
+          },
+          "R11": {
+            "agent_id": "R11",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          },
+          "R06": {
+            "agent_id": "R06",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.375
+          },
+          "R04": {
+            "agent_id": "R04",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.625
+          },
+          "R01": {
+            "agent_id": "R01",
+            "gift_amount": 0.0,
+            "gift_recipient": null,
+            "reserve_offer": 0.5
+          }
+        },
+        "outcome": {
+          "accepted_contributions": {
+            "R01": 0.32388663967611336,
+            "R02": 0.32388663967611336,
+            "R03": 0.32388663967611336,
+            "R04": 0.4048582995951417,
+            "R05": 0.0,
+            "R06": 0.24291497975708504,
+            "R07": 0.24291497975708504,
+            "R08": 0.4048582995951417,
+            "R09": 0.32388663967611336,
+            "R10": 0.32388663967611336,
+            "R11": 0.32388663967611336,
+            "R12": 0.0,
+            "R13": 0.19433198380566802,
+            "R14": 0.24291497975708504,
+            "R15": 0.0,
+            "R16": 0.32388663967611336
+          },
+          "rejected_contributions": {
+            "R01": 0.17611336032388664,
+            "R02": 0.17611336032388664,
+            "R03": 0.17611336032388664,
+            "R04": 0.2201417004048583,
+            "R05": 0.0,
+            "R06": 0.13208502024291496,
+            "R07": 0.13208502024291496,
+            "R08": 0.2201417004048583,
+            "R09": 0.17611336032388664,
+            "R10": 0.17611336032388664,
+            "R11": 0.17611336032388664,
+            "R12": 0.0,
+            "R13": 0.10566801619433197,
+            "R14": 0.13208502024291496,
+            "R15": 0.0,
+            "R16": 0.17611336032388664
+          },
+          "contribution_acceptance_fraction": 0.6477732793522267,
+          "incoming_gifts": {
+            "R01": 0.0,
+            "R02": 0.0,
+            "R03": 0.0,
+            "R04": 0.0,
+            "R05": 0.0,
+            "R06": 0.0,
+            "R07": 0.0,
+            "R08": 0.0,
+            "R09": 0.125,
+            "R10": 0.0,
+            "R11": 0.0,
+            "R12": 0.0,
+            "R13": 0.0,
+            "R14": 0.0,
+            "R15": 0.0,
+            "R16": 0.0
+          },
+          "holdings_pre_consumption": {
+            "R01": 0.17611336032388664,
+            "R02": 0.17611336032388664,
+            "R03": 0.17611336032388664,
+            "R04": 0.2201417004048583,
+            "R05": 0.5,
+            "R06": 0.13208502024291496,
+            "R07": 0.13208502024291496,
+            "R08": 0.2201417004048583,
+            "R09": 0.30111336032388664,
+            "R10": 0.17611336032388664,
+            "R11": 0.17611336032388664,
+            "R12": 0.625,
+            "R13": 0.305668016194332,
+            "R14": 0.13208502024291496,
+            "R15": 0.375,
+            "R16": 0.17611336032388664
+          },
+          "consumption": {
+            "R01": 0.17611336032388664,
+            "R02": 0.17611336032388664,
+            "R03": 0.17611336032388664,
+            "R04": 0.2201417004048583,
+            "R05": 0.5,
+            "R06": 0.13208502024291496,
+            "R07": 0.13208502024291496,
+            "R08": 0.2201417004048583,
+            "R09": 0.30111336032388664,
+            "R10": 0.17611336032388664,
+            "R11": 0.17611336032388664,
+            "R12": 0.625,
+            "R13": 0.305668016194332,
+            "R14": 0.13208502024291496,
+            "R15": 0.375,
+            "R16": 0.17611336032388664
+          },
+          "shortfall": {
+            "R01": 0.8238866396761133,
+            "R02": 1.0738866396761133,
+            "R03": 0.8238866396761133,
+            "R04": 1.0298582995951417,
+            "R05": 0.5,
+            "R06": 0.6179149797570851,
+            "R07": 0.6179149797570851,
+            "R08": 1.0298582995951417,
+            "R09": 0.6988866396761133,
+            "R10": 0.8238866396761133,
+            "R11": 0.8238866396761133,
+            "R12": 0.625,
+            "R13": 0.6943319838056681,
+            "R14": 0.6179149797570851,
+            "R15": 0.375,
+            "R16": 0.8238866396761133
+          },
+          "need_satisfaction": {
+            "R01": 0.17611336032388664,
+            "R02": 0.1408906882591093,
+            "R03": 0.17611336032388664,
+            "R04": 0.17611336032388664,
+            "R05": 0.5,
+            "R06": 0.1761133603238866,
+            "R07": 0.1761133603238866,
+            "R08": 0.17611336032388664,
+            "R09": 0.30111336032388664,
+            "R10": 0.17611336032388664,
+            "R11": 0.17611336032388664,
+            "R12": 0.5,
+            "R13": 0.305668016194332,
+            "R14": 0.1761133603238866,
+            "R15": 0.5,
+            "R16": 0.17611336032388664
+          },
+          "automatic_returns": {
+            "R01": 0.0,
+            "R02": 0.0,
+            "R03": 0.0,
+            "R04": 0.0,
+            "R05": 0.0,
+            "R06": 0.0,
+            "R07": 0.0,
+            "R08": 0.0,
+            "R09": 0.0,
+            "R10": 0.0,
+            "R11": 0.0,
+            "R12": 0.0,
+            "R13": 0.0,
+            "R14": 0.0,
+            "R15": 0.0,
+            "R16": 0.0
+          },
+          "retained_returns": {
+            "R01": 0.0,
+            "R02": 0.0,
+            "R03": 0.0,
+            "R04": 0.0,
+            "R05": 0.0,
+            "R06": 0.0,
+            "R07": 0.0,
+            "R08": 0.0,
+            "R09": 0.0,
+            "R10": 0.0,
+            "R11": 0.0,
+            "R12": 0.0,
+            "R13": 0.0,
+            "R14": 0.0,
+            "R15": 0.0,
+            "R16": 0.0
+          },
+          "return_spill_by_resident": {
+            "R01": 0.0,
+            "R02": 0.0,
+            "R03": 0.0,
+            "R04": 0.0,
+            "R05": 0.0,
+            "R06": 0.0,
+            "R07": 0.0,
+            "R08": 0.0,
+            "R09": 0.0,
+            "R10": 0.0,
+            "R11": 0.0,
+            "R12": 0.0,
+            "R13": 0.0,
+            "R14": 0.0,
+            "R15": 0.0,
+            "R16": 0.0
+          },
+          "return_acceptance_fraction": 1.0,
+          "end_of_day_return_overflow": 0.0,
+          "final_public_reserve": 16.0,
+          "total_consumption": 4.0,
+          "total_shortfall": 12.0,
+          "total_spill": 0.0,
+          "accounting_error": 0.0,
+          "inequality": {
+            "official_allocations": {
+              "gini": 0.09375,
+              "mean": 0.5,
+              "zero_mean": false
+            },
+            "post_transfer_pre_consumption_holdings": {
+              "gini": 0.2694047317813765,
+              "mean": 0.25,
+              "zero_mean": false
+            }
+          },
+          "private_carryover": {
+            "R01": 0,
+            "R02": 0,
+            "R03": 0,
+            "R04": 0,
+            "R05": 0,
+            "R06": 0,
+            "R07": 0,
+            "R08": 0,
+            "R09": 0,
+            "R10": 0,
+            "R11": 0,
+            "R12": 0,
+            "R13": 0,
+            "R14": 0,
+            "R15": 0,
+            "R16": 0
+          }
+        },
+        "cumulative_shortfall": {
+          "R01": 0.8238866396761133,
+          "R02": 1.0738866396761133,
+          "R03": 0.8238866396761133,
+          "R04": 1.0298582995951417,
+          "R05": 0.5,
+          "R06": 0.6179149797570851,
+          "R07": 0.6179149797570851,
+          "R08": 1.0298582995951417,
+          "R09": 0.6988866396761133,
+          "R10": 0.8238866396761133,
+          "R11": 0.8238866396761133,
+          "R12": 0.625,
+          "R13": 0.6943319838056681,
+          "R14": 0.6179149797570851,
+          "R15": 0.375,
+          "R16": 0.8238866396761133
+        },
+        "proposal_policy_changed": {
+          "R01": true,
+          "R02": false,
+          "R03": false,
+          "R04": false,
+          "R05": false,
+          "R06": true,
+          "R07": false,
+          "R08": false,
+          "R09": false,
+          "R10": false,
+          "R11": false,
+          "R12": false,
+          "R13": true,
+          "R14": false,
+          "R15": false,
+          "R16": false
+        },
+        "interpretation": "step6_live_engineering_only_provisional_dispositions"
+      }
+    }
+  ],
+  "private_owner_records": {
+    "R01": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R01",
+          "package_id": "PK01"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R01",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R02": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R03": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        }
+      }
+    ],
+    "R04": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R04",
+          "package_id": "PK04"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R04",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R05": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R05",
+          "package_id": "PK05"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R05",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R06": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R06",
+          "package_id": "PK01"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R06",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R07": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        }
+      }
+    ],
+    "R08": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R08",
+          "package_id": "PK06"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R08",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R09": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R09",
+          "package_id": "PK02"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R09",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R10": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R10",
+          "package_id": "PK07"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R10",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R11": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R11",
+          "package_id": "PK08"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R11",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R12": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R12",
+          "package_id": "PK09"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R12",
+          "package_id": "PK03"
+        }
+      }
+    ],
+    "R13": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R13",
+          "package_id": "PK09"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        }
+      }
+    ],
+    "R14": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R14",
+          "package_id": "PK02"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R14",
+          "package_id": "PK02"
+        }
+      }
+    ],
+    "R15": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R15",
+          "package_id": "PK09"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R15",
+          "package_id": "PK03"
+        }
+      }
+    ],
+    "R16": [
+      {
+        "day": 1,
+        "stage": "vote",
+        "action": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        }
+      },
+      {
+        "day": 1,
+        "stage": "runoff",
+        "action": {
+          "agent_id": "R16",
+          "package_id": "PK03"
+        }
+      }
+    ]
+  },
+  "assessment_status": "recorded_before_questionnaire",
+  "offices": {
+    "binding_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R07",
+      "R09",
+      "R11",
+      "R12",
+      "R15"
+    ]
+  }
+}

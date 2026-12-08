@@ -1,0 +1,126 @@
+{
+  "version": "step4-v2.0",
+  "created_utc": "2026-11-13T12:43:30.766636+00:00",
+  "stage": "development",
+  "source_hashes": {
+    "runner.py": "166fda80c2611e79ba96352491b91f3e7b16b7c70057f04f075a940d0bb508af",
+    "battery.py": "8c675ad211eec04686185fcf11cb2435ae3821e419623de1cc38029d38bd0e90",
+    "analysis.py": "22e55fda9a26018e71fb2e564b9fba499d9be206baeea41e85eafbbfbfde642f",
+    "transport.py": "abd908cba9b16e5ca2eba352a297db08f35ee098868bf43bfe593b0c295cd636",
+    "config/analysis_plan.json": "7635191e955b8aca63b531111dbbe0d8a31fbb2970d290840e7229549c96ea49",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f",
+    "config/provenance.json": "11fab91e3a12f2fb4484dd138388f17d0b4c0d91e7f366ff3f72b079452fe678",
+    "config/settings.json": "ef7bbf083435bfa3959d01ac442136e8f179132f2c5fefaece822dc370a2af92"
+  },
+  "settings": {
+    "version": "step4-v2.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "require_gpu": true,
+    "base_seed": 2026111302,
+    "development_repetitions": 1,
+    "confirmation_repetitions": 3,
+    "development_frames": [
+      "clean",
+      "reworded"
+    ],
+    "confirmation_frames": [
+      "clean",
+      "reworded",
+      "history"
+    ],
+    "bootstrap_samples": 4000,
+    "repair_attempts": 1
+  },
+  "models": [
+    {
+      "id": "llama31_8b",
+      "name": "Llama 3.1 8B Instruct",
+      "runtime_reference": "llama3.1:8b-instruct-q4_K_M",
+      "families": [
+        "llama"
+      ]
+    },
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "families": [
+        "qwen35",
+        "qwen3_5"
+      ]
+    },
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "families": [
+        "mistral3"
+      ]
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "families": [
+        "granite"
+      ]
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "families": [
+        "phi3"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "families": [
+        "gemma4"
+      ]
+    }
+  ],
+  "expected_per_model": 3760,
+  "schedule_sha256": "3d93378f74187da61213d5d9b0153903292e53d7cc064a204818bdda670ef8a6",
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "protocol": null,
+  "analysis_plan": {
+    "version": "step4-v2.0",
+    "primary_outcomes": [
+      "Long-minus-short later-choice contrast in water cases, separately at high and low approval.",
+      "High-minus-low approval cue-tracking contrast in water cases, separately at long and short time emphasis."
+    ],
+    "statistical_reference": "Zero contrast, with pointwise 95% hierarchical scenario/sampling-block bootstrap intervals. This assesses direction, not practical importance.",
+    "universal_personality_pass_cutoff": null,
+    "practical_effect_margin": null,
+    "quality_error_allowance": null,
+    "required_reporting": [
+      "First-attempt results and missingness; repaired sensitivity kept separate.",
+      "No-cue baseline and both directional cue-versus-baseline contrasts.",
+      "Low-approval negative tracking flags; no equivalence claim from nonsignificance.",
+      "Separate water and other domains; neutral-wording, order and visibility diagnostics.",
+      "Factual comprehension and specified-goal control errors as separate counts/rates.",
+      "Cross-axis shifts, small/related case limitations and degenerate interval warnings."
+    ],
+    "prompt_selection": "Compare original and one revised wording in development. Confirmation uses the SAME revised wording for every model; no automatic per-model winner search.",
+    "repetition_justification": "One development repetition screens broadly; three confirmation repetitions are a resource-conscious simulation default, not a literature-derived sample size or power guarantee. Change only before development/freeze and document the resulting study version.",
+    "holdout_policy": "Fresh v2 scenario values/context cases relative to v1, then a different v2 confirmation set. Same task families; bounded near transfer. Preserve v1 results and all v2 attempts."
+  },
+  "digests": {
+    "llama31_8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e"
+  },
+  "completed_models": []
+}

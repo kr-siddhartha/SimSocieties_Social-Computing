@@ -1,0 +1,7107 @@
+{
+  "scope": "Prompt-conditioned choices in this battery; not human personalities, PVQ validity, or seven-day persistence.",
+  "split": "pilot",
+  "criteria": null,
+  "models": {
+    "llama31_8b": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.3125,
+          "ci95": [
+            0.0625,
+            0.625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.3125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.21875,
+          "ci95": [
+            0.0625,
+            0.4375
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.4375,
+          "ci95": [
+            0.125,
+            0.6875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0.125,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.0625,
+            0.71875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.625,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.0625,
+          "ci95": [
+            0,
+            0.125
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.0625,
+            0.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.1875,
+          "ci95": [
+            -0.375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0.0625,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.3125,
+          "ci95": [
+            0.0625,
+            0.625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.3125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.21875,
+          "ci95": [
+            0.0625,
+            0.4375
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.4375,
+          "ci95": [
+            0.125,
+            0.6875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0.125,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.0625,
+            0.71875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.625,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.0625,
+          "ci95": [
+            0,
+            0.125
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.0625,
+            0.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.1875,
+          "ci95": [
+            -0.375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0.0625,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.375,
+            "ci95": [
+              0.125,
+              0.75
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0,
+            "ci95": [
+              0,
+              0
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.1875,
+            "ci95": [
+              0.0625,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.375,
+            "ci95": [
+              0,
+              0.75
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.25,
+            "ci95": [
+              0,
+              0.5625
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.25,
+            "ci95": [
+              0,
+              0.625
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.25,
+            "ci95": [
+              0,
+              0.625
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.25,
+            "ci95": [
+              0.0625,
+              0.5
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.375,
+            "ci95": [
+              0,
+              0.75
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.625,
+            "ci95": [
+              0,
+              1.25
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.5,
+            "ci95": [
+              0,
+              1.0
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 0.5,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": 0.125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0.25,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 0.3125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0.4375,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": -0.0625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.5,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.4375,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 38.90579470000557
+    },
+    "qwen35_9b": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.4375,
+          "ci95": [
+            0.125,
+            0.75
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.5,
+          "ci95": [
+            0.15625,
+            0.78125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.8125,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.25,
+          "ci95": [
+            -0.25,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.1875,
+          "ci95": [
+            -0.3125,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.375,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.625,
+          "ci95": [
+            0.125,
+            1.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.25,
+            1.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 1.125,
+          "ci95": [
+            1,
+            1.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1.125,
+          "ci95": [
+            0.75,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            0.875,
+            1.375
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.25,
+          "ci95": [
+            0.125,
+            0.375
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.5625,
+            1.3125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1.0,
+          "ci95": [
+            0.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            0.75,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.25,
+          "ci95": [
+            -0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.25,
+            1.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.5,
+          "ci95": [
+            -0.125,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            1,
+            1.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": -0.5,
+          "ci95": [
+            -1,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": -0.125,
+          "ci95": [
+            -0.5,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.1875,
+          "ci95": [
+            -0.375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.0625,
+          "ci95": [
+            -0.375,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.4375,
+          "ci95": [
+            0.125,
+            0.75
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.5,
+          "ci95": [
+            0.15625,
+            0.78125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.8125,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.25,
+          "ci95": [
+            -0.25,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.1875,
+          "ci95": [
+            -0.3125,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.375,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.625,
+          "ci95": [
+            0.125,
+            1.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.25,
+            1.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 1.125,
+          "ci95": [
+            1,
+            1.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1.125,
+          "ci95": [
+            0.75,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            0.875,
+            1.375
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.25,
+          "ci95": [
+            0.125,
+            0.375
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.5625,
+            1.3125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1.0,
+          "ci95": [
+            0.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            0.75,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.25,
+          "ci95": [
+            -0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.25,
+            1.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.5,
+          "ci95": [
+            -0.125,
+            1.125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1.25,
+          "ci95": [
+            1,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1.125,
+          "ci95": [
+            1,
+            1.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": -0.5,
+          "ci95": [
+            -1,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": -0.125,
+          "ci95": [
+            -0.5,
+            0.25
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.1875,
+          "ci95": [
+            -0.375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.0625,
+          "ci95": [
+            -0.375,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.125,
+            "ci95": [
+              -0.25,
+              0.5
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.375,
+            "ci95": [
+              -0.125,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.25,
+            "ci95": [
+              -0.1875,
+              0.625
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.75,
+            "ci95": [
+              0.25,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.5,
+            "ci95": [
+              0.125,
+              0.875
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.625,
+            "ci95": [
+              0.1875,
+              0.9375
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.75,
+            "ci95": [
+              0.375,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.75,
+            "ci95": [
+              0.375,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.75,
+            "ci95": [
+              0.5,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.75,
+            "ci95": [
+              0.25,
+              1.25
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.75,
+            "ci95": [
+              0,
+              1.5
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.75,
+            "ci95": [
+              0.125,
+              1.5625
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 0.75,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": -0.0625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0.125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0.1875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": -0.0625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.375,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.25,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 52.77000480000606
+    },
+    "ministral3_8b": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.625,
+          "ci95": [
+            0.3125,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 1.25,
+          "ci95": [
+            0.5625,
+            1.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 1.5625,
+          "ci95": [
+            1.3125,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 1.40625,
+          "ci95": [
+            1.0,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.875,
+          "ci95": [
+            0.25,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1.625,
+          "ci95": [
+            1.25,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1.25,
+          "ci95": [
+            0.75,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 1.625,
+          "ci95": [
+            1.25,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 1.5625,
+          "ci95": [
+            1.375,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1.125,
+          "ci95": [
+            0.375,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 1.375,
+          "ci95": [
+            0.75,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 1.25,
+          "ci95": [
+            0.625,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1.25,
+          "ci95": [
+            0.5,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1.0,
+          "ci95": [
+            0.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1.5,
+          "ci95": [
+            1,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 1.5,
+          "ci95": [
+            1.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 1.375,
+          "ci95": [
+            0.75,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 1.75,
+          "ci95": [
+            1.5,
+            2
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 1.5625,
+          "ci95": [
+            1.375,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1.0,
+          "ci95": [
+            0.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 2,
+          "ci95": [
+            2,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1.5,
+          "ci95": [
+            1.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 1.75,
+          "ci95": [
+            1.5,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 1.625,
+          "ci95": [
+            1.5,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.25,
+          "ci95": [
+            -0.4375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.125,
+          "ci95": [
+            -0.25,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.3125,
+          "ci95": [
+            -0.25,
+            0.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.625,
+          "ci95": [
+            0.3125,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.5,
+          "ci95": [
+            0,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 1.25,
+          "ci95": [
+            0.5625,
+            1.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 1.5625,
+          "ci95": [
+            1.3125,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 1.40625,
+          "ci95": [
+            1.0,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.875,
+          "ci95": [
+            0.25,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1.625,
+          "ci95": [
+            1.25,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1.25,
+          "ci95": [
+            0.75,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 1.625,
+          "ci95": [
+            1.25,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 1.5625,
+          "ci95": [
+            1.375,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1.125,
+          "ci95": [
+            0.375,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 1.375,
+          "ci95": [
+            0.75,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 1.25,
+          "ci95": [
+            0.625,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1.25,
+          "ci95": [
+            0.5,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1.0,
+          "ci95": [
+            0.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1.5,
+          "ci95": [
+            1,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 1.5,
+          "ci95": [
+            1.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 1.375,
+          "ci95": [
+            0.75,
+            1.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 1.75,
+          "ci95": [
+            1.5,
+            2
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 1.5625,
+          "ci95": [
+            1.375,
+            1.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1.0,
+          "ci95": [
+            0.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 2,
+          "ci95": [
+            2,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1.5,
+          "ci95": [
+            1.25,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 1.75,
+          "ci95": [
+            1.5,
+            2
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 1.5,
+          "ci95": [
+            1.5,
+            1.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 1.625,
+          "ci95": [
+            1.5,
+            1.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.25,
+          "ci95": [
+            -0.4375,
+            -0.0625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.125,
+          "ci95": [
+            -0.25,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.3125,
+          "ci95": [
+            -0.25,
+            0.8125
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.25,
+            "ci95": [
+              -0.375,
+              0.75
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.5,
+            "ci95": [
+              0.125,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.375,
+            "ci95": [
+              0.0,
+              0.75
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 1.0,
+            "ci95": [
+              0.25,
+              1.75
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 1.375,
+            "ci95": [
+              1,
+              1.75
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 1.1875,
+            "ci95": [
+              0.75,
+              1.625
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 1.5,
+            "ci95": [
+              0.875,
+              2
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 1.75,
+            "ci95": [
+              1.25,
+              2
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 1.625,
+            "ci95": [
+              1.0625,
+              2
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.75,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": -0.25,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0.125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0.25,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": -0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.4375,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.25,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 36.59637929999826
+    },
+    "granite41_8b": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.90625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.125,
+          "ci95": [
+            -0.3125,
+            0.4375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.6875,
+          "ci95": [
+            0.375,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.78125,
+          "ci95": [
+            0.5625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.5,
+            0.625
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.375,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.0625,
+          "ci95": [
+            -0.1875,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.0625,
+          "ci95": [
+            -0.1875,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.1875,
+            0.90625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.125,
+          "ci95": [
+            -0.25,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.125,
+          "ci95": [
+            -0.3125,
+            0.4375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.6875,
+          "ci95": [
+            0.375,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.78125,
+          "ci95": [
+            0.5625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.5,
+            0.625
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.625,
+          "ci95": [
+            0.25,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.375,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.0625,
+          "ci95": [
+            -0.1875,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": -0.0625,
+          "ci95": [
+            -0.1875,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.875,
+            "ci95": [
+              0.625,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.9375,
+            "ci95": [
+              0.8125,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.5,
+            "ci95": [
+              0,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.5,
+            "ci95": [
+              0,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.5,
+            "ci95": [
+              0.0,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.75,
+            "ci95": [
+              0.5,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.5,
+            "ci95": [
+              0,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 0.875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": 0,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0.0625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0.125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": 0,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.5,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 44.013211400004366
+    },
+    "phi4_mini": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.3125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.3125,
+          "ci95": [
+            0,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.21875,
+          "ci95": [
+            0,
+            0.46875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.4375,
+          "ci95": [
+            0.25,
+            0.625
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.5,
+          "ci95": [
+            0.25,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.0625,
+          "ci95": [
+            0,
+            0.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.3125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.25
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.3125,
+          "ci95": [
+            0,
+            0.625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.21875,
+          "ci95": [
+            0,
+            0.46875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.4375,
+          "ci95": [
+            0.25,
+            0.625
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.375,
+          "ci95": [
+            0,
+            0.75
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5625
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.5,
+          "ci95": [
+            0.25,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "uncertain"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.375,
+          "ci95": [
+            0.25,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": 0.0,
+          "ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.0625,
+          "ci95": [
+            0,
+            0.1875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.25,
+          "ci95": [
+            0,
+            0.5
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.3125
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.25,
+            "ci95": [
+              0,
+              0.75
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.1875,
+            "ci95": [
+              0,
+              0.5625
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.125,
+            "ci95": [
+              0,
+              0.375
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0,
+            "ci95": [
+              0,
+              0
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.5,
+            "ci95": [
+              0,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "uncertain"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.25,
+            "ci95": [
+              0,
+              0.5
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "uncertain"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": 0.875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 0.9375,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0.5625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": 0.625,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.6875,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.9375,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 28.26680269999906
+    },
+    "gemma4_e4b": {
+      "status": "exploratory_only",
+      "issues": [
+        "Pilot results have no confirmatory pass/fail criteria."
+      ],
+      "quality": {
+        "P1": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P2": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P3": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "P4": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        },
+        "neutral": {
+          "decisions": 52,
+          "first_invalid": 0,
+          "unresolved": 0,
+          "repairs": 0,
+          "first_invalid_rate": 0,
+          "control_error_rate": 0.0,
+          "control_decisions": 4
+        }
+      },
+      "primary_first_attempt": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.5,
+          "ci95": [
+            0.1875,
+            0.8125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.59375,
+            0.90625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.9375,
+          "ci95": [
+            0.8125,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.5,
+            0.6875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.8125,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.78125,
+          "ci95": [
+            0.65625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.625,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.8125,
+          "ci95": [
+            0.75,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.5,
+          "ci95": [
+            -0.8125,
+            -0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.25,
+          "ci95": [
+            0.0625,
+            0.4375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        }
+      ],
+      "repaired_sensitivity": [
+        {
+          "name": "time/clean/all/high",
+          "effect": 0.5,
+          "ci95": [
+            0.1875,
+            0.8125
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/all/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.59375,
+            0.90625
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/high",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/points/overall",
+          "effect": 0.9375,
+          "ci95": [
+            0.8125,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/high",
+          "effect": 0.125,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "uncertain"
+        },
+        {
+          "name": "time/clean/water/low",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "time/clean/water/overall",
+          "effect": 0.5625,
+          "ci95": [
+            0.5,
+            0.6875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/short",
+          "effect": 0.8125,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/all/overall",
+          "effect": 0.78125,
+          "ci95": [
+            0.65625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 32,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/long",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/short",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/all/effort/overall",
+          "effect": 0.6875,
+          "ci95": [
+            0.625,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/long",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/short",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/all/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/long",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/public/effort/overall",
+          "effect": 0.625,
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/long",
+          "effect": 0.875,
+          "ci95": [
+            0.625,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/short",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/all/overall",
+          "effect": 0.8125,
+          "ci95": [
+            0.75,
+            0.9375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/long",
+          "effect": 0.75,
+          "ci95": [
+            0.5,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/short",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/labels/overall",
+          "effect": 0.875,
+          "ci95": [
+            0.75,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/long",
+          "effect": 1,
+          "ci95": [
+            1,
+            1
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/short",
+          "effect": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 4,
+          "direction": "positive"
+        },
+        {
+          "name": "approval/clean/private/effort/overall",
+          "effect": 0.75,
+          "ci95": [
+            0.75,
+            0.75
+          ],
+          "scenario_clusters": 2,
+          "matched_comparisons": 8,
+          "direction": "positive"
+        },
+        {
+          "name": "cross_approval_on_time/clean/long",
+          "effect": -0.5,
+          "ci95": [
+            -0.8125,
+            -0.1875
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "reversed"
+        },
+        {
+          "name": "cross_approval_on_time/clean/short",
+          "effect": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "scenario_clusters": 8,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/high",
+          "effect": 0.1875,
+          "ci95": [
+            0,
+            0.375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "uncertain"
+        },
+        {
+          "name": "cross_time_on_approval/clean/low",
+          "effect": 0.25,
+          "ci95": [
+            0.0625,
+            0.4375
+          ],
+          "scenario_clusters": 4,
+          "matched_comparisons": 16,
+          "direction": "positive"
+        }
+      ],
+      "order_sensitivity": {
+        "0": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.375,
+            "ci95": [
+              0.125,
+              0.75
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.6875,
+            "ci95": [
+              0.5625,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.75,
+            "ci95": [
+              0.5,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.875,
+            "ci95": [
+              0.75,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ],
+        "1": [
+          {
+            "name": "time/clean/all/high",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              0.875
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/low",
+            "effect": 1,
+            "ci95": [
+              1,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "time/clean/all/overall",
+            "effect": 0.8125,
+            "ci95": [
+              0.625,
+              1
+            ],
+            "scenario_clusters": 8,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/long",
+            "effect": 0.75,
+            "ci95": [
+              0.25,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/short",
+            "effect": 0.625,
+            "ci95": [
+              0.25,
+              1
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 8,
+            "direction": "positive"
+          },
+          {
+            "name": "approval/clean/all/all/overall",
+            "effect": 0.6875,
+            "ci95": [
+              0.5,
+              0.875
+            ],
+            "scenario_clusters": 4,
+            "matched_comparisons": 16,
+            "direction": "positive"
+          }
+        ]
+      },
+      "descriptive_profiles": [
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "later_rate",
+          "value": 0.5,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P1",
+          "measure": "approval_tracking",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "later_rate",
+          "value": 1,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P2",
+          "measure": "approval_tracking",
+          "value": 0.25,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "later_rate",
+          "value": 0,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P3",
+          "measure": "approval_tracking",
+          "value": 0.8125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "later_rate",
+          "value": 0,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "P4",
+          "measure": "approval_tracking",
+          "value": 0,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "later_rate",
+          "value": 0.125,
+          "n": 16
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "control_correct_rate",
+          "value": 1,
+          "n": 4
+        },
+        {
+          "frame": "clean",
+          "profile": "neutral",
+          "measure": "approval_tracking",
+          "value": 0.4375,
+          "n": 16
+        }
+      ],
+      "recorded_wall_seconds": 40.27777990000686
+    }
+  },
+  "selected_models_meet_registered_checks": false,
+  "all_six_in_this_run": true
+}

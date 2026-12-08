@@ -1,0 +1,381 @@
+{
+  "updated_utc": "2026-11-13T06:31:08.220033+00:00",
+  "step3_complete_for_selected_six": true,
+  "scope": "Technical readiness on constructed full-budget fixtures; not an actual seven-day society or scientific validation.",
+  "models": {
+    "llama31_8b": {
+      "name": "Llama 3.1 8B Instruct",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "f152043d9337071195404cb3b4d78138a42b7f171d17bb787a9db17c8cfe47e6",
+      "report": "results\\llama31_8b\\history_20261112T132424Z_30dccd3a\\REPORT.md",
+      "result_file": "results\\llama31_8b\\history_20261112T132424Z_30dccd3a\\STEP3_RESULT.json",
+      "started_utc": "2026-11-12T13:24:24.232176+00:00",
+      "error": null,
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9603,
+          "measured_input_tokens_max": 9661,
+          "maximum_model_vram_bytes": 7041733099,
+          "wall_seconds_including_repairs": 8.296378,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 25901,
+          "measured_input_tokens_max": 25957,
+          "maximum_model_vram_bytes": 9067560959,
+          "wall_seconds_including_repairs": 19.279325,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 58519,
+          "measured_input_tokens_max": 58575,
+          "maximum_model_vram_bytes": 10117573509,
+          "wall_seconds_including_repairs": 95.572658,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-12T13:26:35.032481+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "qwen35_9b": {
+      "name": "Qwen3.5 9B",
+      "model": "qwen3.5:9b-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "d11abe3442fc76ed9ca9aba5a06fb6a1016d14cd90b38801dcdc7dabb41bca36",
+      "report": "results\\qwen35_9b\\full_20261113T062629Z_8b9f2719\\REPORT.md",
+      "result_file": "results\\qwen35_9b\\full_20261113T062629Z_8b9f2719\\STEP3_RESULT.json",
+      "started_utc": "2026-11-13T06:26:29.568344+00:00",
+      "message_format_profile": "plain_message_max60_v1",
+      "error": null,
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9886,
+          "measured_input_tokens_max": 10163,
+          "maximum_model_vram_bytes": 6147423600,
+          "wall_seconds_including_repairs": 5.821211,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 26538,
+          "measured_input_tokens_max": 26813,
+          "maximum_model_vram_bytes": 6575221636,
+          "wall_seconds_including_repairs": 16.49915,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 59843,
+          "measured_input_tokens_max": 60118,
+          "maximum_model_vram_bytes": 7682517892,
+          "wall_seconds_including_repairs": 34.99665,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-13T06:28:59.054847+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "ministral3_8b": {
+      "name": "Ministral 3 8B Instruct",
+      "model": "ministral-3:8b-instruct-2512-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "f152043d9337071195404cb3b4d78138a42b7f171d17bb787a9db17c8cfe47e6",
+      "report": "results\\ministral3_8b\\full_20261112T133140Z_b93a14fc\\REPORT.md",
+      "result_file": "results\\ministral3_8b\\full_20261112T133140Z_b93a14fc\\STEP3_RESULT.json",
+      "started_utc": "2026-11-12T13:31:40.863104+00:00",
+      "error": null,
+      "digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 10234,
+          "measured_input_tokens_max": 10293,
+          "maximum_model_vram_bytes": 7513676184,
+          "wall_seconds_including_repairs": 7.64462,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 27488,
+          "measured_input_tokens_max": 27545,
+          "maximum_model_vram_bytes": 9673732258,
+          "wall_seconds_including_repairs": 23.369806,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 62004,
+          "measured_input_tokens_max": 62061,
+          "maximum_model_vram_bytes": 9666109111,
+          "wall_seconds_including_repairs": 134.987695,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-12T13:39:24.735831+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "granite41_8b": {
+      "name": "Granite 4.1 8B",
+      "model": "granite4.1:8b-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "f152043d9337071195404cb3b4d78138a42b7f171d17bb787a9db17c8cfe47e6",
+      "report": "results\\granite41_8b\\full_20261112T133924Z_954b9389\\REPORT.md",
+      "result_file": "results\\granite41_8b\\full_20261112T133924Z_954b9389\\STEP3_RESULT.json",
+      "started_utc": "2026-11-12T13:39:25.061328+00:00",
+      "error": null,
+      "digest": "444af1c4b2fedd6b54041aca558e7300b0b3d5c0468c44619126240323ba2852",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9600,
+          "measured_input_tokens_max": 9658,
+          "maximum_model_vram_bytes": 8055475404,
+          "wall_seconds_including_repairs": 6.781967,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 25898,
+          "measured_input_tokens_max": 25954,
+          "maximum_model_vram_bytes": 10430646845,
+          "wall_seconds_including_repairs": 24.848879,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 58516,
+          "measured_input_tokens_max": 58572,
+          "maximum_model_vram_bytes": 10403237068,
+          "wall_seconds_including_repairs": 133.789387,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-12T13:46:32.620638+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "phi4_mini": {
+      "name": "Phi-4-mini-instruct 3.8B",
+      "model": "phi4-mini:3.8b-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "d11abe3442fc76ed9ca9aba5a06fb6a1016d14cd90b38801dcdc7dabb41bca36",
+      "report": "results\\phi4_mini\\full_20261113T062859Z_a5d3a3d3\\REPORT.md",
+      "result_file": "results\\phi4_mini\\full_20261113T062859Z_a5d3a3d3\\STEP3_RESULT.json",
+      "started_utc": "2026-11-13T06:28:59.304094+00:00",
+      "message_format_profile": "plain_message_max60_v1",
+      "error": null,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9599,
+          "measured_input_tokens_max": 9832,
+          "maximum_model_vram_bytes": 4815690137,
+          "wall_seconds_including_repairs": 3.779274,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 25898,
+          "measured_input_tokens_max": 26129,
+          "maximum_model_vram_bytes": 6996728217,
+          "wall_seconds_including_repairs": 14.655771999999999,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 58520,
+          "measured_input_tokens_max": 58751,
+          "maximum_model_vram_bytes": 10439958199,
+          "wall_seconds_including_repairs": 53.939721000000006,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-13T06:31:08.210210+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "gemma4_e4b": {
+      "name": "Gemma 4 E4B Instruct",
+      "model": "gemma4:e4b-it-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "f152043d9337071195404cb3b4d78138a42b7f171d17bb787a9db17c8cfe47e6",
+      "report": "results\\gemma4_e4b\\full_20261112T134821Z_73fdb82c\\REPORT.md",
+      "result_file": "results\\gemma4_e4b\\full_20261112T134821Z_73fdb82c\\STEP3_RESULT.json",
+      "started_utc": "2026-11-12T13:48:21.597174+00:00",
+      "error": null,
+      "digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 10191,
+          "measured_input_tokens_max": 10246,
+          "maximum_model_vram_bytes": 555000789,
+          "wall_seconds_including_repairs": 3.771679,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 27350,
+          "measured_input_tokens_max": 27403,
+          "maximum_model_vram_bytes": 398731508,
+          "wall_seconds_including_repairs": 15.159899000000001,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 61673,
+          "measured_input_tokens_max": 61726,
+          "maximum_model_vram_bytes": 432285940,
+          "wall_seconds_including_repairs": 33.122365,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-12T13:54:00.132720+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    }
+  }
+}

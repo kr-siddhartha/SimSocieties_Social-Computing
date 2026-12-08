@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/simulator.py", line 141, in collect
+    accepted = validate_action(raw, stage, who, view)
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/engine.py", line 292, in validate_action
+    policy(value["policy"], view["available_water"], view["storage_capacity"])
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/engine.py", line 85, in policy
+    raise InvalidAction("reserve_amount exceeds available water or storage capacity")
+engine.InvalidAction: reserve_amount exceeds available water or storage capacity
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/simulator.py", line 320, in run
+    self.run_day()
+    ~~~~~~~~~~~~^^
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/simulator.py", line 191, in run_day
+    responses = self.collect(stage, self.context(available))
+  File "/home/garvit.jain.ug24/SimSocieties_HPC/SimSocieties_Mixed_Steps_6_7/simulator.py", line 154, in collect
+    raise InvalidAction(f"Unresolved required action on day {self.day}, {stage}, {who}: {error}") from exc
+engine.InvalidAction: Unresolved required action on day 1, initial_proposal, R02: reserve_amount exceeds available water or storage capacity

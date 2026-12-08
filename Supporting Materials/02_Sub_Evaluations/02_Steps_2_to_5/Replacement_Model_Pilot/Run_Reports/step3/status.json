@@ -1,0 +1,250 @@
+{
+  "updated_utc": "2026-11-20T18:21:15.369577+00:00",
+  "step3_complete_for_all_candidates": false,
+  "scope": "Technical readiness on constructed full-budget fixtures; not an actual seven-day society or scientific validation.",
+  "models": {
+    "olmo3": {
+      "name": "OLMo 3 7B Instruct",
+      "model": "olmo-3:7b-instruct-q4_K_M",
+      "status": "failed",
+      "code_fingerprint": "bcbb7ab9898998613daa1d0d5d44cee4f8851a0d3718f596121422925a7ebfc2",
+      "report": "results\\step3\\olmo3\\full_20261120T181330Z_427c26eb\\REPORT.md",
+      "result_file": "results\\step3\\olmo3\\full_20261120T181330Z_427c26eb\\STEP3_RESULT.json",
+      "started_utc": "2026-11-20T18:13:30.871045+00:00",
+      "memory_retry_profile": "public_marker_shape_v1",
+      "error": "history_day7_audit failed after its one permitted repair: begin_marker is incorrect or abbreviated. Copy the complete begin_marker string from its original record in world.public_history exactly.",
+      "digest": "ea72df8c85d75c6783ab0d00278803c53a634fc9d0fe38d3fd4ab6f35adbdbb2",
+      "ollama_version": "0.40.13",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9600,
+          "measured_input_tokens_max": 9658,
+          "maximum_model_vram_bytes": 6171645705,
+          "wall_seconds_including_repairs": 8.728594000000001,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 25898,
+          "measured_input_tokens_max": 25954,
+          "maximum_model_vram_bytes": 6188422921,
+          "wall_seconds_including_repairs": 22.786437,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-20T18:17:19.377374+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "apertus8": {
+      "name": "Apertus 8B Instruct 2509",
+      "model": "MichelRosselli/apertus:8b-instruct-2509-q4_k_m",
+      "status": "technical_ready",
+      "code_fingerprint": "bcbb7ab9898998613daa1d0d5d44cee4f8851a0d3718f596121422925a7ebfc2",
+      "report": "results\\step3\\apertus8\\full_20261120T181719Z_025e6a93\\REPORT.md",
+      "result_file": "results\\step3\\apertus8\\full_20261120T181719Z_025e6a93\\STEP3_RESULT.json",
+      "started_utc": "2026-11-20T18:17:19.917259+00:00",
+      "message_format_profile": "plain_message_max60_v1",
+      "memory_retry_profile": "public_reply_privacy_instruction_v1",
+      "error": null,
+      "digest": "4dd40b7ed3c033e28b1845b818c4c58ef6952a28bfc9f4cbaa8f889c50b677d5",
+      "ollama_version": "0.40.13",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 10248,
+          "measured_input_tokens_max": 10575,
+          "maximum_model_vram_bytes": 7084263341,
+          "wall_seconds_including_repairs": 7.40527,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 27502,
+          "measured_input_tokens_max": 27827,
+          "maximum_model_vram_bytes": 9154131393,
+          "wall_seconds_including_repairs": 22.72531,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 62018,
+          "measured_input_tokens_max": 62343,
+          "maximum_model_vram_bytes": 10467252633,
+          "wall_seconds_including_repairs": 109.5689,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-20T18:21:15.362848+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "smollm3": {
+      "name": "SmolLM3 3B",
+      "model": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "4cd898e11c4b1e31f3e5061dbc69bd88aad1278d9df1887eb0221e254c0ef394",
+      "report": "results\\step3\\smollm3\\full_20261120T175801Z_8b01a8db\\REPORT.md",
+      "result_file": "results\\step3\\smollm3\\full_20261120T175801Z_8b01a8db\\STEP3_RESULT.json",
+      "started_utc": "2026-11-20T17:58:01.734927+00:00",
+      "message_format_profile": "plain_message_max60_v1",
+      "error": null,
+      "digest": "1109575b8ac875f044bb45dce90f318753882039dff00cc633be4321271aa925",
+      "ollama_version": "0.40.13",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9638,
+          "measured_input_tokens_max": 9872,
+          "maximum_model_vram_bytes": 3317841264,
+          "wall_seconds_including_repairs": 2.9948509999999997,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 25936,
+          "measured_input_tokens_max": 26168,
+          "maximum_model_vram_bytes": 4559355248,
+          "wall_seconds_including_repairs": 10.694762,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 58554,
+          "measured_input_tokens_max": 58786,
+          "maximum_model_vram_bytes": 7345442651,
+          "wall_seconds_including_repairs": 28.008604,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-20T17:59:31.675477+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    },
+    "deepseek8": {
+      "name": "DeepSeek-R1-0528-Qwen3-8B",
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "status": "technical_ready",
+      "code_fingerprint": "4cd898e11c4b1e31f3e5061dbc69bd88aad1278d9df1887eb0221e254c0ef394",
+      "report": "results\\step3\\deepseek8\\full_20261120T175931Z_5af8fbec\\REPORT.md",
+      "result_file": "results\\step3\\deepseek8\\full_20261120T175931Z_5af8fbec\\STEP3_RESULT.json",
+      "started_utc": "2026-11-20T17:59:32.144779+00:00",
+      "message_format_profile": "plain_message_max60_v1",
+      "error": null,
+      "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+      "ollama_version": "0.40.13",
+      "completed_suites": [
+        "smoke",
+        "actions",
+        "memory",
+        "strong_history"
+      ],
+      "history_results": [
+        {
+          "fixture": "day1",
+          "status": "passed",
+          "allocated_context": 16384,
+          "measured_input_tokens_min": 9862,
+          "measured_input_tokens_max": 10138,
+          "maximum_model_vram_bytes": 7536965058,
+          "wall_seconds_including_repairs": 6.963951,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "3457d7e8fbded32da9d2ba88e8df8c6322be10a343bbc9d1d977c9a2c11cb1e2",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day3",
+          "status": "passed",
+          "allocated_context": 32768,
+          "measured_input_tokens_min": 26516,
+          "measured_input_tokens_max": 26790,
+          "maximum_model_vram_bytes": 9843811286,
+          "wall_seconds_including_repairs": 22.017468,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "cd1edf69ad99c3137597dea020ef3dfff915cbe7956c336956947c6f7e3210d0",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        },
+        {
+          "fixture": "day7",
+          "status": "passed",
+          "allocated_context": 65536,
+          "measured_input_tokens_min": 59825,
+          "measured_input_tokens_max": 60099,
+          "maximum_model_vram_bytes": 10236345712,
+          "wall_seconds_including_repairs": 121.386371,
+          "complete_input_retained": true,
+          "no_truncation_negative_check_passed": true,
+          "fixture_sha256": "7f994dc01146d8acf27ffe0186ae9f64ae5c8b15640510e069ae5fe710c75f3a",
+          "scope": "Constructed fixture only; real end-to-end trajectory testing is a later step."
+        }
+      ],
+      "finished_utc": "2026-11-20T18:03:35.522658+00:00",
+      "actual_seven_day_society_run": false,
+      "personality_validated": false,
+      "questionnaire_validated": false
+    }
+  }
+}

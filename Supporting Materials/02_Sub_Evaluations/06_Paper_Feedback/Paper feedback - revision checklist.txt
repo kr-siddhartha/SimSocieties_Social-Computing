@@ -1,0 +1,403 @@
+Overall revision strategy
+8
+
+Major methodological and research improvements
+
+4
+
+Results and analysis improvements
+
+3
+
+Writing and presentation improvements
+
+The objective is not to make the paper longer. It is to make the claims more defensible, the findings easier to understand, and the experimental contribution clearer.
+These are the changes I would focus on before submission.
+Problem:
+
+You compare the questionnaire responses of LLM agents against 719 German volunteers.
+
+However, there are differences between the two groups:
+- The human reference consists of German online volunteers.
+- The agents complete an English-language questionnaire.
+- The human participants answer outside a simulated society.
+- The agents answer within a specific simulated context.
+- Human responses and LLM-generated responses may not measure the same psychological construct in equivalent ways.
+You also mention limitations concerning scalar measurement invariance in your paper.
+
+Changes to implement:
+- Explicitly describe the 719-person dataset as a descriptive human reference.
+- Explain that similarity to this reference does not establish psychological similarity to humans.
+- Avoid suggesting that the agents have developed or changed their underlying values.
+- Explain the limitations of comparing English LLM responses with the German human sample.
+- Clarify that the questionnaire measures expressed responses under a particular protocol.
+Suggested wording:
+
+“Throughout this study, the human sample serves as a descriptive reference for comparing centered questionnaire response profiles. Similarity to this reference should not be interpreted as evidence of equivalent psychological constructs or human-like underlying values.”
+
+This distinction should appear in your methodology and limitations sections.
+Problem:
+
+Your paper reports that repeated assessments at the same saved state agreed on only 66.4% of item ratings, with a mean absolute difference of 0.332 in the five centered scores.
+
+This raises an important question:
+
+Are the observed changes caused by the simulation context, or could they partly reflect variability in how the model answers the questionnaire?
+
+You currently discuss repeatability, but I think it deserves more attention.
+
+Changes to implement:
+- Move the repeatability finding into greater prominence in the main Results section.
+- Explain what the 66.4% agreement means.
+- Explain how response variability affects the interpretation of value-profile changes.
+- Distinguish actual changes in the saved context from variation between repeated questionnaire responses.
+- Include repeatability as a limitation when interpreting the value-gap results.
+Important: Don’t automatically treat 66.4% agreement as proof that the questionnaire is unreliable. Explain precisely what was measured and what it implies.
+Problem:
+
+Your primary experiment uses eight matched seeds, while the cross-supply comparison uses only four fully completed seeds.
+
+You use 10,000 bootstrap resamples, but this does not increase the number of independent experimental observations.
+
+Changes to implement:
+- Report the individual seed-level results more visibly.
+- Include standard deviations or ranges alongside averages and confidence intervals.
+- Make the actual sample size explicit whenever reporting a result.
+- Clarify that the cross-supply findings are based on four matched seeds.
+- Consider paired permutation tests or other appropriate sensitivity analyses.
+- Avoid presenting small differences as strong evidence of generalizable effects.
+One particularly important change:
+
+When discussing the increase in water need satisfaction from 55.3% to 74.2% to 84.1%, explicitly state that this trend is based on the four seeds completing every condition.
+
+Don’t remove this finding. It is interesting, but its evidential limitations must be clear.
+Problem:
+
+Of the 72 planned main societies, only 65 completed.
+
+The completion rates differ across governance structures and supply conditions.
+
+The council at 125% supply is particularly concerning because only five of eight societies completed.
+
+This could affect the complete-case comparisons.
+
+There is also a deeper issue: failures caused by invalid agent actions may be related to the behavior being studied.
+
+Changes to implement:
+- Treat completion rate as a secondary experimental outcome.
+- Explain why seven societies failed.
+- Discuss whether failure rates differ systematically by governance or supply.
+- Distinguish technical validation failures from genuinely inefficient resource-allocation decisions.
+- Discuss possible selection bias when using only completed societies.
+- Include a sensitivity analysis if feasible, examining how conclusions could change under different assumptions about stopped runs.
+Important: Don’t simply discard the failed runs or describe them as irrelevant technical problems. They are part of the experimental record.
+Problem:
+
+The PVQ-RR measures 19 values, but your primary analysis focuses on five:
+- Universalism–concern
+- Benevolence–caring
+- Self-direction–action
+- Security–societal
+- Power–dominance
+A reviewer may ask why these five were selected.
+
+This is especially important because concern for others becomes your largest contributor to the observed value-gap increase.
+
+Changes to implement:
+- Explain the theoretical reason for choosing these five values.
+- Explain their relevance to governance and resource allocation.
+- State whether the five-value selection was decided before examining the results.
+- If the selection was exploratory, acknowledge that.
+- Show the results for the remaining 14 values and all 19 values more clearly.
+Your Appendix B already contains the broader comparisons. The main paper should explain why the five-value analysis is the primary one.
+Problem:
+
+Your three governance structures differ in several ways:
+- Assembly: all 16 residents vote.
+- Council: eight selected residents vote.
+- Single ruler: one resident makes the final decision.
+However, these are complete institutional arrangements, not simply three different numbers of voters.
+
+The council selection procedure, ruler assignment, and decision-making authority may all influence the outcomes.
+
+Changes to implement:
+- Explain the operational differences between the three governance systems.
+- Clarify that your experiment compares these institutional arrangements as a whole.
+- Avoid attributing all differences exclusively to democracy versus authoritarianism.
+- Discuss how office assignment and resident composition might influence results.
+- Make the limitations of the governance comparison explicit.
+Your findings should be framed as differences between the tested governance configurations.
+Problem:
+
+Your experiment uses four selected models, with four residents from each model.
+
+These models were selected following technical and disposition screening.
+
+This creates a limitation: the findings might depend on the particular models selected.
+
+Changes to implement:
+- Explain why these four models were selected.
+- Clarify that the results cannot automatically be generalized to all LLMs.
+- Discuss possible differences between model families.
+- Explain how assigned dispositions interact with model identity.
+- Consider reporting model-level differences in questionnaire responses and allocation behavior.
+A useful future experiment would repeat the same governance conditions using a larger and more diverse set of models.
+Problem:
+
+You find that concern for others increases considerably.
+
+But does this mean agents actually become more cooperative?
+
+Your paper currently measures these two things separately.
+
+That is scientifically appropriate, but there is an opportunity to make the research more interesting.
+
+Changes to implement:
+- Explore whether changes in concern scores are associated with changes in water gifts.
+- Consider examining storage contributions and allocation decisions.
+- If possible, perform an exploratory correlation analysis at the individual resident level.
+- Explain that a correlation does not establish causation.
+- Explicitly identify the relationship between expressed values and actual cooperative behavior as an open research question.
+This could become one of the most valuable extensions of the paper.
+Problem:
+
+Your results show that the assembly initially has the smallest gap from the human reference but experiences the largest divergence.
+
+This is interesting, but readers need to understand two separate measurements.
+- Final distance: How close the society is to the human reference at the end.
+- Change in distance: How much the society moved toward or away from the reference during the simulation.
+These are not interchangeable.
+
+Changes to implement:
+- Explicitly explain the distinction between final gap and convergence.
+- Highlight the assembly’s starting position.
+- Avoid claiming that the council necessarily produces more human-like values because it ends closer to the reference.
+- Explain that starting positions affect the interpretation of subsequent changes.
+Problem:
+
+Your results reveal something interesting:
+
+At 125% supply, weekly water availability is 140 units, compared with 112 units of weekly need.
+
+Yet the societies still experience unmet demand and spill water.
+
+The reason is that water availability varies daily, and the public reserve can only hold 16 units.
+
+This is a valuable finding.
+
+Changes to implement:
+- Explain why total weekly supply does not guarantee that all daily needs can be met.
+- Discuss the importance of the Day 4 low-inflow condition.
+- Explain the role of the 16-unit storage limit.
+- Connect this to the observed water spill and unmet demand.
+- Highlight the difference between total resource sufficiency and temporal resource accessibility.
+I would give this finding more space in the Discussion section.
+Problem:
+
+The paper has several useful quantitative findings, but the results are somewhat crowded.
+
+Some findings deserve more attention than others.
+
+Changes to implement:
+
+Organize the Results section around three main questions:
+- How do governance structures affect value-profile changes?
+- How does water availability affect resource-allocation outcomes?
+- Which individual values contribute most to the observed divergence?
+Present completion rates as an additional outcome rather than burying them in the main comparison.
+
+This will give readers a much clearer understanding of the experiment.
+Problem:
+
+Your paper discusses a floating-point precision bug that caused a valid-looking transfer to be rejected.
+
+You also describe the correction.
+
+This is good transparency, but the numerical handling could be explained more rigorously.
+
+Changes to implement:
+- Explain the tolerance used in validation.
+- Consider using fixed-point water units instead of floating-point comparisons.
+- Explain how rounding is handled.
+- Clarify why the two tiny 125% overruns were still rejected.
+- Explain how you verified that the correction did not alter previously completed results.
+This would strengthen confidence in the simulation engine.
+Problem:
+
+Your abstract contains many numbers close together.
+
+However, I don’t think you should remove all these numbers. Quantitative results are important in an experimental research abstract.
+
+The issue is that the numbers compete for attention.
+
+Changes to implement:
+- Keep the 16 residents, four models, three governance structures, and three supply conditions.
+- Keep the 719-person human reference.
+- Retain the most important quantitative findings.
+- Avoid listing every completion statistic unless it contributes directly to the main message.
+- Clarify that the value gap refers to distance from a descriptive human reference.
+- Give more prominence to the concern-for-others finding.
+- Mention the limitation that the results describe simulated questionnaire responses, not underlying human-like values.
+I would also reconsider the title.
+
+Current:
+
+Water Governance and Value Change in SimSocieties
+
+Suggested:
+
+Water Governance and Expressed Value Profiles in SimSocieties
+
+I prefer the second title because it is more consistent with what you actually measure.
+Problem:
+
+Your Related Work section establishes a foundation, but it could better explain how your work differs from previous LLM-based multi-agent research.
+
+Changes to implement:
+
+Add more discussion of:
+- Multi-agent LLM cooperation.
+- Emergent social norms.
+- AI governance and collective decision-making.
+- Common-pool resource allocation.
+- Questionnaire-based evaluation of LLM values.
+Most importantly, explicitly state what existing research has not investigated that SimSocieties addresses.
+
+Don’t add references simply to increase the citation count. Each reference should help establish the research gap.
+Presentation
+
+Changes to implement:
+- Add a compact experimental-design figure showing the four models, 16 residents, three governance structures, three supply levels, and eight seeds.
+- Make the distinction between primary and secondary results clearer.
+- Ensure figures explain the relationship between signed value changes and absolute value-gap measurements.
+- Keep detailed seed-level tables in the appendix.
+- Provide a public repository or artifact DOI if possible.
+- Include the simulator, analysis scripts, experiment configuration, and relevant logs where sharing is permitted.
+- Clarify exactly which artifacts are available and which are not.
+Your existing workflow figure is useful, so I would improve it rather than replace it.
+Here is a practical section-by-section editing plan.
+Paper section
+Changes
+Title
+Replace “Value Change” with “Expressed Value Profiles”
+Abstract
+Reduce numerical crowding, clarify value gap, emphasize key findings
+Introduction
+Strengthen research gap and contribution
+Related Work
+Expand LLM governance and multi-agent literature
+Human Reference
+Clarify descriptive benchmark and comparability limitations
+Methodology
+Justify five values, model selection, and governance configurations
+Experimental Design
+Add experimental-design figure
+Results
+Highlight repeatability, seed-level results, and completion rates
+Discussion
+Explain assembly divergence, water constraints, and value-behavior distinction
+Limitations
+Expand sample-size, measurement, selection, and generalizability limitations
+Conclusion
+Use conservative claims about expressed values
+Appendices
+Retain detailed tables, failed runs, and reproducibility information
+I’ve converted the improvements into a checklist so you can track what has been addressed.
+
+Paper revision progress
+Priority 1 – Research and methodology
+
+Clarify the human reference as descriptive, not psychological
+
+Discuss questionnaire repeatability more prominently
+
+Strengthen sample-size and statistical interpretation
+
+Address the seven failed runs and selection bias
+
+Justify the selection of five primary values
+
+Clarify what the governance comparison tests
+
+Explain model selection and generalizability
+
+Separate expressed values from actual behavior
+
+Priority 2 – Results and analysis
+
+Explain starting gap versus final gap
+
+Expand temporal water-storage discussion
+
+Improve organization of results
+
+Strengthen numerical validation explanation
+
+Priority 3 – Writing and presentation
+
+Revise abstract and title
+
+Expand related work and research gap
+
+Improve figures, tables, and reproducibility
+
+Reset checklist
+This is important because you don’t want to unnecessarily redo your entire project.
+Improvement
+Additional experiments?
+Clarify human reference
+No
+Explain questionnaire repeatability
+No, existing data
+Improve statistical reporting
+Mostly no
+Investigate failed-run bias
+Existing data; sensitivity analysis may be needed
+Justify five selected values
+No
+Clarify governance comparison
+No
+Explain model selection
+No
+Correlate expressed values with water gifts
+Yes, additional analysis
+Explain assembly divergence
+No
+Expand water-storage discussion
+No
+Explain numerical validation
+No
+Improve abstract and title
+No
+Expand related work
+Literature research
+Improve experimental figure
+No
+Improve reproducibility
+Possibly, artifact preparation
+My recommendation: Don’t rerun the entire 72-society experiment immediately. First address the existing data analysis, interpretation, and presentation. Only add experiments where they meaningfully strengthen the evidence.
+I think this is the most important strategic improvement.
+
+Currently, your paper has several findings competing for attention:
+- Governance affects value-profile divergence.
+- Water availability affects need satisfaction.
+- Concern for others contributes most to divergence.
+- Societal security moves closer to the reference.
+- Some societies fail to complete.
+These findings should support one central research narrative:
+
+Resource-allocation performance and similarity to a human value reference are distinct outcomes in LLM-based societies.
+
+Your results suggest that increased resource availability improves need satisfaction, while questionnaire response profiles can move farther from the human reference. Different value dimensions also move in different directions.
+
+This is the most compelling story your experiment can tell without overstating what it proves.
+I want to make sure none of your own proposed changes get lost.
+
+Paste your notes here or upload the document containing them. I’ll evaluate them using this classification:
+- Improves the paper and should be included.
+- Good idea, but needs adjustment.
+- Useful but not necessary.
+- Could weaken the paper or introduce an unsupported claim.
+I’ll then merge the valid notes into this 15-point checklist, remove duplicates, and give you one final prioritized revision plan for both authors to follow.
+
+  

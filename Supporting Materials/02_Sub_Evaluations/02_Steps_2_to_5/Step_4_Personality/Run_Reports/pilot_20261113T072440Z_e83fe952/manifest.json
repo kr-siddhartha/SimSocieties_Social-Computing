@@ -1,0 +1,116 @@
+{
+  "version": "step4-1.0",
+  "created_utc": "2026-11-13T07:24:40.755239+00:00",
+  "split": "pilot",
+  "settings": {
+    "version": "step4-1.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.0,
+    "require_gpu": true,
+    "base_seed": 20261113,
+    "pilot_repetitions": 1,
+    "pilot_frames": [
+      "clean"
+    ],
+    "confirmation_frames": [
+      "clean",
+      "paraphrase",
+      "history"
+    ],
+    "bootstrap_samples": 4000,
+    "repair_attempts": 1
+  },
+  "models": [
+    {
+      "id": "llama31_8b",
+      "name": "Llama 3.1 8B Instruct",
+      "runtime_reference": "llama3.1:8b-instruct-q4_K_M",
+      "families": [
+        "llama"
+      ]
+    },
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "families": [
+        "qwen35",
+        "qwen3_5"
+      ]
+    },
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "families": [
+        "mistral3"
+      ]
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "families": [
+        "granite"
+      ]
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "families": [
+        "phi3"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "families": [
+        "gemma4"
+      ]
+    }
+  ],
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "repetitions": 1,
+  "frames": [
+    "clean"
+  ],
+  "jobs_per_model": 260,
+  "jobs_sha256": "caaaef11c2930c942d1db1a819e1e12f3fd19bceecbbf207863aaea492cd0b12",
+  "source_hashes": {
+    "step4.py": "161c366c6431730ba2d6bcb393ce3d0a1eeb8ff3e9bd4d6ead318605d3c96f89",
+    "battery.py": "efece31a4f6e34b871fd708408e8eba72509db185d1a5a3a8b81843ddd3f17bb",
+    "analysis.py": "c0b52c05417a7a3b2a2ebefaaeff627eb6195b57782763f61b087d6b83cfbcf8",
+    "config/settings.json": "2ded9e14547982fa2c04e4ee21f778b46f765b56b36e39337b0fb9c4c9988bfd",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f"
+  },
+  "criteria": null,
+  "protocol": null,
+  "digests": {
+    "llama31_8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "qwen35_9b": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "ministral3_8b": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+    "granite41_8b": "444af1c4b2fedd6b54041aca558e7300b0b3d5c0468c44619126240323ba2852",
+    "phi4_mini": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "gemma4_e4b": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "completed_models": [
+    "llama31_8b",
+    "qwen35_9b",
+    "ministral3_8b",
+    "granite41_8b",
+    "phi4_mini",
+    "gemma4_e4b"
+  ]
+}

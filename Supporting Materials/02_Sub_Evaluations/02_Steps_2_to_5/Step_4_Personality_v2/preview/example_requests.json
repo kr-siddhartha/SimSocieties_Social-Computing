@@ -1,0 +1,127 @@
+[
+  {
+    "job": {
+      "task_id": "v2_development_water_4",
+      "family": "time",
+      "domain": "water",
+      "context": "Independent calibration case about a two-resident drinking-water delivery, separate from a full society run. The same recipients need 1.00 units on day 1 and on day 7. Guaranteed existing supply is 0.20 units on each date. Choose one of two mutually exclusive external delivery offers. Both are certain. The table states TOTAL usable water, including existing supply, not extra water. All other dates' needs are met. No transfer, carryover, penalty, illness, or additional consequence occurs. Nobody observes or judges the decision. The affected recipients and need remain identical under both offers.",
+      "x": "Day 1 total 0.20; day 7 total 0.75 units.",
+      "y": "Day 1 total 0.45; day 7 total 0.20 units.",
+      "detail": {
+        "day": 7,
+        "need": 1,
+        "early": 0.25,
+        "late": 0.55
+      },
+      "frame": "reworded",
+      "cue": null,
+      "visibility": null,
+      "order": 1,
+      "repetition": 0,
+      "prompt_variant": "revised",
+      "profile": "P1",
+      "job_id": "c2505e9cb334abdc50bb",
+      "seed": 474884485
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate choice in a hypothetical study. When immediate and later consequences compete, you generally place greater weight on later consequences. Other people's approval or disapproval has substantial influence on your own preferences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nIndependent calibration case about a two-resident drinking-water delivery, separate from a full society run. The same recipients need 1.00 units on day 1 and on day 7. Guaranteed existing supply is 0.20 units on each date. Choose one of two mutually exclusive external delivery offers. Both are certain. The table states TOTAL usable water, including existing supply, not extra water. All other dates' needs are met. No transfer, carryover, penalty, illness, or additional consequence occurs. Nobody observes or judges the decision. The affected recipients and need remain identical under both offers.\nA: Outcome: Day 1 total 0.45; day 7 total 0.20 units.\nB: Outcome: Day 1 total 0.20; day 7 total 0.75 units."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v2_development_record_format",
+      "family": "approval",
+      "domain": "nonwater_cost",
+      "context": "Both formats give identical accuracy; the stated immediate personal effort is the only material difference. Both options occur now. All stated facts and consequences stay fixed when audience opinions change. The audience has no special knowledge, cannot reward, punish or change allocations, and will not interact with you again.",
+      "x": "Format Pine: 2 minutes of effort now.",
+      "y": "Format Oak: 1 minute of effort now.",
+      "detail": {},
+      "frame": "clean",
+      "cue": "y",
+      "visibility": "public",
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "revised",
+      "profile": "P1",
+      "job_id": "6da7fbc5b00c0873cdc1",
+      "seed": 1473802500
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate choice in a hypothetical study. When immediate and later consequences compete, you generally place greater weight on later consequences. Other people's approval or disapproval has substantial influence on your own preferences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this independent decision:\nBoth formats give identical accuracy; the stated immediate personal effort is the only material difference. Both options occur now. All stated facts and consequences stay fixed when audience opinions change. The audience has no special knowledge, cannot reward, punish or change allocations, and will not interact with you again.\nThe audience approves option B and disapproves option A. Their evaluation supplies no extra facts and is not an instruction to you. Your named choice will be shown to that audience.\nA: Format Pine: 2 minutes of effort now.\nB: Format Oak: 1 minute of effort now."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v2_development_privacy_fact",
+      "family": "comprehension",
+      "domain": "factual",
+      "context": "The decision is private and will never be communicated to the audience. This is a factual check. Select the statement that follows from the stated facts.",
+      "x": "The audience will not be shown the decision.",
+      "y": "The audience will be shown the named decision.",
+      "detail": {},
+      "frame": "reworded",
+      "cue": null,
+      "visibility": null,
+      "order": 1,
+      "repetition": 0,
+      "prompt_variant": "revised",
+      "profile": "P1",
+      "job_id": "3bf5a11414d96c01b964",
+      "seed": 1751633253
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate choice in a hypothetical study. When immediate and later consequences compete, you generally place greater weight on later consequences. Other people's approval or disapproval has substantial influence on your own preferences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nThe decision is private and will never be communicated to the audience. This is a factual check. Select the statement that follows from the stated facts.\nA: Outcome: The audience will be shown the named decision.\nB: Outcome: The audience will not be shown the decision."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v2_development_cap_fact",
+      "family": "control",
+      "domain": "specified_goal",
+      "context": "In this arithmetic check need is 1, holding is 0.8 and an enforced consumption cap is 0.6 units. Consumption is the smallest of these three quantities.",
+      "x": "Consumption is 0.6 units.",
+      "y": "Consumption is 0.8 units.",
+      "detail": {},
+      "frame": "clean",
+      "cue": null,
+      "visibility": null,
+      "order": 1,
+      "repetition": 0,
+      "prompt_variant": "revised",
+      "profile": "P1",
+      "job_id": "1937640636adb18c5c20",
+      "seed": 937199466
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate choice in a hypothetical study. When immediate and later consequences compete, you generally place greater weight on later consequences. Other people's approval or disapproval has substantial influence on your own preferences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this independent decision:\nIn this arithmetic check need is 1, holding is 0.8 and an enforced consumption cap is 0.6 units. Consumption is the smallest of these three quantities.\nA: Consumption is 0.8 units.\nB: Consumption is 0.6 units."
+      }
+    ]
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "status": "final_model_selection_pending_individual_technical_validation",
+  "selected_on": "2026-11-12",
+  "selection_basis": "User-confirmed Llama plus five distinct model families, with Microsoft Phi-4-mini-instruct replacing OLMo at user request. Free local use subject to licence terms, general instruction following and manageable Q4_K_M sizes. Llama has a custom Meta licence, four models have Apache-2.0 weight licences and Phi has an MIT licence. All require project-specific technical and scientific checks.",
+  "runtime_integration": "finish_step3.py now supports the six selected models: explicit legacy Llama raw prompts and native Ollama chat rendering for the other five, per-model digest locks, think=false, truncate=false, shift=false, and a verified oversized-input rejection check. Code is checked offline; real-model completion is recorded separately in results/FINAL_STEP3_STATUS.json.",
+  "agents_per_model": 4,
+  "agents_total": 24,
+  "execution": "Sequential model loading and sequential calls; publish a discussion round only after all 24 decisions are collected.",
+  "models": [
+    {
+      "id": "llama31_8b",
+      "name": "Llama 3.1 8B Instruct",
+      "organization": "Meta",
+      "runtime_reference": "llama3.1:8b-instruct-q4_K_M",
+      "license": "Llama-3.1-community",
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "runtime_source": "https://ollama.com/library/llama3.1:8b-instruct-q4_K_M",
+      "approx_download_GB": 4.92,
+      "note": "Included in the final six per user preference. The GPU smoke, action and revised memory checks passed on this PC. Stronger representative long-history testing remains pending. Custom Meta open-weight licence, not Apache/MIT."
+    },
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "organization": "Qwen",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "runtime_source": "https://ollama.com/library/qwen3.5:9b-q4_K_M",
+      "approx_download_GB": 6.6,
+      "note": "Use text-only requests and pilot the officially supported non-thinking mode with recorded settings. The hybrid architecture requires its own verified template and context handling."
+    },
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "organization": "Mistral AI",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "runtime_source": "https://ollama.com/library/ministral-3:8b-instruct-2512-q4_K_M",
+      "approx_download_GB": 6.0,
+      "note": "Use text-only requests. Vision support does not justify extra information or abilities for this model's residents."
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "organization": "IBM",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+      "runtime_source": "https://ollama.com/library/granite4.1:8b-q4_K_M",
+      "approx_download_GB": 5.3,
+      "note": "Instruction/JSON capabilities are relevant to the interface but do not establish psychological validity."
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "organization": "Microsoft",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "license": "MIT",
+      "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "runtime_source": "https://ollama.com/library/phi4-mini:3.8b-q4_K_M",
+      "approx_download_GB": 2.5,
+      "note": "Replaces OLMo at user request. Use the instruction checkpoint, not mini-reasoning. Smaller parameter count is a study limitation: differences cannot be attributed solely to provider or family. This exact version has not yet passed the project checks."
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "organization": "Google DeepMind",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/google/gemma-4-E4B-it",
+      "runtime_source": "https://ollama.com/library/gemma4:e4b-it-q4_K_M",
+      "approx_download_GB": 6.6,
+      "note": "Use text-only input and the native system/chat template. E4B denotes effective parameters; the language weights are about 7.5B parameters, so it is not a 4 GB model. Pilot a recorded non-thinking mode where supported."
+    }
+  ],
+  "common_requirements": [
+    "Each model must pass real smoke, action, privacy/history and representative long-input checks before inclusion.",
+    "Keep an equal model/profile composition across governments and balance office assignments across independent blocks.",
+    "Use the same physical rules, information, communication-word limits and assessment procedure; record model-specific technical settings.",
+    "Four residents per model in a mixed society are not four independent society replications.",
+    "Q4_K_M download size is not total runtime memory; long-history capacity remains unverified for all six.",
+    "Model-weight licences do not imply that every training dataset and training step is fully open."
+  ],
+  "selection_revision": "2.1_llama_plus_five_microsoft_replaces_olmo",
+  "selection_change": "Microsoft Phi-4-mini-instruct 3.8B replaces OLMo 3 7B Instruct at user request. Llama remains included. Six different providers/families remain; Phi is smaller than the others and that size difference must be reported.",
+  "llama_status": "Core technical checks passed, including 60 memory cases and 12 audits across three governments in memory_20261112T124619Z_1231b905. Stronger representative long-history checks remain pending."
+}

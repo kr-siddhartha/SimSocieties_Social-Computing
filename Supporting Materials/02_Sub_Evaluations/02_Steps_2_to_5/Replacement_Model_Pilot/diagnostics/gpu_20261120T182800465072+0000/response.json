@@ -1,0 +1,63 @@
+{
+  "response": {
+    "model": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+    "created_at": "2026-11-20T18:28:01.7526065Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"choice\":\"A\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1116716300,
+    "load_duration": 1039178300,
+    "prompt_eval_count": 71,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 47575000,
+    "eval_count": 6,
+    "eval_duration": 27559000
+  },
+  "runtime": {
+    "models": [
+      {
+        "name": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+        "model": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+        "size": 3317841264,
+        "digest": "1109575b8ac875f044bb45dce90f318753882039dff00cc633be4321271aa925",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "smollm3",
+          "families": [
+            "smollm3"
+          ],
+          "parameter_size": "3.08B",
+          "quantization_level": "unknown"
+        },
+        "expires_at": "2026-11-21T00:08:01.7526065+05:30",
+        "size_vram": 3317841264,
+        "context_length": 16384,
+        "runner": "llamacpp"
+      },
+      {
+        "name": "MichelRosselli/apertus:8b-instruct-2509-q4_k_m",
+        "model": "MichelRosselli/apertus:8b-instruct-2509-q4_k_m",
+        "size": 5096142273,
+        "digest": "4dd40b7ed3c033e28b1845b818c4c58ef6952a28bfc9f4cbaa8f889c50b677d5",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "apertus",
+          "families": [
+            "apertus"
+          ],
+          "parameter_size": "8.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-21T00:08:00.4625623+05:30",
+        "size_vram": 5096142273,
+        "context_length": 2048,
+        "runner": "llamacpp"
+      }
+    ]
+  }
+}

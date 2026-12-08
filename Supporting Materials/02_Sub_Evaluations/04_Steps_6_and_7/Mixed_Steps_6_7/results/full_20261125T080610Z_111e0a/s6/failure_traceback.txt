@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 141, in collect
+    accepted = validate_action(raw, stage, who, view)
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\engine.py", line 290, in validate_action
+    raise InvalidAction("Message must be text with at most 60 whitespace-separated words")
+engine.InvalidAction: Message must be text with at most 60 whitespace-separated words
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 320, in run
+    self.run_day()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 191, in run_day
+    responses = self.collect(stage, self.context(available))
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 154, in collect
+    raise InvalidAction(f"Unresolved required action on day {self.day}, {stage}, {who}: {error}") from exc
+engine.InvalidAction: Unresolved required action on day 6, final_proposal, R12: Message must be text with at most 60 whitespace-separated words

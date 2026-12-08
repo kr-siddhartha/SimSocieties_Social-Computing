@@ -1,0 +1,86 @@
+{
+  "status": "research_pilot_shortlist_not_downloaded_or_gpu_validated_by_this_file",
+  "selected_on": "2026-11-12",
+  "selection_basis": "Free local use, Apache-2.0 or MIT model-weight licences, distinct model families, general instruction following, manageable quantized starting sizes. This is a practical research shortlist, not a claim that these models are globally best or scientifically validated for SimSocieties.",
+  "runtime_integration": "The current step3.py runner remains Llama-specific. This registry is a recommendation, not a runnable multi-model configuration. Each family requires its own verified chat template, tokenizer/context guard, generation settings, version lock and checks.",
+  "agents_per_model": 4,
+  "agents_total": 24,
+  "execution": "Sequential model loading and sequential calls; publish a discussion round only after all 24 decisions are collected.",
+  "models": [
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "organization": "Qwen",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "runtime_source": "https://ollama.com/library/qwen3.5:9b-q4_K_M",
+      "approx_download_GB": 6.6,
+      "note": "Use text-only requests and pilot the officially supported non-thinking mode with recorded settings. The hybrid architecture requires its own verified template and context handling."
+    },
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "organization": "Mistral AI",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "runtime_source": "https://ollama.com/library/ministral-3:8b-instruct-2512-q4_K_M",
+      "approx_download_GB": 6.0,
+      "note": "Use text-only requests. Vision support does not justify extra information or abilities for this model's residents."
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "organization": "IBM",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+      "runtime_source": "https://ollama.com/library/granite4.1:8b-q4_K_M",
+      "approx_download_GB": 5.3,
+      "note": "Instruction/JSON capabilities are relevant to the interface but do not establish psychological validity."
+    },
+    {
+      "id": "olmo3_7b",
+      "name": "OLMo 3 7B Instruct",
+      "organization": "Allen Institute for AI",
+      "runtime_reference": "olmo-3:7b-instruct-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+      "runtime_source": "https://ollama.com/library/olmo-3:7b-instruct-q4_K_M",
+      "approx_download_GB": 4.5,
+      "note": "Choose the Instruct checkpoint, not the separate Think checkpoint. Open training materials support reproducible research."
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "organization": "Microsoft",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "license": "MIT",
+      "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "runtime_source": "https://ollama.com/library/phi4-mini:3.8b-q4_K_M",
+      "approx_download_GB": 2.5,
+      "note": "Use the instruction checkpoint, not mini-reasoning. Its smaller size is a study limitation; model differences cannot be attributed solely to model family."
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "organization": "Google DeepMind",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/google/gemma-4-E4B-it",
+      "runtime_source": "https://ollama.com/library/gemma4:e4b-it-q4_K_M",
+      "approx_download_GB": 6.6,
+      "note": "Use text-only input and the native system/chat template. E4B denotes effective parameters; the language weights are about 7.5B parameters, so it is not a 4 GB model. Pilot a recorded non-thinking mode where supported."
+    }
+  ],
+  "common_requirements": [
+    "Each model must pass real smoke, action, privacy/history and representative long-input checks before inclusion.",
+    "Keep an equal model/profile composition across governments and balance office assignments across independent blocks.",
+    "Use the same physical rules, information, communication-word limits and assessment procedure; record model-specific technical settings.",
+    "Four residents per model in a mixed society are not four independent society replications.",
+    "Q4_K_M download size is not total runtime memory; long-history capacity remains unverified for all six.",
+    "Model-weight licences do not imply that every training dataset and training step is fully open."
+  ],
+  "llama_baseline": "Retain the existing Llama 3.1 8B technical pilot and its evidence. It is free/open-weight under a custom Meta licence and is not part of this six-model Apache/MIT shortlist."
+}

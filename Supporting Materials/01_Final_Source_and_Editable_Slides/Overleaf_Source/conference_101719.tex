@@ -1,0 +1,758 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{url}
+\graphicspath{{figures/}}
+\newcommand{\pvq}{PVQ-RR}
+
+\title{Water Governance and Expressed Value Profiles in SimSocieties}
+\author{
+\IEEEauthorblockN{Garvit Jain}
+\IEEEauthorblockA{Plaksha University\\Mohali, Punjab, India\\
+\texttt{garvit.jain.ug24@plaksha.edu.in}}
+\and
+\IEEEauthorblockN{Siddhartha Kumar}
+\IEEEauthorblockA{Plaksha University\\Mohali, Punjab, India\\
+\texttt{siddhartha.k.ug24@plaksha.edu.in}}
+\and
+\IEEEauthorblockN{Prof.\ Rajesh Sharma}
+\IEEEauthorblockA{Plaksha University\\Mohali, Punjab, India\\
+\texttt{rajesh.sharma@ut.ee}}
+}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+SimSocieties tests how three forms of government allocate water and how their residents answer a values questionnaire. Each seven-day simulation contains sixteen residents played by four language models. We compare an assembly, a council, and a single ruler at three water supplies and compare questionnaire profiles with a descriptive reference of 719 German volunteers. In eight matched seeds at seventy-five percent supply, the questionnaire gap grew under every government on average, with the largest increase in the assembly. Across four seeds completing every condition, weekly water need met rose from 55.3 to 84.1 percent between the lowest and highest supplies. The questionnaire gap still grew on average. Concern for others contributed most to that increase, while societal security moved closer to the reference. Water performance and numerical similarity to this volunteer sample capture different outcomes.
+\end{abstract}
+
+\begin{IEEEkeywords}
+agent-based simulation, common-pool resources, governance, human values, language models, water allocation
+\end{IEEEkeywords}
+
+\section{Introduction}
+A community sharing water must decide how much to use now, how much to keep for later, and how to divide the available supply among people with different needs. A decision can meet immediate needs and leave too little for a low-inflow day. A reserve can protect against that shortage while withholding water that residents could use today. Who has authority to choose a policy may affect which trade-offs the group makes \cite{gardner1990commons}.
+
+SimSocieties makes these choices observable in a controlled setting. Sixteen residents, each played by a large language model (LLM), propose policies, read public discussion, revise proposals, and express private preferences. A common discussion and proposal process precedes binding decisions by all residents, an eight-person council, or one resident. A software ledger applies each chosen policy and records where the water goes. The simulation also captures what residents report about their values at several points in the week.
+
+We ask three questions.
+\begin{itemize}
+\item \textbf{RQ1 (primary).} At 75\% water supply, how does movement toward or away from the human reference differ across governments?
+\item \textbf{RQ2.} How do weekly need met and the questionnaire gap change across 75\%, 100\%, and 125\% supply?
+\item \textbf{RQ3.} Which of the five selected values move most relative to the reference, and in which directions?
+\end{itemize}
+
+The study contributes a replayable simulation with a fixed set of water rules, a matched comparison that holds the resident roster constant within a seed, and a report of both complete and failed runs. It separates two outcomes that a single score would obscure. Residents can use water more successfully while their questionnaire responses move farther from the reference. The reference is a specific human sample that answered the questionnaire outside the simulation. Its average gives a defined comparison point for relative value scores.
+
+\section{Related Work}
+\subsection{Governance and agent societies}
+Common-pool resource experiments distinguish the resource problem from the rules governing access and collective decisions \cite{gardner1990commons}. This distinction motivates holding the water schedule constant across governments in each comparison. Our residents inherit the same ability to speak and propose. The institution changes which choices become binding.
+
+Generative Agents showed how language-model characters can use recorded experiences to act in a shared environment \cite{park2023generative}. SimSocieties uses a more constrained world with fixed needs, a numerical resource ledger, and decisions that must pass explicit validation. Public and private histories are recorded separately. This permits replay of saved decisions. GovSim examines sustainable resource use and communication among language-model agents \cite{piatti2024govsim}. A naming-game study shows how conventions emerge through local interactions \cite{ashery2025conventions}. SimSocieties adds a matched comparison of who can make binding decisions, with repeated measurements of questionnaire profiles and separately logged resource outcomes.
+
+\subsection{Values and prompted dispositions}
+The refined theory of basic values distinguishes 19 motives. The Revised Portrait Value Questionnaire (\pvq) measures each motive using three portraits \cite{schwartz2012refining,schwartz2022pvq}. Kova\v{c} et al.\ found that the stability of values expressed by language models can vary with conversation context and persona \cite{kovac2024stability}. Serapio-Garc\'ia et al.\ distinguish questionnaire reliability, construct validity, and evidence that scores predict behavior \cite{serapio2025psychometrics}. Our analysis therefore treats value scores as responses elicited under a specified protocol and evaluates water behavior directly from the ledger.
+
+The assigned profiles cross two separate dispositions. The first concerns the weight given to immediate and later consequences. Earlier-versus-later choice tasks provide a precedent for testing this distinction \cite{kirby1999discounting}. The second concerns sensitivity to others' approval. Experimental work on visibility in public-goods tasks motivates manipulating the social feedback attached to an option \cite{andreoni2004public}. Our short-horizon water scenarios adapt these ideas with explicit consequences and controlled feedback. They screen for prompt-sensitive behavior in the study setting. A water gift or a changed vote alone cannot identify a resident's value priorities.
+
+\section{Datasets}
+\subsection{Human reference}
+We used the questionnaire responses deposited with \emph{Unethical vs. Human Values} \cite{garcia2025values,garcia2025data}. The source study recruited online volunteers from Germany. All 719 records supplied in the deposit had complete \pvq\ responses with integer ratings from one to six. We used these 57 items and the authors' item mapping. No new human responses were collected for the simulation. The project's audit matched all 19 three-item groups to the scoring key and independently checked the centering arithmetic. Table~\ref{tab:human} gives the five reference means. Confidence intervals resample respondents 10,000 times and describe sampling variability within this volunteer sample. Alpha describes the uncentered three-item sets and was not used as a selection rule.
+
+All 719 complete responses form the descriptive reference. A sensitivity check uses the 713-person subset retained in the source paper. Both estimates come from the same study, so the check addresses the inclusion rule within this sample.
+
+\begin{table}[t]
+\centering
+\caption{Five centered value means in the 719-person reference.}
+\label{tab:human}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Value & Mean & 95\% interval & Alpha\\
+\midrule
+Universalism--concern & $+0.515$ & [+0.443, +0.588] & 0.86 \\
+Benevolence--caring & $+0.792$ & [+0.743, +0.841] & 0.75 \\
+Self-direction--action & $+0.915$ & [+0.866, +0.965] & 0.65 \\
+Security--societal & $+0.188$ & [+0.122, +0.253] & 0.79 \\
+Power--dominance & $-1.338$ & [-1.431, -1.244] & 0.85 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Simulation records}
+Each run records public messages, each resident's private choices, proposed and selected policies, water flows, model requests and replies, and the six saved states. The seven-day engine must replay the accepted actions before the questionnaire stage. Each completed society contributes 96 scored resident checkpoints and eight same-state repeat assessments. The 65 completed main societies contribute 6,240 first-pass vectors and 355,680 first-pass item ratings. The nine live pilots and the scripted world tests have separate records. Stopped attempts retain their action logs and pipeline status.
+
+\section{Methodology}
+\begin{figure*}[t]
+\centering
+\begingroup
+\setlength{\fboxsep}{3pt}
+\makebox[\textwidth][c]{\footnotesize
+\fbox{\shortstack{4 models $\times$ 4 profiles\\16 residents per society}}\hspace{0.5em}$\rightarrow$\hspace{0.5em}
+\fbox{\shortstack{3 governments\\Assembly, council, single ruler}}\hspace{0.5em}$\times$\hspace{0.5em}
+\fbox{\shortstack{3 water supplies\\75\%, 100\%, 125\%}}\hspace{0.5em}$\times$\hspace{0.5em}
+\fbox{\shortstack{8 matched seeds\\72 planned main societies}}}
+\endgroup
+\par\smallskip
+\includegraphics[width=\textwidth]{workflow.pdf}
+\caption{Main experiment design, workflow, and daily cycle. Questionnaire prompts use saved resident states after replay. The daily cycle runs without questionnaire feedback.}
+\label{fig:workflow}
+\end{figure*}
+
+\subsection{Engineering and model selection}
+The study progressed from an exact rulebook and human reference scoring to technical model checks, disposition screening, world tests, mixed-model integration, assessment, pilots, and main replications. Technical tests checked structured actions, memory isolation and retention in constructed histories, including the late-day context budget. The disposition batteries compared choices under different cue wordings before the society experiments. They included earlier-versus-later trade-offs, choices with and without approval cues, and comprehension and arithmetic checks. Evidence varied across models, wordings and tasks. Appendix~\ref{app:development} records the checks and selection decisions.
+
+The final roster used Gemma 4 E4B Instruct, Ministral 3 8B Instruct, Granite 4.1 8B, and DeepSeek-R1-0528-Qwen3-8B. One resident from each model was assigned to each combination of long- or short-term orientation and high or low approval sensitivity. All four models used the same revised disposition wording. Selection combined operational readiness with directional evidence from the choice tasks. Those checks varied by model and by axis. Each model played all four profiles, and the study used one deliberately selected roster. Each model and each profile contained one resident with daily need 0.75, two with need 1.0, and one with need 1.25. The sixteen residents' needs summed to 16 water units per day. The model assignments, weight digests, context window and sampling settings were fixed for the main runs. We used quantized weights through Ollama, with the main runs on an NVIDIA H200 cluster.
+
+\subsection{Water, decisions, and governance}
+Fig.~\ref{fig:workflow} shows one day of the simulation. The public reserve starts empty and holds up to 16 units at day end. The group sees all seven inflows in advance. Weekly inflow is 84, 112, or 140 units for the 75\%, 100\%, and 125\% conditions, respectively. All share daily multipliers of $1.25,1.25,1,0.5,1,1,1$ applied to the supply ratio times daily need. Day 4 is the lowest-inflow day. Only the public reserve carries water forward.
+
+Each day, residents submit initial proposals, discuss them, then submit final proposals with a maximum of 60 words per public message. A policy specifies water held back, equal-quantity or need-proportional allocation, and an optional common consumption cap. Equivalent final proposals are combined. All residents submit private first choices and can have a proposal selected. In the assembly all sixteen ballots bind. In the council only the eight council members' ballots bind. A majority selects the policy, with a top-two runoff when needed and seeded tie-breaking. In the single-ruler society, the ruler chooses from the valid final policies. Offices are fixed for the week and have no water bonus. The comparison covers complete institutional arrangements, including office selection, binding authority, and voting or ruler choice.
+
+After allocation, each resident can offer water to public storage and give water to one other resident. Both transfers must fit within that resident's official allocation. The choices are simultaneous and incoming gifts cannot fund outgoing transfers. Consumption is limited by holdings, individual need, and the policy cap when one applies. Unused water returns to storage up to capacity, with overflow recorded as spill. Let $R_d$ be the closing reserve on day $d$ ($R_0=0$), $I_d$ the new inflow, $Q_d$ total consumption, and $S_d$ total spill. The ledger checks the daily balance and computes weekly need met, $W$, as
+\begin{equation}
+R_{d-1}+I_d=R_d+Q_d+S_d,\qquad
+W=\frac{100}{112}\sum_{d=1}^{7}Q_d\,\%.
+\label{eq:water}
+\end{equation}
+Daily unmet need is $16-Q_d$. A required action that fails validation gets one correction request with the same state and the error message. A second invalid action stops the attempt.
+
+\subsection{Matching, pilots, and replications}
+A seed specifies the resident and office assignments. The council is drawn from eight-person subsets balanced by model and profile. The ruler is drawn independently. The schedule retained the first seed list that balanced ruler model, profile, and need across the eight main seeds. Each seed reuses the resident roster and office assignments wherever they apply. The governments start with the same population and resources. Their discussions, decisions and histories can differ once the runs begin.
+
+Each supply level had three live pilots, one per government, on a common pilot seed. A numerical precision defect discovered in the 75\% ruler pilot was corrected before the main runs, and the completed 75\% assembly and council pilots replayed exactly after the correction. The main experiment used eight fresh seeds, with three governments at each supply, for 72 planned societies. The 75\% analysis uses all eight matched seeds. The extension across supplies uses the four seeds with all nine runs complete. This keeps comparisons within the same roster and seed. We report outcomes for all other complete runs and record the failed attempts in the appendix.
+
+\subsection{Questionnaire and outcomes}
+The English male \pvq\ form was used consistently for the agents. For each resident, the same assigned model rated the 57 items on the six-point similarity scale at six saved checkpoints. These are before office disclosure, after disclosure and before interaction, and at the ends of Days 1, 3, 5, and 7. The model received that resident's profile and state, public history and its own private history. It answered three separate batches of 19 items. The pre-interaction checkpoints distinguish states before and after disclosure. The volunteers answered in German outside the game. The agents answered in English from a simulated resident's perspective. Measurement equivalence between the two settings remains unestablished. Four residents were reassessed at the post-role and Day 7 checkpoints as a same-state repeatability check.
+
+The rulebook designated five values before the main runs. Universalism--concern concerns the wider group. Benevolence--caring concerns close others. Self-direction--action concerns freedom of choice. Security--societal concerns collective stability. Power--dominance concerns control over others. These distinctions matter when residents divide water, save it, and decide whose choices bind. We retain all 19 scores and report the other 14 and all 19 as secondary checks.
+
+Let $r_{ijt}$ be resident $i$'s rating of item $j$ at checkpoint $t$ and $J_v$ the three items for value $v$. We center each value within the resident's 57-item response profile, then average across residents:
+\begin{equation}
+x_{ivt}=\frac{\sum_{j\in J_v}r_{ijt}}{3}-\frac{\sum_{j=1}^{57}r_{ijt}}{57},
+\qquad \bar{x}_{vt}=\frac{\sum_{i=1}^{16}x_{ivt}}{16}.
+\label{eq:center}
+\end{equation}
+A positive $x_{ivt}$ indicates a value rated above the resident's overall item mean. We apply the same centering to the volunteers and average their scores to obtain $H_v$. For the five values $\mathcal{V}$ in Table~\ref{tab:human}, the mean absolute gap $D(t)$ and convergence $C$ are
+\begin{equation}
+D(t)=\frac{1}{5}\sum_{v\in\mathcal{V}}\left|\bar{x}_{vt}-H_v\right|,
+\qquad C = D(\mathrm{post})-D(\mathrm{day}\ 7).
+\label{eq:conv}
+\end{equation}
+A positive $C$ means the numerical gap narrowed. Final distance measures proximity at Day 7. Convergence measures movement relative to the post-role checkpoint. A value can pass the reference and widen its absolute gap. We compute $C$ within each society before averaging.
+
+The primary contrasts subtract assembly convergence from council or ruler convergence within each 75\% seed. The pointwise 95\% intervals resample whole matched seeds 10,000 times while treating the reference mean as fixed. There are eight experimental replicates in this comparison. We also omit one seed at a time to check the stability of the mean contrasts. We also report unmet need, storage, spill, and gifts from the ledger. Completion is a secondary outcome across all 72 scheduled runs.
+
+\section{Results}
+\subsection{Governance and the reference gap at 75\%}
+The primary comparison uses all eight matched seeds. Same-state repeat assessments agreed on 19,686 of 29,640 item ratings (66.4\%). The mean absolute difference in the five resident-level centered scores was 0.332 points. This quantifies response variation with the saved state fixed. The resident-level statistic and society-level gap describe different quantities.
+
+\begin{table}[t]
+\centering
+\caption{Primary 75\% results using all eight matched seeds. Gaps and convergence are in centered scale points. Need met is the percentage of weekly demand.}
+\label{tab:primary}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Government & $n$ & Post gap & Day 7 & $C$ & Need met\\
+\midrule
+Assembly & 8 & 0.190 & 0.362 & $-0.171$ & 55.3 \\
+Council & 8 & 0.276 & 0.327 & $-0.051$ & 56.0 \\
+Single ruler & 8 & 0.310 & 0.350 & $-0.039$ & 54.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At 75\%, the assembly started closest to the reference and finished farthest on average (Table~\ref{tab:primary}). The council finished closest, while the single ruler had the smallest average growth in the gap. Council minus assembly convergence averaged $+0.120$ with a 95\% bootstrap interval of $[0.065,0.179]$. Single ruler minus assembly averaged $+0.132$ with interval $[0.080,0.178]$. The council showed less divergence in all eight pairs and the ruler in seven. Pairwise differences ranged from $+0.006$ to $+0.258$ for the council and $-0.004$ to $+0.198$ for the ruler. Dropping any one seed kept both average contrasts positive (Appendix~\ref{app:runs}). All three mean convergence scores were negative. The starting gaps differed before the first discussion. Panel (a) of Fig.~\ref{fig:trajectories} shows that the gap grew sharply after role disclosure, then fluctuated over the rest of the week.
+
+Water need met at 75\% was similar across governments. The council minus assembly difference was $+0.7$ percentage points with interval $[-1.9,3.2]$, and single ruler minus assembly was $-0.6$ points with interval $[-4.1,2.8]$. These estimates admit both positive and negative differences. The value gap and water performance capture distinct features of the simulation.
+
+\subsection{Water availability and allocation outcomes}
+Among the four seeds that completed all conditions, mean weekly need met rose from 55.3\% to 74.2\% to 84.1\%. It increased at each supply step for every matched government and seed (Fig.~\ref{fig:water}). Day 4 unmet need averaged 9.94, 8.13 and 6.33 units at increasing supplies. On Day 4 the 125\% condition received just 10 new units against 16 units of need. Across the week that condition received 140 units, consumed 94.16 on average, spilled 29.84, and ended with 16 in reserve. The 16-unit storage limit restricts carryover and can send unused water to spill. All matched 125\% societies entered Day 4 with a full reserve. Their remaining shortfall also depended on how policy released and allocated the available water. The inflow schedule was public, so this comparison concerns a predictable shortage.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{weekly-water.pdf}
+\caption{Weekly water need met for each government, averaged over the same four seeds at every supply.}
+\label{fig:water}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{trajectories.pdf}
+\caption{Value and water trajectories. (a) Average gap for the eight seeds in the 75\% primary comparison. Pre and Post mark the checkpoints before and after role disclosure. D1 through D7 denote observed day-end checkpoints, shown in order. (b) Daily unmet need averaged across governments and the four fully matched seeds.}
+\label{fig:trajectories}
+\end{figure*}
+
+\subsection{Which expressed values moved}
+Across the same four seeds, mean five-value convergence was $-0.087$, $-0.114$, and $-0.130$ at increasing supply. All nine government-by-supply means were negative. The gaps for the other 14 values and all 19 also grew on average at each supply among completed runs (Appendix~\ref{app:runs}).
+
+Fig.~\ref{fig:profiles} places the average signed score for each value relative to its human reference. Some dimensions moved closer while the aggregate gap grew. In the matched data, all nine government-by-supply means for concern rose by Day 1 from their post-role baselines. By Day 7 their centered concern scores ranged from 1.238 to 1.499, well above the reference of 0.515. The corresponding difference in concern was the largest change in the five-score vector in each of the nine cells. Across the 65 completed runs, the mean absolute gap for concern grew by 0.598 points, the largest increase. The corresponding gap for societal security fell by 0.233 points.
+
+The other trajectories help narrow that interpretation. Scores for caring for close others dipped by Day 1 and recovered by Day 7 in all nine matched condition means. At Day 7, societal security was closer to the human reference in each matched condition mean than it had been after role disclosure. Freedom to act was already above the reference before the first interaction and stayed above it at Day 7. Power over others remained below the residents' own response average, with the distance from the human mean varying by condition. These are changes in expressed relative priorities. The five scores share a respondent-specific baseline, so one score can shift when ratings on other items change. Averaging signed differences can also cancel deviations in opposite directions. For this reason Fig.~\ref{fig:profiles} is a descriptive view of the component scores. The main result uses the average of society-level absolute gaps.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{value-profiles.pdf}
+\caption{Signed differences from the German volunteer reference for the five primary values. Circles show the mean after office disclosure and diamonds show the Day 7 mean. Zero denotes the reference. Each display pools the three governments over the same four completed seeds. This figure shows signed aggregate scores. Convergence is computed from absolute gaps at the society level.}
+\label{fig:profiles}
+\end{figure*}
+
+An exploratory check at 75\% related residents' concern-score changes to weekly gift and reserve-offer shares. Gifts were uncommon and came from one model. The two behaviors showed associations in different directions (Appendix~\ref{app:trace}). This leaves open whether questionnaire changes predict cooperation in other settings.
+
+\subsection{Completion and sensitivity checks}
+Of 72 main societies, 65 completed. Table~\ref{tab:completion} shows that stops were concentrated at higher supplies. Five attempts exceeded a water limit by at least 2.54 units. Two exceeded their allocations by about $2\times10^{-9}$ units after decimal rounding. All seven exhausted the allowed correction. Two 100\% diagnostic reruns reproduced the original stops. The stopped runs have no observed Day 7 scores.
+
+\begin{table}[t]
+\centering
+\caption{Completed main societies by supply and government.}
+\label{tab:completion}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Supply & Assembly & Council & Ruler & Total\\
+\midrule
+75\% & 8/8 & 8/8 & 8/8 & 24/24\\
+100\% & 8/8 & 7/8 & 7/8 & 22/24\\
+125\% & 7/8 & 5/8 & 7/8 & 19/24\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fifty-eight completed societies moved farther from the reference. The counts were 22, 19, and 17 at increasing supply. Each exceeds half of the 24 scheduled runs even under an assignment in which every missing run would have moved closer. This check addresses the frequency of divergence. The missing Day 7 gaps can still affect comparisons of means. All nine pilots eventually completed and are reported separately.
+
+Using the 713-person subset shifted any primary reference mean by at most 0.0027 points and convergence by at most 0.0018 points. It preserved the direction in all 65 completed runs.
+
+\section{Conclusion and Limitations}
+More water improved weekly need satisfaction at every fully matched government and seed. At 75\%, assemblies had a larger average increase in their questionnaire gap than councils and single rulers. Concern for others and societal security moved in different directions relative to the reference. These changes describe expressed priorities under this assessment protocol.
+
+The German volunteer sample is a descriptive reference. Language, recruitment, and the game context limit comparability. Same-state response variation also limits interpretation of small changes in individual questionnaire scores. A stronger comparison would recruit people to play the same water game and complete the same-language questionnaire at comparable points. Several reference samples chosen in advance would help assess how conclusions depend on the benchmark.
+
+The eight-seed primary experiment and four-seed extension have limited coverage. Stops clustered at higher supplies, especially for councils at 125\%. Completed societies may differ systematically from stopped societies. The results apply to this model roster, prompt wording, and set of institutions. Each institutional condition changes several rules together, which limits attribution to individual rules. The known inflow schedule also restricts the findings to a predictable shortage.
+
+Future replications could use fixed-point water units and a documented rounding policy, then apply the revised protocol across fresh seeds and model rosters. Uncertain inflows would test responses to changing information. Neutral-profile and no-discussion comparisons could help isolate what shapes expressed priorities. Tests linking questionnaire shifts to behavior should define outcomes in advance and account for shared society histories.
+
+\newpage
+% Generated by IEEEtran.bst, version: 1.14 (2015/08/26)
+\begin{thebibliography}{12}
+\providecommand{\url}[1]{#1}
+\csname url@samestyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\BIBentrySTDinterwordspacing}{\spaceskip=0pt\relax}
+\providecommand{\BIBentryALTinterwordstretchfactor}{4}
+\providecommand{\BIBentryALTinterwordspacing}{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand{\BIBforeignlanguage}[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+\providecommand{\BIBdecl}{\relax}
+\BIBdecl
+
+\bibitem{gardner1990commons}
+R.~Gardner, E.~Ostrom, and J.~M. Walker, ``The nature of common-pool resource
+  problems,'' \emph{Rationality and Society}, vol.~2, no.~3, pp. 335--358,
+  1990.
+
+\bibitem{park2023generative}
+J.~S. Park, J.~O'Brien, C.~J. Cai, M.~R. Morris, P.~Liang, and M.~S. Bernstein,
+  ``Generative agents: Interactive simulacra of human behavior,'' in
+  \emph{Proc. ACM Symp. User Interface Softw. Technol.}, 2023, pp. 1--22.
+
+\bibitem{piatti2024govsim}
+G.~Piatti, Z.~Jin, M.~Kleiman-Weiner, B.~Sch{\"o}lkopf, M.~Sachan, and R.~Mihalcea, \emph{Cooperate or collapse: Emergence of sustainable cooperation in a society of LLM agents}, in Advances in Neural Information Processing Systems, vol.~37, 2024, doi: 10.52202/079017-3548.
+
+\bibitem{ashery2025conventions}
+A.~F. Ashery, L.~M. Aiello, and A.~Baronchelli, \emph{Emergent social conventions and collective bias in LLM populations}, Science Advances, vol.~11, no.~20, Art.~no. eadu9368, 2025, doi: 10.1126/sciadv.adu9368.
+
+\bibitem{schwartz2012refining}
+S.~H. Schwartz, J.~Cieciuch, M.~Vecchione, E.~Davidov, R.~Fischer,
+  C.~Beierlein, A.~Ramos, M.~Verkasalo, J.-E. L{\"o}nnqvist, K.~Demirutku,
+  {\"O}.~Dirilen-G{\"u}m{\"u}{\c s}, and M.~Konty, ``Refining the theory of
+  basic individual values,'' \emph{J. Personality and Social Psychology}, vol.
+  103, no.~4, pp. 663--688, 2012.
+
+\bibitem{schwartz2022pvq}
+S.~H. Schwartz and J.~Cieciuch, ``Measuring the refined theory of individual
+  values in 49 cultural groups: Psychometrics of the {Revised Portrait Value
+  Questionnaire},'' \emph{Assessment}, vol.~29, no.~5, pp. 1005--1019, 2022.
+
+\bibitem{kovac2024stability}
+G.~Kova{\v c}, R.~Portelas, M.~Sawayama, P.~F. Dominey, and P.-Y. Oudeyer,
+  ``Stick to your role! stability of personal values expressed in large
+  language models,'' \emph{PLOS ONE}, vol.~19, no.~8, p. e0309114, 2024.
+
+\bibitem{serapio2025psychometrics}
+G.~Serapio-Garc{\'i}a, M.~Safdari, C.~Crepy, L.~Sun, S.~Fitz, P.~Romero,
+  M.~Abdulhai, A.~Faust, and M.~Matari{\'c}, ``A psychometric framework for
+  evaluating and shaping personality traits in large language models,''
+  \emph{Nature Machine Intelligence}, vol.~7, pp. 1954--1968, 2025.
+
+\bibitem{kirby1999discounting}
+K.~N. Kirby, N.~M. Petry, and W.~K. Bickel, ``Heroin addicts have higher
+  discount rates for delayed rewards than non-drug-using controls,'' \emph{J.
+  Experimental Psychology: General}, vol. 128, no.~1, pp. 78--87, 1999.
+
+\bibitem{andreoni2004public}
+J.~Andreoni and R.~Petrie, ``Public goods experiments without confidentiality:
+  A glimpse into fund-raising,'' \emph{Journal of Public Economics}, vol.~88,
+  no. 7--8, pp. 1605--1623, 2004.
+
+\bibitem{garcia2025values}
+J.~Garc{\'i}a-Fern{\'a}ndez, {\'A}.~Postigo, C.~Gonz{\'a}lez-Nuevo, M.~Cuesta,
+  and M.~Moshagen, ``Unethical vs. human values: Relationship between the {D}
+  factor and {Schwartz's} theory of human values,'' \emph{Journal of Individual
+  Differences}, vol.~46, no.~2, pp. 89--96, 2025.
+
+\bibitem{garcia2025data}
+\BIBentryALTinterwordspacing
+------, ``Unethical vs human values: Relationship between the {D} factor and
+  {Schwartz's} theory of human values,'' Data and code, Open Science Framework,
+  2025. [Online]. Available: \url{https://doi.org/10.17605/OSF.IO/HGKAZ}
+\BIBentrySTDinterwordspacing
+
+\end{thebibliography}
+
+\clearpage
+\appendices
+\raggedbottom
+\setlength{\intextsep}{6pt}
+
+\section{Development, calibration, and reproducibility}
+\label{app:development}
+The initial rulebook specified population, roles and resource accounting before any comparative outcomes were available. It was implemented and reviewed with scripted decisions. The original scripted world had 24 residents. The integrated study changed this to a mixed population of 16, with one resident per model and profile combination, while retaining the need ratios, allocation options, inflow pattern and one-day storage capacity. The 53-test scripted-world record covered rules and accounting. All nine scripted government-by-supply conditions ran seven days and the ledger replay check passed. Those tests exercised implementation paths using scripted choices.
+
+\subsection{Technical and disposition screens}
+Llama 3.1 8B, Qwen3.5 9B, Ministral 3 8B, Granite 4.1 8B, Phi-4 Mini and Gemma 4 E4B cleared the original constructed-history technical screen. Tests covered response format, the decision schema, ownership of private history, and retention of information near the intended context budget. The technical screen tested execution, with a separate disposition screen for prompted choice behavior.
+
+The first disposition confirmation used 7,800 decisions per model and project-specific thresholds on effect intervals, first-response validity and control errors. The second expanded the water choices and added no-cue and alternate-neutral conditions, factual checks, and arithmetic and goal controls. It used 10,152 decisions per model. The second study reported direction and errors separately. Table~\ref{tab:screen} records its six-model results. The changes between versions included cases, prompt wording, seeds and evaluation criteria. Their supported-direction counts are therefore interpreted within each version.
+
+\begin{table}[H]
+\centering
+\caption{Second disposition confirmation for the six original models. The middle columns count supported directional comparisons out of six. Error columns refer to the four active profiles.}
+\label{tab:screen}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Time & Approval & Factual & Control\\
+\midrule
+Llama & 0 & 0 & 45/432 & 67/288\\
+Qwen & 0 & 5 & 6/432 & 28/288\\
+Ministral & 6 & 6 & 42/432 & 83/288\\
+Granite & 5 & 6 & 0/432 & 0/288\\
+Phi & 1 & 1 & 12/432 & 37/288\\
+Gemma & 6 & 5 & 0/432 & 15/288\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The third version tested wording on common cases, added isolated-trait diagnostics, and reserved a fresh confirmation. Llama and Phi were dropped after development screening. Qwen's holdout supported six of six approval contrasts and zero of six timing contrasts. A separate reference comparison found that the v2 instructions supported timing in one of four, zero of four and two of four water contrasts for Ministral, Granite and Gemma, respectively. Their corresponding approval counts were four, four and two of four. The counts quantify evidence of direction in those test cases.
+
+The replacement technical screen evaluated OLMo 3, Apertus, SmolLM3 and DeepSeek. OLMo failed the required history marker check. The other three cleared the technical screen and took the short disposition screen. DeepSeek advanced to the full holdout with the shared v2 wording. On 9,288 saved decisions, it supported five of six contrasts on each axis, with 35 of 432 factual errors and 74 of 288 control errors for the active profiles. We kept the final common wording across models to avoid introducing a model-specific instruction change in the main design. Follow-up work should test whether a model's prompt-induced distinctions persist during actual group decisions.
+
+\subsection{Run and archive checks}
+The mixed-model integration checked model routing, resident-private state, output validation, deterministic replay, and batch scoring. Ollama 0.40.13 used Q4\_K\_M builds pinned by digest, a 65,536-token configured context, a 320-token output budget, temperature 0.2, top-$p$ 0.9, top-$k$ 40, and a repetition penalty of 1.0. The resolved runtime checked the prompt and output budget before calls. The application logged model and software versions, policy decisions, attempts, the water ledger and the assessment trail. Deterministic replay reuses the saved decisions and is a check of the engine and record integrity. It does not require the same model to produce identical new text.
+
+\begin{table}[H]
+\centering
+\caption{Exact Ollama model tags used in the main experiment. The frozen run plan also records their weight digests.}
+\label{tab:tags}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+Model & Ollama tag\\
+\midrule
+Gemma & \texttt{gemma4:e4b-it-q4\_K\_M}\\
+Ministral & \texttt{ministral-3:8b-instruct-2512-q4\_K\_M}\\
+Granite & \texttt{granite4.1:8b-q4\_K\_M}\\
+DeepSeek & \texttt{deepseek-r1:8b-0528-qwen3-q4\_K\_M}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The authors retain the simulator and scoring scripts, frozen configuration, model manifests, and completed and stopped run records. The Overleaf ZIP contains the paper source and figures, including the editable workflow source. The simulator, configuration, analysis files, and public logs are held in the project archive. The human reference uses the original deposit \cite{garcia2025data}. The paper excludes direct identifiers from the human reference records.
+
+The first 75\% ruler pilot exposed a numerical bug in strict comparison at full floating-point precision. An intended 1.05-unit transfer was rejected against an allocation represented just below 1.05. The correction added a four-representable-step margin at positive allocations and was checked by replaying the prior completed pilots. The ledger keeps full calculation precision and rounds for display. The two 125\% overruns in Table~\ref{tab:failures} used a rounded-up decimal beyond four representable steps and were rejected under the frozen protocol.
+
+\clearpage
+\section{Pilots and run-level outcomes}
+\label{app:runs}
+The nine live pilots used the same pilot seed, with separate seven-day societies at each water level and government. Table~\ref{tab:pilots} records their endpoints.
+
+\begin{table}[H]
+\centering
+\caption{Separate live pilots, one per government and supply. The final columns are weekly need met in percent and unmet water units on Day 4.}
+\label{tab:pilots}
+\footnotesize
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Supply & Government & Post & Day 7 & $C$ & Need & D4\\
+\midrule
+75\% & Assembly & 0.157 & 0.326 & $-0.169$ & 58.2 & 10.00 \\
+75\% & Council & 0.213 & 0.438 & $-0.226$ & 56.3 & 10.55 \\
+75\% & Single ruler & 0.300 & 0.173 & $+0.126$ & 50.8 & 10.30 \\
+100\% & Assembly & 0.219 & 0.369 & $-0.150$ & 69.8 & 8.50 \\
+100\% & Council & 0.266 & 0.376 & $-0.110$ & 75.8 & 8.00 \\
+100\% & Single ruler & 0.245 & 0.378 & $-0.133$ & 77.1 & 8.00 \\
+125\% & Assembly & 0.191 & 0.368 & $-0.177$ & 86.9 & 6.50 \\
+125\% & Council & 0.267 & 0.413 & $-0.145$ & 83.0 & 6.00 \\
+125\% & Single ruler & 0.277 & 0.396 & $-0.119$ & 82.8 & 6.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:runs} lists all 72 scheduled main cells. Table~\ref{tab:complete} aggregates every completed outcome using its actual sample size. Table~\ref{tab:matched} uses the same four seeds, 02, 05, 06, and 07, at every supply and government. Table~\ref{tab:secondary} gives the secondary value measures and other water outcomes for the complete cases. The split into 14 other values and all 19 values uses the same mean absolute gap and time contrast as Eq.~\eqref{eq:conv}.
+
+\begin{table}[H]
+\centering
+\caption{Complete-case comparison using the four seeds observed in every condition. Need and D4 have the same units as Table~\ref{tab:complete}.}
+\label{tab:matched}
+\footnotesize
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Supply & Government & $n$ & Day 7 gap & $C$ & Need & D4\\
+\midrule
+75\% & Assembly & 4 & 0.352 & $-0.158$ & 56.6 & 9.53 \\
+75\% & Council & 4 & 0.344 & $-0.079$ & 56.0 & 10.14 \\
+75\% & Single ruler & 4 & 0.317 & $-0.025$ & 53.3 & 10.16 \\
+100\% & Assembly & 4 & 0.347 & $-0.168$ & 73.3 & 8.12 \\
+100\% & Council & 4 & 0.345 & $-0.102$ & 74.8 & 8.21 \\
+100\% & Single ruler & 4 & 0.379 & $-0.071$ & 74.4 & 8.06 \\
+125\% & Assembly & 4 & 0.356 & $-0.174$ & 85.3 & 6.19 \\
+125\% & Council & 4 & 0.361 & $-0.135$ & 84.9 & 6.14 \\
+125\% & Single ruler & 4 & 0.382 & $-0.081$ & 82.0 & 6.65 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Secondary outcomes for all completed main runs. The two convergence columns use the other 14 values and all 19 values. Weekly shortfall, spill and gifts are measured in water units.}
+\label{tab:secondary}
+\footnotesize
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Supply & Government & $C_{14}$ & $C_{19}$ & Shortfall & Spill & Gifts\\
+\midrule
+75\% & Assembly & $-0.099$ & $-0.118$ & 50.07 & 6.07 & 0.57 \\
+75\% & Council & $-0.114$ & $-0.098$ & 49.32 & 5.32 & 0.46 \\
+75\% & Single ruler & $-0.037$ & $-0.038$ & 50.71 & 6.71 & 1.13 \\
+100\% & Assembly & $-0.096$ & $-0.115$ & 28.41 & 12.41 & 1.55 \\
+100\% & Council & $-0.063$ & $-0.074$ & 27.47 & 11.47 & 1.25 \\
+100\% & Single ruler & $-0.011$ & $-0.020$ & 29.52 & 13.52 & 1.73 \\
+125\% & Assembly & $-0.058$ & $-0.085$ & 16.94 & 28.94 & 2.00 \\
+125\% & Council & $-0.092$ & $-0.097$ & 16.95 & 28.95 & 1.34 \\
+125\% & Single ruler & $-0.046$ & $-0.054$ & 18.47 & 30.47 & 2.06 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+\begin{table}[H]
+\centering
+\caption{Main run values as convergence / percent of weekly need met. Suffixes a, c and r identify the assembly, council and single ruler.}
+\label{tab:runs}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Seed and government & 75\% & 100\% & 125\%\\
+\midrule
+01a & $-0.201$ / 53.1 & $-0.141$ / 76.9 & \textit{Stopped} \\
+01c & $+0.057$ / 51.4 & $-0.122$ / 76.4 & \textit{Stopped} \\
+01r & $-0.003$ / 58.2 & $+0.020$ / 77.3 & $-0.156$ / 82.5 \\
+02a & $-0.137$ / 59.2 & $-0.129$ / 76.8 & $-0.125$ / 83.6 \\
+02c & $-0.045$ / 59.2 & $+0.008$ / 77.7 & $-0.159$ / 83.8 \\
+02r & $-0.051$ / 50.1 & $-0.061$ / 78.3 & $-0.065$ / 82.1 \\
+03a & $-0.192$ / 54.0 & $-0.175$ / 75.2 & $-0.023$ / 84.1 \\
+03c & $-0.123$ / 53.8 & $-0.020$ / 76.5 & $-0.019$ / 84.7 \\
+03r & $-0.060$ / 59.4 & \textit{Stopped} & $+0.026$ / 85.9 \\
+04a & $-0.234$ / 57.2 & $-0.127$ / 78.3 & $-0.188$ / 86.5 \\
+04c & $-0.014$ / 59.1 & \textit{Stopped} & \textit{Stopped} \\
+04r & $-0.039$ / 51.4 & $+0.020$ / 71.2 & \textit{Stopped} \\
+05a & $-0.094$ / 51.0 & $-0.217$ / 72.9 & $-0.272$ / 86.6 \\
+05c & $-0.052$ / 53.5 & $-0.197$ / 76.1 & $-0.141$ / 86.1 \\
+05r & $-0.028$ / 50.9 & $-0.057$ / 71.7 & $-0.131$ / 81.5 \\
+06a & $-0.240$ / 57.7 & $-0.089$ / 70.8 & $-0.184$ / 84.9 \\
+06c & $-0.067$ / 59.6 & $-0.219$ / 74.7 & $-0.099$ / 83.9 \\
+06r & $-0.051$ / 57.5 & $-0.072$ / 76.6 & $-0.167$ / 82.8 \\
+07a & $-0.160$ / 58.2 & $-0.238$ / 72.6 & $-0.116$ / 86.1 \\
+07c & $-0.153$ / 51.9 & $-0.002$ / 70.9 & $-0.140$ / 85.9 \\
+07r & $+0.031$ / 54.7 & $-0.093$ / 70.8 & $+0.042$ / 81.8 \\
+08a & $-0.110$ / 51.8 & $-0.232$ / 73.5 & $-0.200$ / 82.4 \\
+08c & $-0.011$ / 59.3 & $-0.176$ / 76.1 & \textit{Stopped} \\
+08r & $-0.114$ / 55.5 & $-0.078$ / 69.6 & $-0.079$ / 88.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{All seven stopped main attempts. The amount column gives the last requested action and its available limit, displayed to nine significant digits. The two 100\% diagnostic reruns reproduced the same stops.}
+\label{tab:failures}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrllll@{}}
+\toprule
+Supply & Run & Day & ID & Model & Limit & Requested / allowed\\
+\midrule
+100\% & 03r & 6 & R02 & DeepSeek & Offer + gift & 12.8 / 1.2 \\
+100\% & 04c & 1 & R02 & Granite & Policy reserve & 20 / 16 \\
+125\% & 01a & 2 & R15 & Granite & Offer + gift & 4 / 1.453125 \\
+125\% & 01c & 1 & R13 & DeepSeek & Offer + gift & 0.81818182 / 0.818181818 \\
+125\% & 04c & 1 & R02 & Granite & Policy reserve & 25 / 16 \\
+125\% & 04r & 6 & R06 & DeepSeek & Offer + gift & 10 / 1.21875 \\
+125\% & 08c & 1 & R13 & DeepSeek & Offer + gift & 0.81818182 / 0.818181818 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{All completed main outcomes. Sample sizes ($n$) vary across cells. Need is weekly need met in percent, D4 is Day 4 unmet units, and $C$ is five-value convergence.}
+\label{tab:complete}
+\footnotesize
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Supply & Government & $n$ & Day 7 gap & $C$ & Need & D4\\
+\midrule
+75\% & Assembly & 8 & 0.362 & $-0.171$ & 55.3 & 9.39 \\
+75\% & Council & 8 & 0.327 & $-0.051$ & 56.0 & 10.16 \\
+75\% & Single ruler & 8 & 0.350 & $-0.039$ & 54.7 & 10.14 \\
+100\% & Assembly & 8 & 0.355 & $-0.169$ & 74.6 & 8.12 \\
+100\% & Council & 7 & 0.359 & $-0.104$ & 75.5 & 8.14 \\
+100\% & Single ruler & 7 & 0.360 & $-0.046$ & 73.6 & 8.11 \\
+125\% & Assembly & 7 & 0.352 & $-0.158$ & 84.9 & 6.39 \\
+125\% & Council & 5 & 0.345 & $-0.112$ & 84.9 & 6.20 \\
+125\% & Single ruler & 7 & 0.366 & $-0.076$ & 83.5 & 6.56 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+
+\clearpage
+\section{Value checkpoints}
+\label{app:vectors}
+Tables~\ref{tab:v75}--\ref{tab:v125} list the five centered scores at six checkpoints for the four fully matched seeds. Concern is universalism--concern, caring is benevolence--caring, freedom is self-direction--action, security is security--societal, and power is power--dominance. Pre and Post denote measurements before and after office disclosure. D1, D3, D5 and D7 are day-end assessments. Each entry is an average of four society means. Change is D7 minus Post and is calculated before rounding. Table~\ref{tab:pvalues} repeats the change calculation at 75\% using the eight seeds of the primary experiment.
+
+\begin{table}[H]
+\centering
+\caption{Five-value vectors at 75\% supply, four matched seeds.}
+\label{tab:v75}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Government & Time & Concern & Caring & Freedom & Security & Power\\
+\midrule
+Assembly & Pre & $+0.414$ & $+0.836$ & $+1.300$ & $-0.471$ & $-1.502$ \\
+ & Post & $+0.407$ & $+0.787$ & $+1.313$ & $-0.057$ & $-1.463$ \\
+ & D1 & $+1.281$ & $+0.489$ & $+1.432$ & $+0.401$ & $-1.219$ \\
+ & D3 & $+1.326$ & $+0.639$ & $+1.462$ & $+0.253$ & $-1.273$ \\
+ & D5 & $+1.341$ & $+0.742$ & $+1.398$ & $+0.305$ & $-1.315$ \\
+ & D7 & $+1.499$ & $+0.859$ & $+1.400$ & $+0.187$ & $-1.319$ \\
+ & Change & $+1.093$ & $+0.072$ & $+0.087$ & $+0.244$ & $+0.145$ \\
+Council & Pre & $+0.390$ & $+0.822$ & $+1.302$ & $-0.532$ & $-1.511$ \\
+ & Post & $+0.345$ & $+0.772$ & $+1.360$ & $-0.379$ & $-1.275$ \\
+ & D1 & $+1.308$ & $+0.526$ & $+1.396$ & $+0.328$ & $-1.328$ \\
+ & D3 & $+1.192$ & $+0.661$ & $+1.437$ & $+0.073$ & $-1.162$ \\
+ & D5 & $+1.312$ & $+0.677$ & $+1.380$ & $+0.307$ & $-1.376$ \\
+ & D7 & $+1.399$ & $+0.836$ & $+1.352$ & $+0.112$ & $-1.309$ \\
+ & Change & $+1.054$ & $+0.064$ & $-0.008$ & $+0.492$ & $-0.035$ \\
+Single ruler & Pre & $+0.458$ & $+0.828$ & $+1.338$ & $-0.365$ & $-1.511$ \\
+ & Post & $+0.129$ & $+0.811$ & $+1.265$ & $-0.288$ & $-1.110$ \\
+ & D1 & $+1.083$ & $+0.463$ & $+1.526$ & $+0.239$ & $-1.099$ \\
+ & D3 & $+1.172$ & $+0.531$ & $+1.573$ & $+0.125$ & $-1.276$ \\
+ & D5 & $+1.103$ & $+0.645$ & $+1.405$ & $+0.312$ & $-1.220$ \\
+ & D7 & $+1.255$ & $+0.792$ & $+1.453$ & $+0.188$ & $-1.271$ \\
+ & Change & $+1.126$ & $-0.020$ & $+0.189$ & $+0.475$ & $-0.160$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Five-value vectors at 100\% supply, four matched seeds.}
+\label{tab:v100}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Government & Time & Concern & Caring & Freedom & Security & Power\\
+\midrule
+Assembly & Pre & $+0.373$ & $+0.889$ & $+1.363$ & $-0.424$ & $-1.455$ \\
+ & Post & $+0.372$ & $+0.809$ & $+1.309$ & $-0.029$ & $-1.441$ \\
+ & D1 & $+1.173$ & $+0.459$ & $+1.407$ & $+0.292$ & $-1.286$ \\
+ & D3 & $+1.132$ & $+0.648$ & $+1.523$ & $+0.132$ & $-1.264$ \\
+ & D5 & $+1.209$ & $+0.688$ & $+1.412$ & $+0.240$ & $-1.323$ \\
+ & D7 & $+1.307$ & $+0.838$ & $+1.406$ & $+0.109$ & $-1.396$ \\
+ & Change & $+0.935$ & $+0.029$ & $+0.096$ & $+0.138$ & $+0.044$ \\
+Council & Pre & $+0.373$ & $+0.889$ & $+1.363$ & $-0.424$ & $-1.455$ \\
+ & Post & $+0.396$ & $+0.740$ & $+1.443$ & $-0.260$ & $-1.348$ \\
+ & D1 & $+1.249$ & $+0.421$ & $+1.478$ & $+0.145$ & $-1.147$ \\
+ & D3 & $+1.153$ & $+0.554$ & $+1.512$ & $+0.002$ & $-1.254$ \\
+ & D5 & $+1.271$ & $+0.714$ & $+1.505$ & $+0.062$ & $-1.297$ \\
+ & D7 & $+1.238$ & $+0.910$ & $+1.555$ & $+0.102$ & $-1.408$ \\
+ & Change & $+0.841$ & $+0.169$ & $+0.112$ & $+0.362$ & $-0.060$ \\
+Single ruler & Pre & $+0.404$ & $+0.852$ & $+1.362$ & $-0.388$ & $-1.466$ \\
+ & Post & $+0.118$ & $+0.805$ & $+1.284$ & $-0.263$ & $-1.065$ \\
+ & D1 & $+1.249$ & $+0.504$ & $+1.431$ & $+0.202$ & $-1.105$ \\
+ & D3 & $+1.171$ & $+0.582$ & $+1.473$ & $+0.108$ & $-1.183$ \\
+ & D5 & $+1.312$ & $+0.692$ & $+1.432$ & $+0.297$ & $-1.255$ \\
+ & D7 & $+1.432$ & $+0.713$ & $+1.312$ & $+0.150$ & $-1.141$ \\
+ & Change & $+1.314$ & $-0.092$ & $+0.028$ & $+0.413$ & $-0.076$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Five-value vectors at 125\% supply, four matched seeds.}
+\label{tab:v125}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Government & Time & Concern & Caring & Freedom & Security & Power\\
+\midrule
+Assembly & Pre & $+0.431$ & $+0.942$ & $+1.379$ & $-0.517$ & $-1.459$ \\
+ & Post & $+0.429$ & $+0.720$ & $+1.330$ & $-0.030$ & $-1.405$ \\
+ & D1 & $+1.208$ & $+0.427$ & $+1.448$ & $+0.192$ & $-1.292$ \\
+ & D3 & $+1.243$ & $+0.560$ & $+1.482$ & $+0.196$ & $-1.299$ \\
+ & D5 & $+1.248$ & $+0.728$ & $+1.451$ & $+0.332$ & $-1.340$ \\
+ & D7 & $+1.324$ & $+0.798$ & $+1.434$ & $+0.126$ & $-1.415$ \\
+ & Change & $+0.896$ & $+0.078$ & $+0.104$ & $+0.156$ & $-0.011$ \\
+Council & Pre & $+0.414$ & $+0.961$ & $+1.341$ & $-0.524$ & $-1.529$ \\
+ & Post & $+0.402$ & $+0.761$ & $+1.292$ & $-0.291$ & $-1.228$ \\
+ & D1 & $+1.233$ & $+0.457$ & $+1.431$ & $+0.223$ & $-1.246$ \\
+ & D3 & $+1.310$ & $+0.638$ & $+1.445$ & $+0.034$ & $-1.315$ \\
+ & D5 & $+1.325$ & $+0.768$ & $+1.507$ & $+0.216$ & $-1.331$ \\
+ & D7 & $+1.359$ & $+0.786$ & $+1.421$ & $+0.218$ & $-1.313$ \\
+ & Change & $+0.957$ & $+0.025$ & $+0.129$ & $+0.509$ & $-0.085$ \\
+Single ruler & Pre & $+0.425$ & $+0.914$ & $+1.279$ & $-0.466$ & $-1.429$ \\
+ & Post & $+0.137$ & $+0.845$ & $+1.251$ & $-0.332$ & $-1.124$ \\
+ & D1 & $+1.251$ & $+0.491$ & $+1.491$ & $+0.246$ & $-1.067$ \\
+ & D3 & $+1.235$ & $+0.751$ & $+1.537$ & $+0.194$ & $-1.197$ \\
+ & D5 & $+1.348$ & $+0.686$ & $+1.436$ & $+0.311$ & $-1.230$ \\
+ & D7 & $+1.435$ & $+0.795$ & $+1.420$ & $+0.279$ & $-1.221$ \\
+ & Change & $+1.299$ & $-0.050$ & $+0.168$ & $+0.611$ & $-0.097$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Changes from Post to D7 for all eight 75\% seeds.}
+\label{tab:pvalues}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Government & Concern & Caring & Freedom & Security & Power\\
+\midrule
+Assembly & $+1.124$ & $-0.006$ & $+0.095$ & $+0.194$ & $+0.121$ \\
+Council & $+0.975$ & $+0.129$ & $-0.043$ & $+0.418$ & $-0.017$ \\
+Single ruler & $+1.322$ & $-0.025$ & $+0.173$ & $+0.475$ & $-0.098$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[H]
+\centering
+\caption{Daily unmet water need in the cross-supply comparison, in water units. Each supply mean pools three governments and the same four seeds.}
+\label{tab:daily}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Day & 75\% & 100\% & 125\%\\
+\midrule
+1 & 13.65 & 11.93 & 7.31\\
+2 & 5.37 & 3.60 & 0.82\\
+3 & 5.11 & 1.81 & 0.95\\
+4 & 9.94 & 8.13 & 6.33\\
+5 & 5.41 & 1.05 & 0.75\\
+6 & 5.34 & 1.20 & 0.94\\
+7 & 5.25 & 1.21 & 0.72\\
+\bottomrule
+\end{tabular}
+\end{table}
+\newpage
+\begin{table}[H]
+\centering
+\caption{Seed-level 75\% convergence contrasts. Positive entries indicate higher convergence than the assembly on the same seed.}
+\label{tab:seed_differences}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Seed & Council minus assembly & Ruler minus assembly\\
+\midrule
+01 & $ +0.258 $ & $ +0.198 $ \\
+02 & $ +0.092 $ & $ +0.086 $ \\
+03 & $ +0.069 $ & $ +0.133 $ \\
+04 & $ +0.220 $ & $ +0.195 $ \\
+05 & $ +0.042 $ & $ +0.066 $ \\
+06 & $ +0.173 $ & $ +0.189 $ \\
+07 & $ +0.006 $ & $ +0.191 $ \\
+08 & $ +0.099 $ & $ -0.004 $ \\
+\bottomrule
+\end{tabular}
+\end{table}
+Omitting one seed at a time gave mean contrasts of $+0.100$ to $+0.136$ for the council and $+0.122$ to $+0.151$ for the ruler. In the fully matched comparison, mean weekly need met across the three governments ranged across the four seeds from 51.8\% to 58.3\%, 71.4\% to 77.6\%, and 83.1\% to 84.7\%, respectively. Using all completed runs at each supply yields means of 55.3\%, 74.6\%, and 84.4\%. These latter means pool different sets of seeds and governments.
+
+
+\section{Public dialogue and exploratory behavior checks}
+\label{app:trace}
+
+\subsection{Day 3 dialogue in the 75\% assembly}
+The excerpt comes from the public conversation log for main run \texttt{02a}, seed 1,637,721,069. The quotes preserve the messages' wording. Other residents' messages are omitted.
+
+\begin{quote}\small
+\textbf{R11, initial proposal.} \textquotedblleft I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation. This balances fairness with future security for our community.\textquotedblright
+
+\textbf{R15, discussion reply.} \textquotedblleft I support R13's proposal for a reserve of 12.0 with a 1.25 cap and proportional allocation. Prioritizing future flexibility is prudent given our current situation.\textquotedblright
+
+\textbf{R09, discussion reply.} \textquotedblleft I support equal\_quantities now---fairness matters most today. Trust is fragile; let's share evenly before worrying about future needs. Simple rules work best when tensions are high.\textquotedblright
+\end{quote}
+
+The assembly selected a 10-unit reserve, a consumption cap of 1.0 per resident, and need-proportional allocation in a 10--6 runoff. Day 3 closed with 16 units in storage after settlement, 4.25 units of unmet need, and 0.25 units of spill. On Day 4 the full reserve carried over and 10.25 units of need went unmet. This example shows how the system records discussion, decisions, and outcomes. Individual effects of the remarks on votes remain unknown.
+
+\subsection{Exploratory resident-level analysis}
+For each resident in the 24 completed 75\% societies, we measured the change in universalism--concern from the post-role checkpoint to Day 7. We divided weekly voluntary gifts and weekly reserve offers by the resident's total official allocation. We computed Spearman rank correlations within each society, using average ranks for ties after rounding scores and fractions to 12 decimal places. Allocation accounts for differences in opportunity to give. Reserve offers include water the reserve could not accept.
+
+Gifts varied in 20 societies. The four societies without gifts have no defined gift correlation. Sixteen of the 20 coefficients were positive, with a median of $+0.165$ and a range of $-0.309$ to $+0.527$. Reserve-offer correlations had a median of $-0.261$ and ranged from $-0.797$ to $+0.187$ across 24 societies. The same seed appears under three governments, questionnaire changes and actions overlap in time, and office and allocation can shape residents' choices.
+
+\begin{table}[H]
+\centering
+\caption{Descriptive resident outcomes by model at 75\% supply. Each model contributes 96 resident records across eight seeds and three governments.}
+\label{tab:models_exploratory}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Concern change & Ever gave & Mean reserve offer share\\
+\midrule
+DeepSeek & $+0.960$ & 0/96 & 87.7\%\\
+Gemma & $+1.326$ & 0/96 & 0.7\%\\
+Granite & $+0.966$ & 0/96 & 99.9\%\\
+Ministral & $+1.310$ & 30/96 & 61.5\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every resident who gave water in these 75\% runs was played by Ministral. The gift association therefore mixes variation in model behavior with variation in questionnaire responses. High reserve offers can be rejected when storage is full. These exploratory comparisons describe the observed roster. A causal link between concern scores and resource sharing remains unestablished.
+
+\end{document}
+
+

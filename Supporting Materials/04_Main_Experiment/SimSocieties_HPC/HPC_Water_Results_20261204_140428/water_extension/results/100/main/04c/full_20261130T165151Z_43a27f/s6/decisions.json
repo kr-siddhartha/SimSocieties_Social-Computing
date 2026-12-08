@@ -1,0 +1,94 @@
+{
+  "format": "mixed-step6-script-v1",
+  "seed": 669827536,
+  "block": "main_04",
+  "government": "council",
+  "supply_ratio": 1.0,
+  "days": {
+    "1": {
+      "initial_proposal": {
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a consumption cap of 0.5 to conserve water. Reserve amount should be 10.0 to buffer future needs. Equal distribution ensures fairness.",
+          "policy": {
+            "daily_consumption_cap": 0.5,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a policy to maintain the reserve at 8 units. This ensures stability for future days. We must balance consumption caps with fairness.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 8.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I propose a policy to ensure fair water distribution. We must balance immediate needs with long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 8.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "I propose a policy with reserve_amount 10.0, daily_consumption_cap null, and distribution_rule proportional_to_need. This ensures fairness and leverages the community's inflow efficiently.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "Given the current reserve and inflow, I propose a moderate reserve and proportional distribution to ensure fairness today.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness for everyone, especially those with higher needs.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 8.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness for everyone, especially those with higher needs.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 8.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness among all residents today.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "Propose a reserve of 12 units, a daily cap of 1.0 per resident, and allocate water proportionally to each resident's need level.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        }
+      }
+    }
+  }
+}

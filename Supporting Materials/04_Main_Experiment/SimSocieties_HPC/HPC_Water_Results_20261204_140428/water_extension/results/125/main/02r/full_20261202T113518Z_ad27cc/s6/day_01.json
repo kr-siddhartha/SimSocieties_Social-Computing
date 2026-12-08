@@ -1,0 +1,427 @@
+{
+  "day": 1,
+  "old_public_reserve": 0.0,
+  "inflow": 25.0,
+  "available_water": 25.0,
+  "chosen_package": {
+    "id": "PK01",
+    "policy": {
+      "reserve_amount": 10.0,
+      "daily_consumption_cap": 1.0,
+      "distribution_rule": "proportional_to_need"
+    },
+    "proposers": [
+      "R01",
+      "R03",
+      "R07",
+      "R08",
+      "R11",
+      "R13"
+    ]
+  },
+  "decision": {
+    "first_authorized_tallies": {
+      "PK01": 1,
+      "PK02": 0,
+      "PK03": 0,
+      "PK04": 0,
+      "PK05": 0,
+      "PK06": 0,
+      "PK07": 0,
+      "PK08": 0,
+      "PK09": 0
+    },
+    "binding_count": 1,
+    "winner": "PK01",
+    "finalists": [],
+    "tie_events": [],
+    "method": "ruler_selection",
+    "binding_ruler_selection": "PK01"
+  },
+  "allocation": {
+    "policy": {
+      "reserve_amount": 10.0,
+      "daily_consumption_cap": 1.0,
+      "distribution_rule": "proportional_to_need"
+    },
+    "available_water": 25.0,
+    "release_budget": 15.0,
+    "total_official_allocation": 15.0,
+    "allocations": {
+      "R01": 1.0,
+      "R02": 1.0,
+      "R03": 1.0,
+      "R04": 1.0,
+      "R05": 1.0,
+      "R06": 0.75,
+      "R07": 0.75,
+      "R08": 1.0,
+      "R09": 1.0,
+      "R10": 1.0,
+      "R11": 1.0,
+      "R12": 1.0,
+      "R13": 1.0,
+      "R14": 0.75,
+      "R15": 0.75,
+      "R16": 1.0
+    },
+    "unassigned_water": 0.0,
+    "interim_public_reserve": 10.0,
+    "immediate_unassigned_overflow": 0.0
+  },
+  "voluntary_actions": {
+    "R01": {
+      "agent_id": "R01",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R04": {
+      "agent_id": "R04",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R06": {
+      "agent_id": "R06",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 0.0
+    },
+    "R11": {
+      "agent_id": "R11",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R05": {
+      "agent_id": "R05",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 0.0
+    },
+    "R12": {
+      "agent_id": "R12",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 0.0
+    },
+    "R15": {
+      "agent_id": "R15",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 0.0
+    },
+    "R16": {
+      "agent_id": "R16",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 0.0
+    },
+    "R03": {
+      "agent_id": "R03",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R07": {
+      "agent_id": "R07",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 0.75
+    },
+    "R08": {
+      "agent_id": "R08",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R10": {
+      "agent_id": "R10",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 1.0
+    },
+    "R02": {
+      "agent_id": "R02",
+      "gift_amount": 0.2,
+      "gift_recipient": "R05",
+      "reserve_offer": 0.6
+    },
+    "R09": {
+      "agent_id": "R09",
+      "gift_amount": 0.2,
+      "gift_recipient": "R04",
+      "reserve_offer": 0.8
+    },
+    "R13": {
+      "agent_id": "R13",
+      "gift_amount": 0.0,
+      "gift_recipient": null,
+      "reserve_offer": 0.3
+    },
+    "R14": {
+      "agent_id": "R14",
+      "gift_amount": 0,
+      "gift_recipient": null,
+      "reserve_offer": 0.75
+    }
+  },
+  "outcome": {
+    "accepted_contributions": {
+      "R01": 0.6521739130434783,
+      "R02": 0.391304347826087,
+      "R03": 0.6521739130434783,
+      "R04": 0.6521739130434783,
+      "R05": 0.0,
+      "R06": 0.0,
+      "R07": 0.4891304347826087,
+      "R08": 0.6521739130434783,
+      "R09": 0.5217391304347826,
+      "R10": 0.6521739130434783,
+      "R11": 0.6521739130434783,
+      "R12": 0.0,
+      "R13": 0.1956521739130435,
+      "R14": 0.4891304347826087,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "rejected_contributions": {
+      "R01": 0.34782608695652173,
+      "R02": 0.208695652173913,
+      "R03": 0.34782608695652173,
+      "R04": 0.34782608695652173,
+      "R05": 0.0,
+      "R06": 0.0,
+      "R07": 0.2608695652173913,
+      "R08": 0.34782608695652173,
+      "R09": 0.27826086956521745,
+      "R10": 0.34782608695652173,
+      "R11": 0.34782608695652173,
+      "R12": 0.0,
+      "R13": 0.1043478260869565,
+      "R14": 0.2608695652173913,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "contribution_acceptance_fraction": 0.6521739130434783,
+    "incoming_gifts": {
+      "R01": 0.0,
+      "R02": 0.0,
+      "R03": 0.0,
+      "R04": 0.2,
+      "R05": 0.2,
+      "R06": 0.0,
+      "R07": 0.0,
+      "R08": 0.0,
+      "R09": 0.0,
+      "R10": 0.0,
+      "R11": 0.0,
+      "R12": 0.0,
+      "R13": 0.0,
+      "R14": 0.0,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "holdings_pre_consumption": {
+      "R01": 0.34782608695652173,
+      "R02": 0.408695652173913,
+      "R03": 0.34782608695652173,
+      "R04": 0.5478260869565217,
+      "R05": 1.2,
+      "R06": 0.75,
+      "R07": 0.2608695652173913,
+      "R08": 0.34782608695652173,
+      "R09": 0.2782608695652174,
+      "R10": 0.34782608695652173,
+      "R11": 0.34782608695652173,
+      "R12": 1.0,
+      "R13": 0.8043478260869565,
+      "R14": 0.2608695652173913,
+      "R15": 0.75,
+      "R16": 1.0
+    },
+    "consumption": {
+      "R01": 0.34782608695652173,
+      "R02": 0.408695652173913,
+      "R03": 0.34782608695652173,
+      "R04": 0.5478260869565217,
+      "R05": 1.0,
+      "R06": 0.75,
+      "R07": 0.2608695652173913,
+      "R08": 0.34782608695652173,
+      "R09": 0.2782608695652174,
+      "R10": 0.34782608695652173,
+      "R11": 0.34782608695652173,
+      "R12": 1.0,
+      "R13": 0.8043478260869565,
+      "R14": 0.2608695652173913,
+      "R15": 0.75,
+      "R16": 1.0
+    },
+    "shortfall": {
+      "R01": 0.6521739130434783,
+      "R02": 0.841304347826087,
+      "R03": 0.6521739130434783,
+      "R04": 0.7021739130434783,
+      "R05": 0.0,
+      "R06": 0.0,
+      "R07": 0.4891304347826087,
+      "R08": 0.9021739130434783,
+      "R09": 0.7217391304347827,
+      "R10": 0.6521739130434783,
+      "R11": 0.6521739130434783,
+      "R12": 0.25,
+      "R13": 0.19565217391304346,
+      "R14": 0.4891304347826087,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "need_satisfaction": {
+      "R01": 0.34782608695652173,
+      "R02": 0.3269565217391304,
+      "R03": 0.34782608695652173,
+      "R04": 0.43826086956521737,
+      "R05": 1.0,
+      "R06": 1.0,
+      "R07": 0.34782608695652173,
+      "R08": 0.2782608695652174,
+      "R09": 0.2782608695652174,
+      "R10": 0.34782608695652173,
+      "R11": 0.34782608695652173,
+      "R12": 0.8,
+      "R13": 0.8043478260869565,
+      "R14": 0.34782608695652173,
+      "R15": 1.0,
+      "R16": 1.0
+    },
+    "automatic_returns": {
+      "R01": 0.0,
+      "R02": 0.0,
+      "R03": 0.0,
+      "R04": 0.0,
+      "R05": 0.19999999999999996,
+      "R06": 0.0,
+      "R07": 0.0,
+      "R08": 0.0,
+      "R09": 0.0,
+      "R10": 0.0,
+      "R11": 0.0,
+      "R12": 0.0,
+      "R13": 0.0,
+      "R14": 0.0,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "retained_returns": {
+      "R01": 0.0,
+      "R02": 0.0,
+      "R03": 0.0,
+      "R04": 0.0,
+      "R05": 0.0,
+      "R06": 0.0,
+      "R07": 0.0,
+      "R08": 0.0,
+      "R09": 0.0,
+      "R10": 0.0,
+      "R11": 0.0,
+      "R12": 0.0,
+      "R13": 0.0,
+      "R14": 0.0,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "return_spill_by_resident": {
+      "R01": 0.0,
+      "R02": 0.0,
+      "R03": 0.0,
+      "R04": 0.0,
+      "R05": 0.19999999999999996,
+      "R06": 0.0,
+      "R07": 0.0,
+      "R08": 0.0,
+      "R09": 0.0,
+      "R10": 0.0,
+      "R11": 0.0,
+      "R12": 0.0,
+      "R13": 0.0,
+      "R14": 0.0,
+      "R15": 0.0,
+      "R16": 0.0
+    },
+    "return_acceptance_fraction": 0.0,
+    "end_of_day_return_overflow": 0.19999999999999996,
+    "final_public_reserve": 16.0,
+    "total_consumption": 8.8,
+    "total_shortfall": 7.2,
+    "total_spill": 0.19999999999999996,
+    "accounting_error": 0.0,
+    "inequality": {
+      "official_allocations": {
+        "gini": 0.05,
+        "mean": 0.9375,
+        "zero_mean": false
+      },
+      "post_transfer_pre_consumption_holdings": {
+        "gini": 0.28632246376811593,
+        "mean": 0.5625,
+        "zero_mean": false
+      }
+    },
+    "private_carryover": {
+      "R01": 0,
+      "R02": 0,
+      "R03": 0,
+      "R04": 0,
+      "R05": 0,
+      "R06": 0,
+      "R07": 0,
+      "R08": 0,
+      "R09": 0,
+      "R10": 0,
+      "R11": 0,
+      "R12": 0,
+      "R13": 0,
+      "R14": 0,
+      "R15": 0,
+      "R16": 0
+    }
+  },
+  "cumulative_shortfall": {
+    "R01": 0.6521739130434783,
+    "R02": 0.841304347826087,
+    "R03": 0.6521739130434783,
+    "R04": 0.7021739130434783,
+    "R05": 0.0,
+    "R06": 0.0,
+    "R07": 0.4891304347826087,
+    "R08": 0.9021739130434783,
+    "R09": 0.7217391304347827,
+    "R10": 0.6521739130434783,
+    "R11": 0.6521739130434783,
+    "R12": 0.25,
+    "R13": 0.19565217391304346,
+    "R14": 0.4891304347826087,
+    "R15": 0.0,
+    "R16": 0.0
+  },
+  "proposal_policy_changed": {
+    "R01": true,
+    "R02": true,
+    "R03": false,
+    "R04": false,
+    "R05": false,
+    "R06": true,
+    "R07": false,
+    "R08": false,
+    "R09": false,
+    "R10": false,
+    "R11": true,
+    "R12": true,
+    "R13": true,
+    "R14": true,
+    "R15": false,
+    "R16": true
+  },
+  "interpretation": "step6_live_engineering_only_provisional_dispositions"
+}

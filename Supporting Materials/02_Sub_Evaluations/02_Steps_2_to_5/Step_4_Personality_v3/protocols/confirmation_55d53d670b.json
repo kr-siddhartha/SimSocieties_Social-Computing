@@ -1,0 +1,99 @@
+{
+  "version": "step4-v3.0",
+  "created_utc": "2026-11-15T16:27:01.761427+00:00",
+  "source_hashes": {
+    "runner.py": "47b28044b33a22d886e15538fcc0093c80ed9c3d40509fed290592712bca49fd",
+    "battery.py": "69d93ec05a00ec8b5e1d79698ab64934425af21b75e27efd0348ba2374fc42e6",
+    "analysis.py": "ef6517350c02429dea60772911bd6f10379759d8b198e56940872d6ee9e83185",
+    "transport.py": "8766ddfe53d5c42f45051e5f578f39ac45a959c2965c3621e5bf138c5d77ffec",
+    "gpu.py": "b4e9f378ecdbb67f7063a76cb8cf9b704f9d57eee3398abb0a1be38608ab3d7b",
+    "config/analysis_plan.json": "c2c29d58b5c098d34b5dd923bac0f529842babb1dee289e59483996e8291a2d2",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f",
+    "config/provenance.json": "1a22e180ea978350ee70138a05179ae4a666f45efe1e567e6d2e1bfb0211ddb4",
+    "config/settings.json": "cbfeed90bb2bcc7d9c964012d5b47247b861065da6c6ec529e200595cd1186fc"
+  },
+  "source_evidence": {
+    "bridge": {
+      "path": "C:\\Users\\Anvay 4\\iCloudDrive\\Desktop\\Social Computing\\SimSocieties_New_Version\\Step_4_Personality_v3\\results\\bridge_20261114T173406Z_c031df",
+      "manifest_sha256": "6f79be657a6886e21fb65e27133e3818c19a158b8bb12271644d6ebfa867c158"
+    },
+    "diagnostic": {
+      "path": "C:\\Users\\Anvay 4\\iCloudDrive\\Desktop\\Social Computing\\SimSocieties_New_Version\\Step_4_Personality_v3\\results\\diagnostic_20261114T174929Z_1b171b",
+      "manifest_sha256": "88b445d91ee630ecb4a8047b41f02a603839b99b2f6fb5180cf06da08493d50f"
+    },
+    "reference": {
+      "path": "C:\\Users\\Anvay 4\\iCloudDrive\\Desktop\\Social Computing\\SimSocieties_New_Version\\Step_4_Personality_v3\\results\\reference_20261114T181110Z_a204c4",
+      "manifest_sha256": "d027eb1fc68c10a0d8f19a5de7d0a293047bee9af3fcacfc4e0ad8f2d5fa151f"
+    }
+  },
+  "models": [
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "families": [
+        "qwen35",
+        "qwen3_5"
+      ]
+    }
+  ],
+  "digests": {
+    "qwen35_9b": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+  },
+  "settings": {
+    "version": "step4-v3.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "require_gpu": true,
+    "base_seed": 2026111503,
+    "bootstrap_samples": 2000,
+    "repair_attempts": 1
+  },
+  "ollama_version": "0.40.13",
+  "selections": {
+    "qwen35_9b": "original"
+  },
+  "selection_reasons": {
+    "llama31_8b": "Neither screen nor isolated-trait diagnostics established reliable separation",
+    "qwen35_9b": "Most promising overall pattern in script 04; deserves fresh confirmation",
+    "phi4_mini": "Weak separation persists, including when traits are tested alone"
+  },
+  "practical_criterion_note": "Exploratory directional evidence only; no practical minimum or validated pass threshold.",
+  "confirmation_cases_sha256": "44dc85d3da2843f6399736706308ff911a462947265e139b19dab50edc5eaec5",
+  "plan_hashes": {
+    "qwen35_9b": "b396b9b4d7f4c74fcc6bc0a94315917b13f4e76908a1b7960d8e54cf2da27996"
+  },
+  "expected": {
+    "qwen35_9b": 9288
+  },
+  "analysis_plan": {
+    "version": "step4-v3.0",
+    "scope": "Authored prompt-configuration manipulation pilot; no human personality validation.",
+    "primary": "Water time contrasts separately at high/low approval; water approval tracking contrasts separately at long/short time preference, in each confirmation frame.",
+    "direction_reference": 0,
+    "universal_pass_cutoff": null,
+    "practical_effect_margin": null,
+    "quality_error_allowance": null,
+    "selection": "Manual review and written reasons, one configuration per target model; no automatic best score selection.",
+    "stopping_rule": "One development sequence and at most one confirmation per target model on this holdout. Preserve all unsuccessful outcomes. Replacement requires new technical and measurement evidence.",
+    "statistics": "Approximate pointwise hierarchical bootstrap over case and sampling repetition, equal case weights. Related cases and small samples limit inference. No simultaneous confidence, equivalence or independence claim.",
+    "required_reporting": [
+      "All first-reply failures and factual/control errors, with repaired sensitivity separate.",
+      "Both cue directions relative to no-cue, tracking by profile, opposition flags.",
+      "Time-only and approval-only versus combined conditions during diagnostic development.",
+      "Prompt comparisons on matched common cases, alternate neutral role wording, option order and public/private breakdowns.",
+      "Model-specific prompt selection confounds pure model comparisons; compare configurations and disclose instructions."
+    ],
+    "sample_size": "Resource-conscious defaults, not a power guarantee or literature-derived repetition count. Broader confirmation cases and three repetitions; precision must be reviewed.",
+    "holdout": "Fresh authored v3 confirmation content, used once per target model. Existing v1/v2 evidence remains unchanged."
+  },
+  "scope": "Model-plus-prompt configurations. No automatic validated personality, independence or practical-size claim.",
+  "seal": "ace7a4811f691698b573fcb2c29fc0608cb3f073a73d2934d05d7c6aec05ada5"
+}

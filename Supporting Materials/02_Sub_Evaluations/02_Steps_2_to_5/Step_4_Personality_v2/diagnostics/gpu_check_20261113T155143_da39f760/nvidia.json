@@ -1,0 +1,19 @@
+{
+  "command": [
+    "nvidia-smi",
+    "--query-gpu=name,uuid,driver_version,memory.used,memory.total,utilization.gpu",
+    "--format=csv,noheader,nounits"
+  ],
+  "stdout": "NVIDIA GeForce RTX 5070, GPU-b73cedf7-55d4-bc03-27a0-5fa8f6df2374, 617.42, 16, 12227, 0\n",
+  "stderr": "",
+  "gpus": [
+    {
+      "name": "NVIDIA GeForce RTX 5070",
+      "uuid": "GPU-b73cedf7-55d4-bc03-27a0-5fa8f6df2374",
+      "driver_version": "617.42",
+      "memory_used_MiB": "16",
+      "memory_total_MiB": "12227",
+      "utilization_percent": "0"
+    }
+  ]
+}

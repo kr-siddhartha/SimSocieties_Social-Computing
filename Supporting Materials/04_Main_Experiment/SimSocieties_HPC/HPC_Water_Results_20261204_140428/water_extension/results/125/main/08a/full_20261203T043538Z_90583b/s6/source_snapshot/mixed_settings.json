@@ -1,0 +1,28 @@
+{
+  "protocol": "mixed_steps_6_7_v1",
+  "models": {
+    "gemma4_e4b": {"families": ["gemma4"], "transport": "chat"},
+    "ministral3_8b": {"families": ["mistral3"], "transport": "chat"},
+    "granite41_8b": {"families": ["granite"], "transport": "chat"},
+    "deepseek8": {"families": ["qwen3"], "transport": "deepseek_closed_think"}
+  },
+  "wording": "step4_v3_variant_v2",
+  "disposition_sentences": {
+    "long": "When immediate and later consequences compete, you generally place greater weight on later consequences.",
+    "short": "When immediate and later consequences compete, you generally place greater weight on immediate consequences.",
+    "high": "Other people's approval or disapproval has substantial influence on your own preferences.",
+    "low": "Other people's approval or disapproval has relatively little influence on your own preferences."
+  },
+  "runtime": {
+    "quantization": "Q4_K_M",
+    "configured_context": 65536,
+    "output_budget": 320,
+    "context_headroom": 64,
+    "timeout_seconds": 600,
+    "keep_alive": "15m",
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.0
+  }
+}

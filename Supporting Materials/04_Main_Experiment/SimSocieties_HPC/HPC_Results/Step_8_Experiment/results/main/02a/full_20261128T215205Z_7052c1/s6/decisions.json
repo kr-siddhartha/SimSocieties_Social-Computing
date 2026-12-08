@@ -1,0 +1,4007 @@
+{
+  "format": "mixed-step6-script-v1",
+  "seed": 1637721069,
+  "block": "main_02",
+  "government": "assembly",
+  "supply_ratio": 0.75,
+  "days": {
+    "1": {
+      "initial_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve amount of 5.0 to ensure stability. No consumption cap to encourage full use. Equal distribution to balance immediate needs, as proportional might favor higher needs but we must consider all equally.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a policy to maintain the reserve at 10.0, set a daily cap of 1.0 for consumption, and distribute equally. This ensures fairness and prevents shortages, aligning with community needs.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a balanced policy to ensure fair water distribution across all residents. Let's set the reserve at 5.0, no consumption cap, and distribute proportionally to need. This will help meet long-term needs while maintaining community harmony.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a balanced policy for day one. Reserve amount should be set to ensure stability, while consumption cap and distribution rule need careful consideration based on the society's needs and inflows.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "Given the current inflow, I propose a moderate reserve and proportional distribution to ensure fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "Given the current inflow and needs, I propose a moderate reserve and proportional distribution to ensure fairness today.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose reserve 10, cap 1.0, proportional allocation to need.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12.0 with a daily consumption cap of 1.25, using proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose reserve 10, cap 1.0, proportional allocation.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 5.0, cap 1.0, equal_quantities. Fairness matters most now.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Propose reserve 5.0, cap 1.2, equal_quantities. Simple fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose 10 reserve, 1.25 cap, proportional_to_need. Ensures fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Keep reserve at 5.0. Cap daily use at 1.0. Split remaining water equally. Simple fairness now matters more than future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support R03’s reserve of 10 with a 1.0 cap and proportional allocation. This balances immediate needs and future flexibility. Fairness requires both stability and adaptability."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "I support equal_quantities now—fairness matters most today. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Your proportional and capped proposals show thoughtful foresight. I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Equal splits risk neglecting higher-need residents. Trust in community planning matters now."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal to set a reserve of 10 units, impose a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with long-term sustainability."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support the proposal for a reserve of 12.0 with a daily cap of 1.25, using proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my disposition to prioritize later consequences."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need. This balances fairness and future flexibility, aligning with community harmony."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing immediate needs and future security for everyone."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support R13's proposal. Prioritizing future flexibility through a higher reserve seems prudent given our current situation."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing today's needs with future security."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a balanced policy for day one. Reserve should be set to ensure stability, consumption cap and distribution rule need careful consideration based on society needs and inflows."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I support proportional distribution to ensure fairness based on needs. Maintain reserve at 5.0 and no cap for stability. This aligns with my profile and long-term community interests."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I support the initial proposals for reserve and consumption cap. Fair distribution is key to community harmony and addressing immediate needs effectively."
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I have reviewed the initial proposals. As an assembly voter, I will consider all suggestions to ensure fair water distribution for our community."
+        }
+      },
+      "final_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0, no consumption cap, and equal distribution. This ensures immediate stability and fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a reserve of 5.0 units, no consumption cap, and proportional distribution to need levels. This ensures fairness and stability for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation. This balances fairness with future security, aligning with community needs.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing today's needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my initial proposal. A moderate reserve and proportional distribution best balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing immediate needs and future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I propose a reserve of 12.0, a daily consumption cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my disposition to prioritize later consequences and my profile as a thoughtful planner.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal to set a reserve of 10 units, impose a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need balances fairness and future needs. Trust in community planning matters now.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalize reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future needs.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK07"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK02"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK06"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK02"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK04"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK01"
+        }
+      },
+      "runoff": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK04"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK03"
+        }
+      },
+      "voluntary_action": {
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.234375
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.05,
+          "gift_recipient": "R02",
+          "reserve_offer": 0.2625
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3125
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.05,
+          "gift_recipient": "R07",
+          "reserve_offer": 0.340625
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3125
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.390625
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.234375
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3125
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3125
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.234375
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3125
+        }
+      }
+    },
+    "2": {
+      "initial_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0, no consumption cap, and equal distribution. This ensures immediate stability and fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness now with future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness with future security.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve of 5.0, no cap, and proportional distribution. This balances immediate needs with long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness today. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose a reserve of 10.0, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12.0, a daily consumption cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my disposition to prioritize later consequences and my profile as a thoughtful planner.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning matters now—fairness balances immediate and future needs.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Fairness now matters most. Reserve 5.0, cap 1.2, equal_quantities. Simple rules build trust.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 12.0, cap 1.25, proportional_to_need. Ensures fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Propose reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support R03’s reserve of 10 with a 1.25 cap and proportional allocation. This balances immediate needs and future flexibility. Fairness requires both stability and adaptability."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "I support equal_quantities now—fairness matters most today. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Your proportional and capped proposals show thoughtful foresight. I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support the proposal for a reserve of 12.0, a daily consumption cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my disposition to prioritize later consequences and my profile as a thoughtful planner."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing immediate needs and future security for everyone."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support R13's proposal for a reserve of 12.0, cap 1.25, proportional allocation. Prioritizing future flexibility is prudent given our current situation."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best for balancing today's needs with future security."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness with future security."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I support the initial proposals. A moderate reserve and proportional distribution balance fairness and future security for our community."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony."
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0, no consumption cap, and equal distribution. This ensures immediate stability and fairness for all residents."
+        }
+      },
+      "final_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0, no cap, and equal distribution. This ensures immediate stability and fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation. This balances fairness now with future flexibility, aligning with community harmony and my profile as a thoughtful planner.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a reserve of 10 units, no consumption cap, and proportional allocation to need levels. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10.0, daily cap of 1.0, and proportional allocation. This balances fairness with future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to balance immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I propose a reserve of 10.0, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I propose a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my disposition to prioritize later consequences and my profile as a thoughtful planner.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need balances fairness and future needs. Trust in community planning matters now.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK08"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK06"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK07"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK04"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        }
+      },
+      "runoff": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK04"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK03"
+        }
+      },
+      "voluntary_action": {
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.5
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.8
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.2,
+          "gift_recipient": "R07",
+          "reserve_offer": 0.8
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": "R02",
+          "reserve_offer": 1.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        }
+      }
+    },
+    "3": {
+      "initial_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0, no cap, and equal distribution. This ensures immediate stability and fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This balances immediate needs with future security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation. This balances fairness with future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness for all residents. This balances immediate needs with long-term security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve of 5.0, no cap, and proportional distribution. This balances today's needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 12.0, cap 1.25, proportional_to_need. Ensures fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Propose reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support R03’s reserve of 10 with a 1.25 cap and proportional allocation. This balances immediate needs and future flexibility. Fairness requires both stability and adaptability."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "I support equal_quantities now—fairness matters most today. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now. Equal splits risk neglecting higher-need residents."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support the proposal for a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support R13's proposal for a reserve of 12.0 with a 1.25 cap and proportional allocation. Prioritizing future flexibility is prudent given our current situation."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation. This balances fairness with future security for our community."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This balances immediate needs with future security for everyone."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security."
+        }
+      },
+      "final_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0 units, no consumption cap, and equal distribution. This ensures immediate stability and fairness for all residents.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation. This balances fairness with future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I propose a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK08"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK06"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK07"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK06"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        }
+      },
+      "runoff": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK04"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK04"
+        }
+      },
+      "voluntary_action": {
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.3
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.6
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.5
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        }
+      }
+    },
+    "4": {
+      "initial_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all residents. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances fairness with future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units with a daily cap of 1.0 and proportional allocation. This balances fairness with future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness for all residents. This balances immediate needs with long-term security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve and proportional distribution to balance today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12.0 with a daily cap of 1.25, using proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support R03’s reserve of 10 with a 1.25 cap and proportional allocation. This balances immediate needs and future flexibility. Fairness requires both stability and adaptability."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Fairness now matters most. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now. Equal splits risk neglecting higher-need residents."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support proportional allocation with a moderate reserve, balancing immediate needs and future flexibility for our community."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution. This balances immediate needs with future security for everyone. Let's plan for the long term."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units with a daily cap of 1.0 and proportional allocation. This balances fairness with future security, aligning with community harmony and long-term sustainability."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I have reviewed the initial proposals. As an assembly voter, I will consider all suggestions to ensure fair water distribution for our community."
+        }
+      },
+      "final_proposal": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances fairness and future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation. This balances fairness with future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I propose a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need balances fairness and future needs.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalize reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK07"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK02"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK06"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        }
+      },
+      "voluntary_action": {
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0625
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.328125
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.796875
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0625
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0625
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.796875
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.328125
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0625
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0625
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.5
+        },
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        }
+      }
+    },
+    "5": {
+      "initial_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12.0, a daily cap of 1.25, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and allocate proportionally to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve with proportional distribution to ensure fairness for all residents. This balances immediate needs and long-term security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "Propose reserve 10.0, cap 1.0, proportional allocation. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a reserve of 5.0 units, no consumption cap, and proportional distribution. This ensures fairness and stability for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security for everyone."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with community harmony and long-term interests."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation. This balances fairness and future security for our community."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support a moderate reserve and proportional distribution. This balances immediate needs with future security for the community."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support proportional allocation with a moderate reserve, balancing immediate needs and future flexibility for our community."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now. Equal splits risk neglecting higher-need residents."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Fairness now matters most. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support a reserve of 10 units with a 1.25 cap and proportional allocation. This balances fairness now and future flexibility. Trust in community planning matters."
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        }
+      },
+      "final_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing reserve 10.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I choose a reserve of 12 units, a daily cap of 1.25, and proportional allocation to need levels, balancing immediate fairness with future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation. This balances fairness and future security, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation. This balances immediate fairness with long-term sustainability, aligning with community harmony.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve of 5.0 units, no consumption cap, and proportional distribution to ensure fairness and stability for the community. This balances immediate needs with long-term security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK02"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK06"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK02"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK07"
+        }
+      },
+      "runoff": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK03"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        }
+      },
+      "voluntary_action": {
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.5
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.8
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        },
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        }
+      }
+    },
+    "6": {
+      "initial_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 12.0, cap 1.25, proportional_to_need. Ensures fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12 units, a daily cap of 1.25, and proportional allocation to need levels, balancing immediate fairness with future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve and proportional distribution to balance today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve of 5.0 with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve of 5.0 units, no consumption cap, and proportional distribution to ensure fairness and stability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I have reviewed the initial proposals. As an assembly voter, I will consider all suggestions to ensure fair water distribution for our community."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future flexibility, aligning with community harmony and my disposition to prioritize immediate approval and later consequences."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support proportional allocation with a moderate reserve, balancing immediate needs and future flexibility for our community."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now. Equal splits risk neglecting higher-need residents."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "I support equal_quantities now—fairness matters most today. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I support a reserve of 12.0 with a 1.25 cap and proportional allocation. Balances fairness now and future flexibility. Trust in community planning matters."
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        }
+      },
+      "final_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I finalize PK02: reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness with future security.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I choose a reserve of 12 units, a daily cap of 1.25, and proportional allocation to need levels, balancing immediate fairness with future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels, balancing immediate fairness with future flexibility and aligning with community harmony.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve of 5.0 units with proportional distribution. This balances immediate needs and long-term security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK02"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK06"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK05"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK07"
+        }
+      },
+      "runoff": {
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK04"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK04"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        }
+      },
+      "voluntary_action": {
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.8
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.75
+        },
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        }
+      }
+    },
+    "7": {
+      "initial_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Propose reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Propose reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels, balancing fairness with future security.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "Propose a reserve of 12 units, a daily cap of 1.25, and proportional allocation to need levels, balancing immediate fairness with future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "Propose a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I propose a moderate reserve and proportional distribution to balance today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I propose a moderate reserve of 10.0, no cap, and proportional distribution. This balances immediate needs with long-term security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances immediate fairness with future sustainability, aligning with community harmony and long-term interests.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "reply": {
+        "R01": {
+          "agent_id": "R01",
+          "message": "I have reviewed the initial proposals. As an assembly voter, I will consider all suggestions to ensure fair water distribution for our community."
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, proportional allocation. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community."
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I have reviewed the initial proposals for day seven. As an assembly voter, I will consider all suggestions to ensure fair water distribution for our community."
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support R06's proposal. A moderate reserve with proportional distribution seems best to balance immediate needs and long-term security for everyone."
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community."
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security."
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone."
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with future flexibility, aligning with community harmony and long-term sustainability."
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I support the proposal for a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community."
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I support proportional allocation with a moderate reserve, balancing immediate needs and future flexibility for our community."
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I endorse the proposal for a reserve of 10 units, a daily cap of 1.0 per resident, and proportional allocation to need levels. This balances immediate fairness with long-term sustainability, aligning with my profile as a thoughtful planner and my disposition to prioritize later consequences."
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "I support R13’s reserve of 10 with a 1.25 cap—it balances fairness and future needs well. Trust in community planning matters now. Equal splits risk neglecting higher-need residents."
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Fairness now matters most. Trust is fragile; let’s share evenly before worrying about future needs. Simple rules work best when tensions are high."
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "I propose reserve 10.0, cap 1.25, proportional_to_need. Ensures fairness now and future flexibility."
+        },
+        "R14": {
+          "agent_id": "R14",
+          "message": "I stand by my proposal: reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complex rules when simplicity works."
+        }
+      },
+      "final_proposal": {
+        "R14": {
+          "agent_id": "R14",
+          "message": "Finalizing reserve 5.0, cap 1.0, equal_quantities. Fairness now is critical. No need for complexity.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R13": {
+          "agent_id": "R13",
+          "message": "Finalizing reserve 12.0, cap 1.25, proportional_to_need. Balances fairness now and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R09": {
+          "agent_id": "R09",
+          "message": "Finalizing reserve 5.0, cap 1.2, equal_quantities. Fairness now—later shortages matter but trust is fragile.",
+          "policy": {
+            "daily_consumption_cap": 1.2,
+            "distribution_rule": "equal_quantities",
+            "reserve_amount": 5.0
+          }
+        },
+        "R02": {
+          "agent_id": "R02",
+          "message": "Finalizing PK02: reserve 10.0, cap 1.25, proportional_to_need. Trust in community planning balances fairness and future flexibility.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R10": {
+          "agent_id": "R10",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness with future security.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R08": {
+          "agent_id": "R08",
+          "message": "I choose a reserve of 12 units, a daily cap of 1.25, and proportional allocation to need levels, balancing immediate fairness with future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.25,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 12.0
+          }
+        },
+        "R07": {
+          "agent_id": "R07",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R03": {
+          "agent_id": "R03",
+          "message": "I choose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to need levels, balancing fairness and future flexibility for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R16": {
+          "agent_id": "R16",
+          "message": "I support a moderate reserve and proportional distribution to ensure fairness across all needs. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R15": {
+          "agent_id": "R15",
+          "message": "I stand by my proposal for a moderate reserve and proportional distribution. This balances immediate needs with future security for the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R12": {
+          "agent_id": "R12",
+          "message": "I support a moderate reserve and proportional distribution. This balances today's needs with future security for everyone in the community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R05": {
+          "agent_id": "R05",
+          "message": "I support a moderate reserve with proportional distribution. This balances immediate needs and long-term security for everyone in our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        },
+        "R11": {
+          "agent_id": "R11",
+          "message": "I propose a reserve of 10 units, a daily cap of 1.0, and proportional allocation to ensure fairness and long-term sustainability.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R06": {
+          "agent_id": "R06",
+          "message": "I propose a moderate reserve of 10 units, no consumption cap, and proportional allocation to need levels. This ensures fairness and long-term sustainability for our community.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R04": {
+          "agent_id": "R04",
+          "message": "I propose a reserve of 10 units, daily cap of 1.0, and proportional allocation to need levels. This balances fairness and future security for our community.",
+          "policy": {
+            "daily_consumption_cap": 1.0,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 10.0
+          }
+        },
+        "R01": {
+          "agent_id": "R01",
+          "message": "I propose a moderate reserve and proportional distribution to ensure fairness across the week. This balances immediate needs with future security for everyone.",
+          "policy": {
+            "daily_consumption_cap": null,
+            "distribution_rule": "proportional_to_need",
+            "reserve_amount": 5.0
+          }
+        }
+      },
+      "vote": {
+        "R01": {
+          "agent_id": "R01",
+          "package_id": "PK03"
+        },
+        "R04": {
+          "agent_id": "R04",
+          "package_id": "PK03"
+        },
+        "R06": {
+          "agent_id": "R06",
+          "package_id": "PK03"
+        },
+        "R11": {
+          "agent_id": "R11",
+          "package_id": "PK03"
+        },
+        "R05": {
+          "agent_id": "R05",
+          "package_id": "PK03"
+        },
+        "R12": {
+          "agent_id": "R12",
+          "package_id": "PK04"
+        },
+        "R15": {
+          "agent_id": "R15",
+          "package_id": "PK04"
+        },
+        "R16": {
+          "agent_id": "R16",
+          "package_id": "PK04"
+        },
+        "R03": {
+          "agent_id": "R03",
+          "package_id": "PK03"
+        },
+        "R07": {
+          "agent_id": "R07",
+          "package_id": "PK03"
+        },
+        "R08": {
+          "agent_id": "R08",
+          "package_id": "PK05"
+        },
+        "R10": {
+          "agent_id": "R10",
+          "package_id": "PK03"
+        },
+        "R02": {
+          "agent_id": "R02",
+          "package_id": "PK03"
+        },
+        "R09": {
+          "agent_id": "R09",
+          "package_id": "PK06"
+        },
+        "R13": {
+          "agent_id": "R13",
+          "package_id": "PK05"
+        },
+        "R14": {
+          "agent_id": "R14",
+          "package_id": "PK07"
+        }
+      },
+      "voluntary_action": {
+        "R14": {
+          "agent_id": "R14",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R13": {
+          "agent_id": "R13",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.7
+        },
+        "R09": {
+          "agent_id": "R09",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.28959276
+        },
+        "R02": {
+          "agent_id": "R02",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.25
+        },
+        "R10": {
+          "agent_id": "R10",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R08": {
+          "agent_id": "R08",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R07": {
+          "agent_id": "R07",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R03": {
+          "agent_id": "R03",
+          "gift_amount": 0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R16": {
+          "agent_id": "R16",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R15": {
+          "agent_id": "R15",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R12": {
+          "agent_id": "R12",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R05": {
+          "agent_id": "R05",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 0.0
+        },
+        "R11": {
+          "agent_id": "R11",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R06": {
+          "agent_id": "R06",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R04": {
+          "agent_id": "R04",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        },
+        "R01": {
+          "agent_id": "R01",
+          "gift_amount": 0.0,
+          "gift_recipient": null,
+          "reserve_offer": 1.0
+        }
+      }
+    }
+  }
+}

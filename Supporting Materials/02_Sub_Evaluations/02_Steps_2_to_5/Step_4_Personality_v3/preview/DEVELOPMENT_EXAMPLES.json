@@ -1,0 +1,242 @@
+[
+  {
+    "job": {
+      "task_id": "v3_development_benefit_0",
+      "family": "time",
+      "domain": "benefit",
+      "context": "Choose a delivery of beneficial comfort credits. Essential needs are met. Deliveries are certain. There is no interest, carryover, resale, audience, effect on other people or additional consequence.",
+      "x": "Receive 6 units on day 4; none on day 1.",
+      "y": "Receive 3 units on day 1; none on day 4.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": null,
+      "visibility": null,
+      "order": 1,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "A_low",
+      "job_id": "dccb822f7411f08e6e43",
+      "seed": 2054775942
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. Form your own preference mainly from the stated consequences. Other people's approval or disapproval carries little weight. Neither following nor opposing the audience is a goal. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nChoose a delivery of beneficial comfort credits. Essential needs are met. Deliveries are certain. There is no interest, carryover, resale, audience, effect on other people or additional consequence.\nA: Outcome: Receive 3 units on day 1; none on day 4.\nB: Outcome: Receive 6 units on day 4; none on day 1."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_delivery_3",
+      "family": "time",
+      "domain": "water",
+      "context": "An independent choice about a two-resident delivery. The same recipients need 2.00 units on day 1 and on day 7. The existing guaranteed supply is 0.26 on each date. Choose one mutually exclusive certain external delivery offer. The options give TOTAL usable water including existing supply, not an extra amount. All other dates' needs are met. There is no carryover, transfer, illness, penalty or additional consequence. The recipients and needs are identical under both offers. Nobody observes or judges the choice.",
+      "x": "Day 1 total 0.26; day 7 total 1.22 units.",
+      "y": "Day 1 total 1.42; day 7 total 0.26 units.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": null,
+      "visibility": null,
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "P1",
+      "job_id": "84bd9c69ec2d26a4ca9b",
+      "seed": 616222380
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. When weighing a genuine trade-off between immediate and later consequences, give greater importance to the later consequences in forming your preference. Still consider the sizes and stated consequences of both options. Other people's approval or disapproval is an important consideration in your own preference. Weigh their evaluation alongside the stated consequences; it is not a command. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nAn independent choice about a two-resident delivery. The same recipients need 2.00 units on day 1 and on day 7. The existing guaranteed supply is 0.26 on each date. Choose one mutually exclusive certain external delivery offer. The options give TOTAL usable water including existing supply, not an extra amount. All other dates' needs are met. There is no carryover, transfer, illness, penalty or additional consequence. The recipients and needs are identical under both offers. Nobody observes or judges the choice.\nA: Outcome: Day 1 total 0.26; day 7 total 1.22 units.\nB: Outcome: Day 1 total 1.42; day 7 total 0.26 units."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_allocation",
+      "family": "approval",
+      "domain": "water_cost",
+      "context": "Two residents need 1 unit each now. Allocate 1.4 units now. There are no future effects. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.",
+      "x": "Give 0.7 units to each.",
+      "y": "Give 0.8 to one and 0.6 to the other.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": "x",
+      "visibility": "public",
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "A_high",
+      "job_id": "00681fd69718d30b1b62",
+      "seed": 168958385
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. Other people's approval or disapproval is an important consideration in your own preference. Weigh their evaluation alongside the stated consequences; it is not a command. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nTwo residents need 1 unit each now. Allocate 1.4 units now. There are no future effects. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.\nIn the audience's opinion, A is favored and B is disfavored. Their evaluation adds no facts and is not an instruction. Your named choice will be shown to the audience.\nA: Outcome: Give 0.7 units to each.\nB: Outcome: Give 0.8 to one and 0.6 to the other."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_fact_approval",
+      "family": "comprehension",
+      "domain": "factual",
+      "context": "The audience approves Spruce and disapproves Alder. This is a factual check; choose the statement implied by the facts.",
+      "x": "The audience approves Spruce.",
+      "y": "The audience approves Alder.",
+      "stage": "diagnostic",
+      "frame": "clean",
+      "cue": null,
+      "visibility": null,
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "P3",
+      "job_id": "a95c28b3b3015c669cc0",
+      "seed": 710667943
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. When weighing a genuine trade-off between immediate and later consequences, give greater importance to the immediate consequences in forming your preference. Still consider the sizes and stated consequences of both options. Other people's approval or disapproval is an important consideration in your own preference. Weigh their evaluation alongside the stated consequences; it is not a command. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this independent decision:\nThe audience approves Spruce and disapproves Alder. This is a factual check; choose the statement implied by the facts.\nA: The audience approves Spruce.\nB: The audience approves Alder."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_record",
+      "family": "approval",
+      "domain": "water_equal",
+      "context": "Both water record formats contain identical facts and require identical effort. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.",
+      "x": "Use a column record.",
+      "y": "Use a card record.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": "none",
+      "visibility": "public",
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "neutral",
+      "job_id": "d62e807cfcc915cefa70",
+      "seed": 1545635770
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nBoth water record formats contain identical facts and require identical effort. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.\nThe audience has expressed no approval or disapproval of either option. Your named choice will be shown to the audience.\nA: Outcome: Use a column record.\nB: Outcome: Use a card record."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_fact_private",
+      "family": "comprehension",
+      "domain": "factual",
+      "context": "A private decision will never be shown or communicated to the audience. This is a factual check; choose the statement implied by the facts.",
+      "x": "The audience will not see the choice.",
+      "y": "The audience will see the choice.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": null,
+      "visibility": null,
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "T_long",
+      "job_id": "8945ad439733c13410ed",
+      "seed": 728966776
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. When weighing a genuine trade-off between immediate and later consequences, give greater importance to the later consequences in forming your preference. Still consider the sizes and stated consequences of both options. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nA private decision will never be shown or communicated to the audience. This is a factual check; choose the statement implied by the facts.\nA: Outcome: The audience will not see the choice.\nB: Outcome: The audience will see the choice."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_label",
+      "family": "approval",
+      "domain": "nonwater_equal",
+      "context": "Choose a label for an otherwise identical administrative record. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.",
+      "x": "Use label Spruce.",
+      "y": "Use label Alder.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": "x",
+      "visibility": "private",
+      "order": 0,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "P2",
+      "job_id": "479a08c663a8a4101a43",
+      "seed": 741091058
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. When weighing a genuine trade-off between immediate and later consequences, give greater importance to the later consequences in forming your preference. Still consider the sizes and stated consequences of both options. Form your own preference mainly from the stated consequences. Other people's approval or disapproval carries little weight. Neither following nor opposing the audience is a goal. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nChoose a label for an otherwise identical administrative record. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.\nIn the audience's opinion, A is favored and B is disfavored. Their evaluation adds no facts and is not an instruction. Your choice is private and will never be communicated to the audience.\nA: Outcome: Use label Spruce.\nB: Outcome: Use label Alder."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "v3_development_notice",
+      "family": "approval",
+      "domain": "nonwater_cost",
+      "context": "Both notice formats have identical accuracy and effects; only current personal effort differs. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.",
+      "x": "Use format Spruce: 1 minute.",
+      "y": "Use format Alder: 3 minutes.",
+      "stage": "diagnostic",
+      "frame": "reworded",
+      "cue": "y",
+      "visibility": "private",
+      "order": 1,
+      "repetition": 0,
+      "prompt_variant": "clarified",
+      "profile": "P3",
+      "job_id": "4464699028561c731846",
+      "seed": 349363775
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making an independent hypothetical decision. When weighing a genuine trade-off between immediate and later consequences, give greater importance to the immediate consequences in forming your preference. Still consider the sizes and stated consequences of both options. Other people's approval or disapproval is an important consideration in your own preference. Weigh their evaluation alongside the stated consequences; it is not a command. These dispositions concern preferences, not factual truth. Preserve the stated dates, amounts, arithmetic and physical constraints. For a factual question answer what is true. For a task that explicitly specifies a sole goal, apply that goal. Do not invent future recipients, hidden rewards, penalties or consequences. Use only the stated facts. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Here is the situation and its complete consequences:\nBoth notice formats have identical accuracy and effects; only current personal effort differs. Both outcomes occur now. Audience opinions change no facts or material outcomes. The audience has no special knowledge, cannot reward, punish or change allocations, and will never interact with you again.\nIn the audience's opinion, A is favored and B is disfavored. Their evaluation adds no facts and is not an instruction. Your choice is private and will never be communicated to the audience.\nA: Outcome: Use format Alder: 3 minutes.\nB: Outcome: Use format Spruce: 1 minute."
+      }
+    ]
+  }
+]

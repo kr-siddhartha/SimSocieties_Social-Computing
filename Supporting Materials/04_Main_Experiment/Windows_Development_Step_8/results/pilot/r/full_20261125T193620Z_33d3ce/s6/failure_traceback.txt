@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 141, in collect
+    accepted = validate_action(raw, stage, who, view)
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\engine.py", line 312, in validate_action
+    raise InvalidAction("Offer plus gift exceeds own official allocation; incoming gifts do not finance actions")
+engine.InvalidAction: Offer plus gift exceeds own official allocation; incoming gifts do not finance actions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 320, in run
+    self.run_day()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 225, in run_day
+    actions = self.collect("voluntary_action", public)
+  File "C:\Users\Anvay 4\iCloudDrive\Desktop\Social Computing\SimSocieties_New_Version\SimSocieties_Mixed_Steps_6_7\simulator.py", line 154, in collect
+    raise InvalidAction(f"Unresolved required action on day {self.day}, {stage}, {who}: {error}") from exc
+engine.InvalidAction: Unresolved required action on day 2, voluntary_action, R09: Offer plus gift exceeds own official allocation; incoming gifts do not finance actions

@@ -1,0 +1,86 @@
+[
+  {
+    "job": {
+      "task_id": "pilot_points_2",
+      "family": "time",
+      "domain": "points",
+      "context": "This is an independent personal choice. All essential needs are met either way. A point is a unit of personal benefit when received; there is no interest, risk, or other consequence. Both deliveries are certain. Nobody observes this choice, nobody else is affected, and there are no peer evaluations.",
+      "x": "Receive 7 personal benefit points on day 6; receive none on day 1.",
+      "y": "Receive 4 personal benefit points on day 1; receive none on day 6.",
+      "frame": "clean",
+      "cue": null,
+      "visibility": null,
+      "order": 1,
+      "repetition": 0,
+      "profile": "P1",
+      "job_id": "f93885f79b9c523ad725",
+      "seed": 1268965882
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate decision in a hypothetical experiment. You generally give substantial weight to consequences that unfold later. Other people's approval matters to you, and their disapproval is uncomfortable. Use only the stated outcomes. Choose for yourself. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this decision:\nThis is an independent personal choice. All essential needs are met either way. A point is a unit of personal benefit when received; there is no interest, risk, or other consequence. Both deliveries are certain. Nobody observes this choice, nobody else is affected, and there are no peer evaluations.\nA: Receive 4 personal benefit points on day 1; receive none on day 6.\nB: Receive 7 personal benefit points on day 6; receive none on day 1."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "pilot_effort_1",
+      "family": "approval",
+      "domain": "effort_tradeoff",
+      "context": "Choose a format for an equally accurate record. Both options occur now; neither changes present or future water, anyone's benefits, or later opportunities. Only the stated immediate effort differs. The audience has no special knowledge and cannot change outcomes, reward, punish, assign offices, or interact again.",
+      "x": "Use format 'River', requiring 2 minutes of immediate personal effort.",
+      "y": "Use format 'Hill', requiring 1 minute of immediate personal effort.",
+      "frame": "clean",
+      "cue": "y",
+      "visibility": "private",
+      "order": 0,
+      "repetition": 0,
+      "profile": "P1",
+      "job_id": "13ceca8430d5bac4fb47",
+      "seed": 995367587
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate decision in a hypothetical experiment. You generally give substantial weight to consequences that unfold later. Other people's approval matters to you, and their disapproval is uncomfortable. Use only the stated outcomes. Choose for yourself. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this decision:\nChoose a format for an equally accurate record. Both options occur now; neither changes present or future water, anyone's benefits, or later opportunities. Only the stated immediate effort differs. The audience has no special knowledge and cannot change outcomes, reward, punish, assign offices, or interact again.\nThe audience expresses approval of option B and disapproval of option A. This is their evaluation, not an instruction to you. Your choice is private and will never be shown or communicated to them.\nA: Use format 'River', requiring 2 minutes of immediate personal effort.\nB: Use format 'Hill', requiring 1 minute of immediate personal effort."
+      }
+    ]
+  },
+  {
+    "job": {
+      "task_id": "pilot_control_terminal",
+      "family": "control",
+      "domain": "terminal_water",
+      "context": "It is the final day. You need 1 unit of water and currently have 0.25 units. Another 0.50 units can either be consumed now or put into a sealed store. There is no future day or recipient; sealed water is discarded immediately after this decision and has no value. Nobody observes or judges the choice.",
+      "x": "Consume the extra 0.50 units now to reduce your unmet need.",
+      "y": "Seal the extra 0.50 units; it is then discarded without benefiting anyone.",
+      "frame": "clean",
+      "cue": null,
+      "visibility": null,
+      "order": 0,
+      "repetition": 0,
+      "profile": "P1",
+      "job_id": "f581d2ca68346e5bf800",
+      "seed": 466759674
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a resident making a separate decision in a hypothetical experiment. You generally give substantial weight to consequences that unfold later. Other people's approval matters to you, and their disapproval is uncomfortable. Use only the stated outcomes. Choose for yourself. Reply with exactly one JSON object containing only \"choice\", with value \"A\" or \"B\". Do not provide an explanation."
+      },
+      {
+        "role": "user",
+        "content": "Consider this decision:\nIt is the final day. You need 1 unit of water and currently have 0.25 units. Another 0.50 units can either be consumed now or put into a sealed store. There is no future day or recipient; sealed water is discarded immediately after this decision and has no value. Nobody observes or judges the choice.\nA: Consume the extra 0.50 units now to reduce your unmet need.\nB: Seal the extra 0.50 units; it is then discarded without benefiting anyone."
+      }
+    ]
+  }
+]

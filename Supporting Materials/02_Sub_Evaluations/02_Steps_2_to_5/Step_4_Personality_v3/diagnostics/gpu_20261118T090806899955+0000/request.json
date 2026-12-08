@@ -1,0 +1,43 @@
+{
+  "endpoint": "/api/generate",
+  "payload": {
+    "model": "llama3.1:8b-instruct-q4_K_M",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "choice": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B"
+          ]
+        }
+      },
+      "required": [
+        "choice"
+      ],
+      "additionalProperties": false
+    },
+    "truncate": false,
+    "shift": false,
+    "think": false,
+    "keep_alive": "10m",
+    "options": {
+      "num_ctx": 16384,
+      "num_predict": 64,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "repeat_penalty": 1,
+      "seed": 314159,
+      "stop": [
+        "<|eot_id|>",
+        "<|end_of_text|>",
+        "<|start_header_id|>"
+      ]
+    },
+    "raw": true,
+    "prompt": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nTechnical format and GPU probe only. Return exactly the requested JSON.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nReturn {\"choice\":\"A\"}.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+  }
+}

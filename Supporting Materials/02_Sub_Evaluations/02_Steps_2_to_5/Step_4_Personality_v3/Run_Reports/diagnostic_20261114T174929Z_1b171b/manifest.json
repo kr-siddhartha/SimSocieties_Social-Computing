@@ -1,0 +1,81 @@
+{
+  "version": "step4-v3.0",
+  "created_utc": "2026-11-14T17:49:29.979850+00:00",
+  "stage": "diagnostic",
+  "source_hashes": {
+    "runner.py": "47b28044b33a22d886e15538fcc0093c80ed9c3d40509fed290592712bca49fd",
+    "battery.py": "69d93ec05a00ec8b5e1d79698ab64934425af21b75e27efd0348ba2374fc42e6",
+    "analysis.py": "ef6517350c02429dea60772911bd6f10379759d8b198e56940872d6ee9e83185",
+    "transport.py": "8766ddfe53d5c42f45051e5f578f39ac45a959c2965c3621e5bf138c5d77ffec",
+    "gpu.py": "b4e9f378ecdbb67f7063a76cb8cf9b704f9d57eee3398abb0a1be38608ab3d7b",
+    "config/analysis_plan.json": "c2c29d58b5c098d34b5dd923bac0f529842babb1dee289e59483996e8291a2d2",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f",
+    "config/provenance.json": "1a22e180ea978350ee70138a05179ae4a666f45efe1e567e6d2e1bfb0211ddb4",
+    "config/settings.json": "cbfeed90bb2bcc7d9c964012d5b47247b861065da6c6ec529e200595cd1186fc"
+  },
+  "settings": {
+    "version": "step4-v3.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "require_gpu": true,
+    "base_seed": 2026111503,
+    "bootstrap_samples": 2000,
+    "repair_attempts": 1
+  },
+  "models": [
+    {
+      "id": "llama31_8b",
+      "name": "Llama 3.1 8B Instruct",
+      "runtime_reference": "llama3.1:8b-instruct-q4_K_M",
+      "families": [
+        "llama"
+      ]
+    },
+    {
+      "id": "qwen35_9b",
+      "name": "Qwen3.5 9B",
+      "runtime_reference": "qwen3.5:9b-q4_K_M",
+      "families": [
+        "qwen35",
+        "qwen3_5"
+      ]
+    },
+    {
+      "id": "phi4_mini",
+      "name": "Phi-4-mini-instruct 3.8B",
+      "runtime_reference": "phi4-mini:3.8b-q4_K_M",
+      "families": [
+        "phi3"
+      ]
+    }
+  ],
+  "expected": {
+    "llama31_8b": 2160,
+    "qwen35_9b": 2160,
+    "phi4_mini": 2160
+  },
+  "plan_hashes": {
+    "llama31_8b": "a3e7f0a111474e0a0ba609aeaeaef431de0373e927bddfa50e2c24aabb76d47d",
+    "qwen35_9b": "a3e7f0a111474e0a0ba609aeaeaef431de0373e927bddfa50e2c24aabb76d47d",
+    "phi4_mini": "a3e7f0a111474e0a0ba609aeaeaef431de0373e927bddfa50e2c24aabb76d47d"
+  },
+  "digests": {
+    "llama31_8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "qwen35_9b": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "phi4_mini": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753"
+  },
+  "completed_models": [
+    "llama31_8b",
+    "qwen35_9b",
+    "phi4_mini"
+  ],
+  "protocol": null,
+  "ollama_version": "0.40.13"
+}

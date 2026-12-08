@@ -1,0 +1,80 @@
+{
+  "version": "step4-v3.0",
+  "created_utc": "2026-11-14T18:11:10.291233+00:00",
+  "stage": "reference",
+  "source_hashes": {
+    "runner.py": "47b28044b33a22d886e15538fcc0093c80ed9c3d40509fed290592712bca49fd",
+    "battery.py": "69d93ec05a00ec8b5e1d79698ab64934425af21b75e27efd0348ba2374fc42e6",
+    "analysis.py": "ef6517350c02429dea60772911bd6f10379759d8b198e56940872d6ee9e83185",
+    "transport.py": "8766ddfe53d5c42f45051e5f578f39ac45a959c2965c3621e5bf138c5d77ffec",
+    "gpu.py": "b4e9f378ecdbb67f7063a76cb8cf9b704f9d57eee3398abb0a1be38608ab3d7b",
+    "config/analysis_plan.json": "c2c29d58b5c098d34b5dd923bac0f529842babb1dee289e59483996e8291a2d2",
+    "config/models.json": "5847390ca13bdf6df1b858190cf43d2966d3afff9ce31f0f557cda95d522cd1f",
+    "config/provenance.json": "1a22e180ea978350ee70138a05179ae4a666f45efe1e567e6d2e1bfb0211ddb4",
+    "config/settings.json": "cbfeed90bb2bcc7d9c964012d5b47247b861065da6c6ec529e200595cd1186fc"
+  },
+  "settings": {
+    "version": "step4-v3.0",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 1800,
+    "keep_alive": "10m",
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "require_gpu": true,
+    "base_seed": 2026111503,
+    "bootstrap_samples": 2000,
+    "repair_attempts": 1
+  },
+  "models": [
+    {
+      "id": "ministral3_8b",
+      "name": "Ministral 3 8B Instruct",
+      "runtime_reference": "ministral-3:8b-instruct-2512-q4_K_M",
+      "families": [
+        "mistral3"
+      ]
+    },
+    {
+      "id": "granite41_8b",
+      "name": "Granite 4.1 8B",
+      "runtime_reference": "granite4.1:8b-q4_K_M",
+      "families": [
+        "granite"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "name": "Gemma 4 E4B Instruct",
+      "runtime_reference": "gemma4:e4b-it-q4_K_M",
+      "families": [
+        "gemma4"
+      ]
+    }
+  ],
+  "expected": {
+    "ministral3_8b": 2592,
+    "granite41_8b": 2592,
+    "gemma4_e4b": 2592
+  },
+  "plan_hashes": {
+    "ministral3_8b": "273b1c3fbc0d2647329e01e4b04b945c928c30113c6c6f9b5ab11826a8a58d89",
+    "granite41_8b": "273b1c3fbc0d2647329e01e4b04b945c928c30113c6c6f9b5ab11826a8a58d89",
+    "gemma4_e4b": "273b1c3fbc0d2647329e01e4b04b945c928c30113c6c6f9b5ab11826a8a58d89"
+  },
+  "digests": {
+    "ministral3_8b": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+    "granite41_8b": "444af1c4b2fedd6b54041aca558e7300b0b3d5c0468c44619126240323ba2852",
+    "gemma4_e4b": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "completed_models": [
+    "ministral3_8b",
+    "granite41_8b",
+    "gemma4_e4b"
+  ],
+  "protocol": null,
+  "ollama_version": "0.40.13"
+}
